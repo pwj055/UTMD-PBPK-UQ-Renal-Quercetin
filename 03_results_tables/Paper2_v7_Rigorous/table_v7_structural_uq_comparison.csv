@@ -1,0 +1,26 @@
+Structural_Axis,Model_Variant,Architecture,Cmax_uM,AUC24_uM_h,RTI_24h,Mcrit_10uM_or_Gain,Metric_Unit
+S1: NP Release Form,PLGA 6h (Single-Exp),Arch 2b (0.77 mg/kg),0.4578,5.8293,7.356,102.66,M_crit (ug/uL)
+S1: NP Release Form,PLGA 6h (Biphasic 20% 15m-burst),Arch 2b (0.77 mg/kg),0.7345,6.0879,7.63,63.99,M_crit (ug/uL)
+S1: NP Release Form,PLGA 6h (Biphasic 30% 15m-burst),Arch 2b (0.77 mg/kg),0.945,6.2152,7.764,49.74,M_crit (ug/uL)
+S1: NP Release Form,PLGA 24h (Single-Exp),Arch 2b (0.77 mg/kg),0.1478,2.9726,7.035,318.0,M_crit (ug/uL)
+S1: NP Release Form,PLGA 24h (Biphasic 20% 15m-burst),Arch 2b (0.77 mg/kg),0.5622,3.8239,7.539,83.6,M_crit (ug/uL)
+S1: NP Release Form,PLGA 24h (Biphasic 30% 15m-burst),Arch 2b (0.77 mg/kg),0.8055,4.2432,7.738,58.35,M_crit (ug/uL)
+S2: Phase II Clearance,Linear CL (v6),Arch 2b Rapid 1h (0.77),1.5391,6.6213,7.935,30.54,M_crit (ug/uL)
+S2: Phase II Clearance,Linear CL (v6),Arch 3b IV-NP (10 mg/kg),1.8725,23.3249,2.309,6.76,AUC Gain vs IV-NP
+S2: Phase II Clearance,Saturable MM (Km=50 uM),Arch 2b Rapid 1h (0.77),1.5392,6.6217,7.929,30.54,M_crit (ug/uL)
+S2: Phase II Clearance,Saturable MM (Km=50 uM),Arch 3b IV-NP (10 mg/kg),1.8743,23.3396,2.304,6.76,AUC Gain vs IV-NP
+S2: Phase II Clearance,Saturable MM (Km=25 uM),Arch 2b Rapid 1h (0.77),1.5393,6.6221,7.922,30.53,M_crit (ug/uL)
+S2: Phase II Clearance,Saturable MM (Km=25 uM),Arch 3b IV-NP (10 mg/kg),1.8762,23.3545,2.299,6.76,AUC Gain vs IV-NP
+S3: Cavitation Multi-Pulse,"Single-Transit (v6, n_eff=1)",Arch 2b Rapid 1h @ 0.16 MPa,1.2598,5.4181,6.465,37.31,M_crit (ug/uL)
+S3: Cavitation Multi-Pulse,Intermittent Refill (n_eff=2),Arch 2b Rapid 1h @ 0.16 MPa,1.5114,6.502,7.789,31.1,M_crit (ug/uL)
+S3: Cavitation Multi-Pulse,Moderate Multi-Pulse (n_eff=5),Arch 2b Rapid 1h @ 0.16 MPa,1.6447,7.0761,8.495,28.58,M_crit (ug/uL)
+S3: Cavitation Multi-Pulse,Continuous Transit (n_eff=10),Arch 2b Rapid 1h @ 0.16 MPa,1.658,7.1336,8.565,28.35,M_crit (ug/uL)
+S4: Arch 3b Opening Kernel,"Exponential (v6, Immediate Peak) (dt=-15m)",Arch 3b IV-NP (10 mg/kg),1.3325,16.8215,1.664,4.87,AUC Gain vs IV-NP
+S4: Arch 3b Opening Kernel,"Exponential (v6, Immediate Peak) (dt=+0m)",Arch 3b IV-NP (10 mg/kg),1.8725,23.3249,2.309,6.76,AUC Gain vs IV-NP
+S4: Arch 3b Opening Kernel,"Exponential (v6, Immediate Peak) (dt=+30m)",Arch 3b IV-NP (10 mg/kg),1.6774,20.7349,2.052,6.01,AUC Gain vs IV-NP
+S4: Arch 3b Opening Kernel,Gamma Delayed Peak (t_peak=15 min) (dt=-15m),Arch 3b IV-NP (10 mg/kg),1.549,19.581,1.938,5.67,AUC Gain vs IV-NP
+S4: Arch 3b Opening Kernel,Gamma Delayed Peak (t_peak=15 min) (dt=+0m),Arch 3b IV-NP (10 mg/kg),1.9797,24.6414,2.44,7.14,AUC Gain vs IV-NP
+S4: Arch 3b Opening Kernel,Gamma Delayed Peak (t_peak=15 min) (dt=+30m),Arch 3b IV-NP (10 mg/kg),1.7769,21.8618,2.164,6.33,AUC Gain vs IV-NP
+S4: Arch 3b Opening Kernel,Gamma Delayed Peak (t_peak=30 min) (dt=-15m),Arch 3b IV-NP (10 mg/kg),1.7118,21.2408,2.103,6.15,AUC Gain vs IV-NP
+S4: Arch 3b Opening Kernel,Gamma Delayed Peak (t_peak=30 min) (dt=+0m),Arch 3b IV-NP (10 mg/kg),1.7946,22.1301,2.191,6.41,AUC Gain vs IV-NP
+S4: Arch 3b Opening Kernel,Gamma Delayed Peak (t_peak=30 min) (dt=+30m),Arch 3b IV-NP (10 mg/kg),1.5989,19.6136,1.941,5.68,AUC Gain vs IV-NP

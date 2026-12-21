@@ -1,0 +1,573 @@
+{
+  "generated_at": "2026-12-16T21:20:21.683831",
+  "unit_tests_v7": {
+    "max_rel_mass_err_all_structural_variants": 2.102e-08,
+    "status": "ALL_PASS"
+  },
+  "tiered_evidence_counts": {
+    "Tier A (Blind External)": 2,
+    "Tier C (Excluded: Chronic)": 2,
+    "Tier C (Excluded: Analyte)": 2,
+    "Tier B (Reweight: NP-MB)": 2,
+    "Tier B (Reweight: Kidney MB)": 1,
+    "Tier A (Empirical Gap)": 1,
+    "Tier A (Calibration)": 1,
+    "Tier B (Reweight: Lipo-MB)": 1,
+    "Tier B (Passive NP Baseline)": 1,
+    "Tier B (Reweight: DOX-MB)": 1,
+    "Tier B (Passive Que-NP)": 1,
+    "Tier C (Cross-Organ Ref)": 1
+  },
+  "bayesian_importance_reweighting": {
+    "N_draws": 1200,
+    "TierB_Likelihood_Defs": {
+      "Deposition_pctID_per_g": "LogNormal(geo_mean=1.90 %ID/g, sigma_ln=0.85; 90% band 0.47-7.7 %ID/g spanning Tartis 2008 to Burke 2011)",
+      "US_Fold_Gain": "LogNormal(geo_mean=4.60x, sigma_ln=0.65; 90% band 1.6-13.4x spanning Snipstad 2017, Yan 2013, Tinkov 2010)"
+    },
+    "Arch2b_RapidNP_WidePrior": {
+      "Prior_Mcrit_10uM": [
+        13.523,
+        3.953,
+        58.037
+      ],
+      "Posterior_DepReweighted_Mcrit_10uM": [
+        44.949,
+        12.167,
+        124.148
+      ],
+      "Prior_E_endo_pct": [
+        27.286,
+        7.236,
+        47.849
+      ],
+      "Posterior_DepReweighted_E_endo_pct": [
+        6.771,
+        5.118,
+        14.044
+      ],
+      "Prior_Dep_pctID_g": [
+        84.038,
+        22.506,
+        164.627
+      ],
+      "Posterior_Dep_pctID_g": [
+        18.985,
+        14.059,
+        41.026
+      ],
+      "Prior_RTI": [
+        11.776,
+        3.368,
+        28.298
+      ],
+      "Posterior_RTI": [
+        3.527,
+        1.812,
+        7.998
+      ],
+      "Prior_Attain_HCP13p38_pct": 49.1,
+      "Posterior_Attain_HCP13p38_pct": 5.4,
+      "Kish_ESS": 103.8
+    },
+    "Arch3b_UnifiedPrior_DeltaT0": {
+      "Prior_AUC24": [
+        16.293,
+        3.246,
+        84.948
+      ],
+      "Post_GainOnly_AUC24": [
+        13.403,
+        3.34,
+        47.165
+      ],
+      "Post_Joint_AUC24": [
+        10.223,
+        2.884,
+        30.988
+      ],
+      "Prior_US_Gain": [
+        6.011,
+        1.826,
+        28.499
+      ],
+      "Post_GainOnly_US_Gain": [
+        4.791,
+        2.046,
+        11.992
+      ],
+      "Post_Joint_US_Gain": [
+        3.63,
+        1.808,
+        7.154
+      ],
+      "Prior_RTI": [
+        1.776,
+        0.486,
+        8.54
+      ],
+      "Post_GainOnly_RTI": [
+        1.405,
+        0.509,
+        4.085
+      ],
+      "Post_Joint_RTI": [
+        1.017,
+        0.43,
+        2.558
+      ],
+      "Prior_E_open_pct_pass": [
+        0.104,
+        0.024,
+        0.429
+      ],
+      "Post_Joint_E_open_pct_pass": [
+        0.045,
+        0.022,
+        0.172
+      ],
+      "Kish_ESS_GainOnly": 917.5,
+      "Kish_ESS_Joint": 572.5
+    }
+  },
+  "structural_uq_summary": [
+    {
+      "Structural_Axis": "S1: NP Release Form",
+      "Model_Variant": "PLGA 6h (Single-Exp)",
+      "Architecture": "Arch 2b (0.77 mg/kg)",
+      "Cmax_uM": 0.4578,
+      "AUC24_uM_h": 5.8293,
+      "RTI_24h": 7.356,
+      "Mcrit_10uM_or_Gain": 102.66,
+      "Metric_Unit": "M_crit (ug/uL)"
+    },
+    {
+      "Structural_Axis": "S1: NP Release Form",
+      "Model_Variant": "PLGA 6h (Biphasic 20% 15m-burst)",
+      "Architecture": "Arch 2b (0.77 mg/kg)",
+      "Cmax_uM": 0.7345,
+      "AUC24_uM_h": 6.0879,
+      "RTI_24h": 7.63,
+      "Mcrit_10uM_or_Gain": 63.99,
+      "Metric_Unit": "M_crit (ug/uL)"
+    },
+    {
+      "Structural_Axis": "S1: NP Release Form",
+      "Model_Variant": "PLGA 6h (Biphasic 30% 15m-burst)",
+      "Architecture": "Arch 2b (0.77 mg/kg)",
+      "Cmax_uM": 0.945,
+      "AUC24_uM_h": 6.2152,
+      "RTI_24h": 7.764,
+      "Mcrit_10uM_or_Gain": 49.74,
+      "Metric_Unit": "M_crit (ug/uL)"
+    },
+    {
+      "Structural_Axis": "S1: NP Release Form",
+      "Model_Variant": "PLGA 24h (Single-Exp)",
+      "Architecture": "Arch 2b (0.77 mg/kg)",
+      "Cmax_uM": 0.1478,
+      "AUC24_uM_h": 2.9726,
+      "RTI_24h": 7.035,
+      "Mcrit_10uM_or_Gain": 318.0,
+      "Metric_Unit": "M_crit (ug/uL)"
+    },
+    {
+      "Structural_Axis": "S1: NP Release Form",
+      "Model_Variant": "PLGA 24h (Biphasic 20% 15m-burst)",
+      "Architecture": "Arch 2b (0.77 mg/kg)",
+      "Cmax_uM": 0.5622,
+      "AUC24_uM_h": 3.8239,
+      "RTI_24h": 7.539,
+      "Mcrit_10uM_or_Gain": 83.6,
+      "Metric_Unit": "M_crit (ug/uL)"
+    },
+    {
+      "Structural_Axis": "S1: NP Release Form",
+      "Model_Variant": "PLGA 24h (Biphasic 30% 15m-burst)",
+      "Architecture": "Arch 2b (0.77 mg/kg)",
+      "Cmax_uM": 0.8055,
+      "AUC24_uM_h": 4.2432,
+      "RTI_24h": 7.738,
+      "Mcrit_10uM_or_Gain": 58.35,
+      "Metric_Unit": "M_crit (ug/uL)"
+    },
+    {
+      "Structural_Axis": "S2: Phase II Clearance",
+      "Model_Variant": "Linear CL (v6)",
+      "Architecture": "Arch 2b Rapid 1h (0.77)",
+      "Cmax_uM": 1.5391,
+      "AUC24_uM_h": 6.6213,
+      "RTI_24h": 7.935,
+      "Mcrit_10uM_or_Gain": 30.54,
+      "Metric_Unit": "M_crit (ug/uL)"
+    },
+    {
+      "Structural_Axis": "S2: Phase II Clearance",
+      "Model_Variant": "Linear CL (v6)",
+      "Architecture": "Arch 3b IV-NP (10 mg/kg)",
+      "Cmax_uM": 1.8725,
+      "AUC24_uM_h": 23.3249,
+      "RTI_24h": 2.309,
+      "Mcrit_10uM_or_Gain": 6.76,
+      "Metric_Unit": "AUC Gain vs IV-NP"
+    },
+    {
+      "Structural_Axis": "S2: Phase II Clearance",
+      "Model_Variant": "Saturable MM (Km=50 uM)",
+      "Architecture": "Arch 2b Rapid 1h (0.77)",
+      "Cmax_uM": 1.5392,
+      "AUC24_uM_h": 6.6217,
+      "RTI_24h": 7.929,
+      "Mcrit_10uM_or_Gain": 30.54,
+      "Metric_Unit": "M_crit (ug/uL)"
+    },
+    {
+      "Structural_Axis": "S2: Phase II Clearance",
+      "Model_Variant": "Saturable MM (Km=50 uM)",
+      "Architecture": "Arch 3b IV-NP (10 mg/kg)",
+      "Cmax_uM": 1.8743,
+      "AUC24_uM_h": 23.3396,
+      "RTI_24h": 2.304,
+      "Mcrit_10uM_or_Gain": 6.76,
+      "Metric_Unit": "AUC Gain vs IV-NP"
+    },
+    {
+      "Structural_Axis": "S2: Phase II Clearance",
+      "Model_Variant": "Saturable MM (Km=25 uM)",
+      "Architecture": "Arch 2b Rapid 1h (0.77)",
+      "Cmax_uM": 1.5393,
+      "AUC24_uM_h": 6.6221,
+      "RTI_24h": 7.922,
+      "Mcrit_10uM_or_Gain": 30.53,
+      "Metric_Unit": "M_crit (ug/uL)"
+    },
+    {
+      "Structural_Axis": "S2: Phase II Clearance",
+      "Model_Variant": "Saturable MM (Km=25 uM)",
+      "Architecture": "Arch 3b IV-NP (10 mg/kg)",
+      "Cmax_uM": 1.8762,
+      "AUC24_uM_h": 23.3545,
+      "RTI_24h": 2.299,
+      "Mcrit_10uM_or_Gain": 6.76,
+      "Metric_Unit": "AUC Gain vs IV-NP"
+    },
+    {
+      "Structural_Axis": "S3: Cavitation Multi-Pulse",
+      "Model_Variant": "Single-Transit (v6, n_eff=1)",
+      "Architecture": "Arch 2b Rapid 1h @ 0.16 MPa",
+      "Cmax_uM": 1.2598,
+      "AUC24_uM_h": 5.4181,
+      "RTI_24h": 6.465,
+      "Mcrit_10uM_or_Gain": 37.31,
+      "Metric_Unit": "M_crit (ug/uL)"
+    },
+    {
+      "Structural_Axis": "S3: Cavitation Multi-Pulse",
+      "Model_Variant": "Intermittent Refill (n_eff=2)",
+      "Architecture": "Arch 2b Rapid 1h @ 0.16 MPa",
+      "Cmax_uM": 1.5114,
+      "AUC24_uM_h": 6.502,
+      "RTI_24h": 7.789,
+      "Mcrit_10uM_or_Gain": 31.1,
+      "Metric_Unit": "M_crit (ug/uL)"
+    },
+    {
+      "Structural_Axis": "S3: Cavitation Multi-Pulse",
+      "Model_Variant": "Moderate Multi-Pulse (n_eff=5)",
+      "Architecture": "Arch 2b Rapid 1h @ 0.16 MPa",
+      "Cmax_uM": 1.6447,
+      "AUC24_uM_h": 7.0761,
+      "RTI_24h": 8.495,
+      "Mcrit_10uM_or_Gain": 28.58,
+      "Metric_Unit": "M_crit (ug/uL)"
+    },
+    {
+      "Structural_Axis": "S3: Cavitation Multi-Pulse",
+      "Model_Variant": "Continuous Transit (n_eff=10)",
+      "Architecture": "Arch 2b Rapid 1h @ 0.16 MPa",
+      "Cmax_uM": 1.658,
+      "AUC24_uM_h": 7.1336,
+      "RTI_24h": 8.565,
+      "Mcrit_10uM_or_Gain": 28.35,
+      "Metric_Unit": "M_crit (ug/uL)"
+    },
+    {
+      "Structural_Axis": "S4: Arch 3b Opening Kernel",
+      "Model_Variant": "Exponential (v6, Immediate Peak) (dt=-15m)",
+      "Architecture": "Arch 3b IV-NP (10 mg/kg)",
+      "Cmax_uM": 1.3325,
+      "AUC24_uM_h": 16.8215,
+      "RTI_24h": 1.664,
+      "Mcrit_10uM_or_Gain": 4.87,
+      "Metric_Unit": "AUC Gain vs IV-NP"
+    },
+    {
+      "Structural_Axis": "S4: Arch 3b Opening Kernel",
+      "Model_Variant": "Exponential (v6, Immediate Peak) (dt=+0m)",
+      "Architecture": "Arch 3b IV-NP (10 mg/kg)",
+      "Cmax_uM": 1.8725,
+      "AUC24_uM_h": 23.3249,
+      "RTI_24h": 2.309,
+      "Mcrit_10uM_or_Gain": 6.76,
+      "Metric_Unit": "AUC Gain vs IV-NP"
+    },
+    {
+      "Structural_Axis": "S4: Arch 3b Opening Kernel",
+      "Model_Variant": "Exponential (v6, Immediate Peak) (dt=+30m)",
+      "Architecture": "Arch 3b IV-NP (10 mg/kg)",
+      "Cmax_uM": 1.6774,
+      "AUC24_uM_h": 20.7349,
+      "RTI_24h": 2.052,
+      "Mcrit_10uM_or_Gain": 6.01,
+      "Metric_Unit": "AUC Gain vs IV-NP"
+    },
+    {
+      "Structural_Axis": "S4: Arch 3b Opening Kernel",
+      "Model_Variant": "Gamma Delayed Peak (t_peak=15 min) (dt=-15m)",
+      "Architecture": "Arch 3b IV-NP (10 mg/kg)",
+      "Cmax_uM": 1.549,
+      "AUC24_uM_h": 19.581,
+      "RTI_24h": 1.938,
+      "Mcrit_10uM_or_Gain": 5.67,
+      "Metric_Unit": "AUC Gain vs IV-NP"
+    },
+    {
+      "Structural_Axis": "S4: Arch 3b Opening Kernel",
+      "Model_Variant": "Gamma Delayed Peak (t_peak=15 min) (dt=+0m)",
+      "Architecture": "Arch 3b IV-NP (10 mg/kg)",
+      "Cmax_uM": 1.9797,
+      "AUC24_uM_h": 24.6414,
+      "RTI_24h": 2.44,
+      "Mcrit_10uM_or_Gain": 7.14,
+      "Metric_Unit": "AUC Gain vs IV-NP"
+    },
+    {
+      "Structural_Axis": "S4: Arch 3b Opening Kernel",
+      "Model_Variant": "Gamma Delayed Peak (t_peak=15 min) (dt=+30m)",
+      "Architecture": "Arch 3b IV-NP (10 mg/kg)",
+      "Cmax_uM": 1.7769,
+      "AUC24_uM_h": 21.8618,
+      "RTI_24h": 2.164,
+      "Mcrit_10uM_or_Gain": 6.33,
+      "Metric_Unit": "AUC Gain vs IV-NP"
+    },
+    {
+      "Structural_Axis": "S4: Arch 3b Opening Kernel",
+      "Model_Variant": "Gamma Delayed Peak (t_peak=30 min) (dt=-15m)",
+      "Architecture": "Arch 3b IV-NP (10 mg/kg)",
+      "Cmax_uM": 1.7118,
+      "AUC24_uM_h": 21.2408,
+      "RTI_24h": 2.103,
+      "Mcrit_10uM_or_Gain": 6.15,
+      "Metric_Unit": "AUC Gain vs IV-NP"
+    },
+    {
+      "Structural_Axis": "S4: Arch 3b Opening Kernel",
+      "Model_Variant": "Gamma Delayed Peak (t_peak=30 min) (dt=+0m)",
+      "Architecture": "Arch 3b IV-NP (10 mg/kg)",
+      "Cmax_uM": 1.7946,
+      "AUC24_uM_h": 22.1301,
+      "RTI_24h": 2.191,
+      "Mcrit_10uM_or_Gain": 6.41,
+      "Metric_Unit": "AUC Gain vs IV-NP"
+    },
+    {
+      "Structural_Axis": "S4: Arch 3b Opening Kernel",
+      "Model_Variant": "Gamma Delayed Peak (t_peak=30 min) (dt=+30m)",
+      "Architecture": "Arch 3b IV-NP (10 mg/kg)",
+      "Cmax_uM": 1.5989,
+      "AUC24_uM_h": 19.6136,
+      "RTI_24h": 1.941,
+      "Mcrit_10uM_or_Gain": 5.68,
+      "Metric_Unit": "AUC Gain vs IV-NP"
+    }
+  ],
+  "mm_saturation_rat_validation": [
+    {
+      "Km_uM": "Linear (Inf)",
+      "Rat_Chen_IV2p5_5min_PredObs": 0.57,
+      "Rat_Yang_PO100_Cmax_PredObs": 1.09,
+      "Rat_Yang_PO100_AUC_PredObs": 0.7,
+      "Rat_Khaled_IV50_5min_uM": 66.62,
+      "Rat_Khaled_PredObs": 0.42,
+      "HeldOut_Agly_AAFE": 1.54
+    },
+    {
+      "Km_uM": "100",
+      "Rat_Chen_IV2p5_5min_PredObs": 0.65,
+      "Rat_Yang_PO100_Cmax_PredObs": 1.11,
+      "Rat_Yang_PO100_AUC_PredObs": 0.72,
+      "Rat_Khaled_IV50_5min_uM": 106.92,
+      "Rat_Khaled_PredObs": 0.68,
+      "HeldOut_Agly_AAFE": 1.32
+    },
+    {
+      "Km_uM": "50",
+      "Rat_Chen_IV2p5_5min_PredObs": 0.69,
+      "Rat_Yang_PO100_Cmax_PredObs": 1.13,
+      "Rat_Yang_PO100_AUC_PredObs": 0.74,
+      "Rat_Khaled_IV50_5min_uM": 118.37,
+      "Rat_Khaled_PredObs": 0.75,
+      "HeldOut_Agly_AAFE": 1.27
+    },
+    {
+      "Km_uM": "25",
+      "Rat_Chen_IV2p5_5min_PredObs": 0.73,
+      "Rat_Yang_PO100_Cmax_PredObs": 1.18,
+      "Rat_Yang_PO100_AUC_PredObs": 0.77,
+      "Rat_Khaled_IV50_5min_uM": 127.44,
+      "Rat_Khaled_PredObs": 0.8,
+      "HeldOut_Agly_AAFE": 1.24
+    },
+    {
+      "Km_uM": "10",
+      "Rat_Chen_IV2p5_5min_PredObs": 0.83,
+      "Rat_Yang_PO100_Cmax_PredObs": 1.34,
+      "Rat_Yang_PO100_AUC_PredObs": 0.89,
+      "Rat_Khaled_IV50_5min_uM": 134.53,
+      "Rat_Khaled_PredObs": 0.85,
+      "HeldOut_Agly_AAFE": 1.21
+    }
+  ],
+  "cavitation_multipulse_summary": [
+    {
+      "n_eff": 1,
+      "Variant": "Single-Transit (v6, n_eff=1)",
+      "f_cum_012MPa": 0.328,
+      "f_cum_016MPa": 0.513,
+      "Mcrit_10uM": 37.31
+    },
+    {
+      "n_eff": 2,
+      "Variant": "Intermittent Refill (n_eff=2)",
+      "f_cum_012MPa": 0.549,
+      "f_cum_016MPa": 0.763,
+      "Mcrit_10uM": 31.1
+    },
+    {
+      "n_eff": 5,
+      "Variant": "Moderate Multi-Pulse (n_eff=5)",
+      "f_cum_012MPa": 0.863,
+      "f_cum_016MPa": 0.973,
+      "Mcrit_10uM": 28.58
+    },
+    {
+      "n_eff": 10,
+      "Variant": "Continuous Transit (n_eff=10)",
+      "f_cum_012MPa": 0.981,
+      "f_cum_016MPa": 0.999,
+      "Mcrit_10uM": 28.35
+    }
+  ],
+  "reference_drug_cases": [
+    {
+      "Drug_Case": "Quercetin (In Vitro HK-2 Nom. Ref)",
+      "Role": "Primary Focus (Low Potency, High CL, High Binding)",
+      "MW": 302.24,
+      "f_u_plasma": 0.015,
+      "f_u_kid_ref": 0.05,
+      "Kp_kid": 1.81,
+      "Mouse_CL_L_h_kg": 8.83,
+      "Case_Ref_C_tot_uM": 10.0,
+      "Case_Ref_C_unb_uM": 0.5,
+      "Theta_rel_typ": 2.0,
+      "PK_Source_DOI": "10.1007/s11095-005-4584-1; 10.1111/j.2042-7158.1998.tb06183.x",
+      "M_mono_ug_uL": 0.185,
+      "Pi_payload_Mono": 1.39,
+      "Pi_payload_RSA": 60.9,
+      "Pi_payload_HCP": 100.3,
+      "eta_PBPK_Burst": 0.0556,
+      "eta_PBPK_NP1h": 0.0044,
+      "Mono_Cmax_PBPK_uM": 0.7709,
+      "RSA_NP1h_Cmax_PBPK_uM": 2.6586,
+      "Recommended_Architecture_Zone": "Exceeds RSA Peak -> Arch 2b (Selectivity) or Arch 3b (Decoupled)"
+    },
+    {
+      "Drug_Case": "Quercetin (In Vitro Unb.-Matched Ref)",
+      "Role": "Primary Focus (f_u,med=0.233 -> 2.33 uM unb.)",
+      "MW": 302.24,
+      "f_u_plasma": 0.015,
+      "f_u_kid_ref": 0.05,
+      "Kp_kid": 1.81,
+      "Mouse_CL_L_h_kg": 8.83,
+      "Case_Ref_C_tot_uM": 46.6,
+      "Case_Ref_C_unb_uM": 2.33,
+      "Theta_rel_typ": 12.0,
+      "PK_Source_DOI": "10.1080/0886022X.2024.2327495; 10.1016/j.ijbiomac.2016.07.002",
+      "M_mono_ug_uL": 0.185,
+      "Pi_payload_Mono": 0.3,
+      "Pi_payload_RSA": 13.1,
+      "Pi_payload_HCP": 21.5,
+      "eta_PBPK_Burst": 0.0556,
+      "eta_PBPK_NP1h": 0.0044,
+      "Mono_Cmax_PBPK_uM": 0.7709,
+      "RSA_NP1h_Cmax_PBPK_uM": 2.6586,
+      "Recommended_Architecture_Zone": "Exceeds RSA Peak -> Arch 2b (Selectivity) or Arch 3b (Decoupled)"
+    },
+    {
+      "Drug_Case": "Quercetin (In Vivo Oral 50 mg/kg Ref)",
+      "Role": "Primary Focus (In Vivo Efficacy-Anchored Exposure)",
+      "MW": 302.24,
+      "f_u_plasma": 0.015,
+      "f_u_kid_ref": 0.05,
+      "Kp_kid": 1.81,
+      "Mouse_CL_L_h_kg": 8.83,
+      "Case_Ref_C_tot_uM": 0.45,
+      "Case_Ref_C_unb_uM": 0.0225,
+      "Theta_rel_typ": 0.05,
+      "PK_Source_DOI": "10.1007/s11095-005-4584-1; 10.1080/0886022X.2024.2327495",
+      "M_mono_ug_uL": 0.185,
+      "Pi_payload_Mono": 30.81,
+      "Pi_payload_RSA": 1352.3,
+      "Pi_payload_HCP": 2228.2,
+      "eta_PBPK_Burst": 0.0556,
+      "eta_PBPK_NP1h": 0.0044,
+      "Mono_Cmax_PBPK_uM": 0.7709,
+      "RSA_NP1h_Cmax_PBPK_uM": 2.6586,
+      "Recommended_Architecture_Zone": "Arch 1 Monolayer Peak-Sufficient (if albumin-stable)"
+    },
+    {
+      "Drug_Case": "Dexamethasone (Renal Anti-Inflamm. Ref)",
+      "Role": "Mid-nM Reference (Low CL, Moderate f_u=0.175)",
+      "MW": 392.46,
+      "f_u_plasma": 0.175,
+      "f_u_kid_ref": 0.175,
+      "Kp_kid": 1.51,
+      "Mouse_CL_L_h_kg": 0.35,
+      "Case_Ref_C_tot_uM": 0.05,
+      "Case_Ref_C_unb_uM": 0.00875,
+      "Theta_rel_typ": 2.0,
+      "PK_Source_DOI": "10.1124/dmd.120.091017 (Sun & Jusko 2020)",
+      "M_mono_ug_uL": 0.24,
+      "Pi_payload_Mono": 277.28,
+      "Pi_payload_RSA": 9372.6,
+      "Pi_payload_HCP": 15444.0,
+      "eta_PBPK_Burst": 0.0506,
+      "eta_PBPK_NP1h": 0.0045,
+      "Mono_Cmax_PBPK_uM": 0.7017,
+      "RSA_NP1h_Cmax_PBPK_uM": 2.1097,
+      "Recommended_Architecture_Zone": "Arch 1 Monolayer Peak-Sufficient (if albumin-stable)"
+    },
+    {
+      "Drug_Case": "Paclitaxel (Hydrophobic UTMD Benchmark)",
+      "Role": "Low-nM UTMD Benchmark (MW 854, f_u=0.05)",
+      "MW": 853.91,
+      "f_u_plasma": 0.05,
+      "f_u_kid_ref": 0.05,
+      "Kp_kid": 1.03,
+      "Mouse_CL_L_h_kg": 2.37,
+      "Case_Ref_C_tot_uM": 0.02,
+      "Case_Ref_C_unb_uM": 0.001,
+      "Theta_rel_typ": 2.0,
+      "PK_Source_DOI": "10.1007/s10928-018-9586-9; PMID:8616858; 10.1016/j.jconrel.2012.12.025",
+      "M_mono_ug_uL": 0.523,
+      "Pi_payload_Mono": 693.2,
+      "Pi_payload_RSA": 10769.2,
+      "Pi_payload_HCP": 17745.3,
+      "eta_PBPK_Burst": 0.039,
+      "eta_PBPK_NP1h": 0.0028,
+      "Mono_Cmax_PBPK_uM": 0.5412,
+      "RSA_NP1h_Cmax_PBPK_uM": 0.5984,
+      "Recommended_Architecture_Zone": "Arch 1 Monolayer Peak-Sufficient (if albumin-stable)"
+    }
+  ]
+}

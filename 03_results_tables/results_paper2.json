@@ -1,0 +1,4914 @@
+{
+  "generated_at": "2026-12-14T15:01:31.777214",
+  "plan_version": "v2.1",
+  "module5_mass_balance": {
+    "R0_um": 1.25,
+    "A_shell_um2": 19.635,
+    "V_bubble_fL": 8.181,
+    "a_lipid_nm2": 0.5,
+    "N_lipids_per_bubble": 39269908.0,
+    "L_monolayer_5mol_fg": 0.985,
+    "L_monolayer_10mol_fg": 1.971,
+    "mouse_25g_1e8_to_1e9_monolayer_dose_mg_kg": [
+      0.00394,
+      0.07884
+    ],
+    "mouse_gas_volume_uL_1e8_5e8_1e9": [
+      0.82,
+      4.09,
+      8.18
+    ],
+    "mouse_gas_pct_of_1p8mL_blood": [
+      0.046,
+      0.227,
+      0.454
+    ],
+    "impossible_50mgkg_monolayer_N_bubbles": 634200000000.0,
+    "impossible_50mgkg_monolayer_gas_mL": 5.19,
+    "arch2_1000x100nm_liposome_10mol_payload_fg": 4.02,
+    "arch2_1000x100nm_liposome_plus_shell_fg": 5.99,
+    "arch2_literature_solid_NP_tethered_range_fg": [
+      5.0,
+      50.0
+    ],
+    "L_req_2p5mgkg_5e8_bubbles_fg": 125.0,
+    "L_req_5p0mgkg_5e8_bubbles_fg": 250.0,
+    "L_req_2p5mgkg_2e8_bubbles_fg": 312.5
+  },
+  "module5_rupture_mi_insitu_thresholds_1MHz": {
+    "sigma_break_0.0360": 0.04,
+    "sigma_break_0.0500": 0.06,
+    "sigma_break_0.0575": 0.08,
+    "sigma_break_0.0720": 0.12
+  },
+  "module6_calibration_chen2005": {
+    "fitted_params": {
+      "cl_sys_scale": 0.5489,
+      "kp_tis_scale": 1.0972,
+      "v_conj_scale": 1.6057,
+      "cl_conj_scale": 1.1532
+    },
+    "param_se": {
+      "cl_sys_scale": 0.1426,
+      "kp_tis_scale": 0.4672,
+      "v_conj_scale": 1.2525,
+      "cl_conj_scale": 1.1889
+    },
+    "param_cv_pct": {
+      "cl_sys_scale": 26.0,
+      "kp_tis_scale": 42.6,
+      "v_conj_scale": 78.0,
+      "cl_conj_scale": 103.1
+    },
+    "jacobian_cond_num": 259.18,
+    "param_corr_matrix": [
+      [
+        1.0,
+        0.743,
+        -0.003,
+        0.001
+      ],
+      [
+        0.743,
+        1.0,
+        -0.008,
+        0.004
+      ],
+      [
+        -0.003,
+        -0.008,
+        1.0,
+        -0.501
+      ],
+      [
+        0.001,
+        0.004,
+        -0.501,
+        1.0
+      ]
+    ],
+    "AFE": 1.006,
+    "AAFE": 1.305,
+    "F_oral_predicted_pct": 4.89
+  },
+  "module6_external_validation_blind": {
+    "studies": [
+      "Yang et al. 2016 (Sci Rep, doi:10.1038/srep35460, PO 100 mg/kg)",
+      "Khaled et al. 2003 (DDIP, doi:10.1081/DDC-120018375, IV 50 mg/kg)"
+    ],
+    "aglycone_AFE": 0.685,
+    "aglycone_AAFE": 1.54,
+    "records": [
+      {
+        "Metric": "Yang2016_PO100_PlasmaAgly_Cmax_uM",
+        "Observed_Lit": 2.786,
+        "Predicted_Blind": 3.024,
+        "Fold_Error": 1.085,
+        "Source": "Yang et al. 2016 (Sci Rep, 842.1 ng/mL)"
+      },
+      {
+        "Metric": "Yang2016_PO100_PlasmaAgly_AUC_uM_h",
+        "Observed_Lit": 5.241,
+        "Predicted_Blind": 3.696,
+        "Fold_Error": 0.705,
+        "Source": "Yang et al. 2016 (1583.9 ug*h/L)"
+      },
+      {
+        "Metric": "Khaled2003_IV50_Plasma_5min_uM",
+        "Observed_Lit": 158.4,
+        "Predicted_Blind": 66.62,
+        "Fold_Error": 0.421,
+        "Source": "Khaled et al. 2003 (DDIP, 47.88 ug/mL)"
+      },
+      {
+        "Metric": "Yang2016_PO100_TotalConj_vs_Q3G_Cmax_uM",
+        "Observed_Lit": 13.995,
+        "Predicted_Blind": 62.326,
+        "Fold_Error": 4.453,
+        "Source": "Yang et al. 2016 (Q3G single-isomer subset; total conj >= Q3G)"
+      },
+      {
+        "Metric": "Yang2016_PO100_TotalConj_vs_Q3G_AUC_uM_h",
+        "Observed_Lit": 82.635,
+        "Predicted_Blind": 400.604,
+        "Fold_Error": 4.848,
+        "Source": "Yang et al. 2016 (Q3G single-isomer subset; total conj >= Q3G)"
+      }
+    ]
+  },
+  "module6_architecture_comparison_mouse": [
+    {
+      "Regimen": "Oral_Free (50 mg/kg)",
+      "Dose_mg_kg": 50.0,
+      "Mass_Err": "1.9e-08",
+      "Cmax_Kid_Irrad_uM": 0.4467,
+      "Cmax_Kid_Bilat_uM": 0.4467,
+      "AUC_Kid_Irrad_uM_h": 0.9826,
+      "AUC_Liver_uM_h": 6.1086,
+      "RTI_Irrad": 0.161,
+      "Ratio_Nom_Irrad": 0.0447,
+      "Ratio_Unb_fu0.015": 0.0056,
+      "Ratio_Unb_fu0.050": 0.0186,
+      "T_gt_10uM_Irrad_h": 0.0
+    },
+    {
+      "Regimen": "Oral_Nano (50 mg/kg, Li2021 bench)",
+      "Dose_mg_kg": 50.0,
+      "Mass_Err": "5.0e-08",
+      "Cmax_Kid_Irrad_uM": 2.1223,
+      "Cmax_Kid_Bilat_uM": 2.1223,
+      "AUC_Kid_Irrad_uM_h": 4.6676,
+      "AUC_Liver_uM_h": 29.0162,
+      "RTI_Irrad": 0.161,
+      "Ratio_Nom_Irrad": 0.2122,
+      "Ratio_Unb_fu0.015": 0.0265,
+      "Ratio_Unb_fu0.050": 0.0884,
+      "T_gt_10uM_Irrad_h": 0.0
+    },
+    {
+      "Regimen": "IV_Free (2.5 mg/kg, No US)",
+      "Dose_mg_kg": 2.5,
+      "Mass_Err": "5.8e-10",
+      "Cmax_Kid_Irrad_uM": 1.3088,
+      "Cmax_Kid_Bilat_uM": 1.3088,
+      "AUC_Kid_Irrad_uM_h": 0.9335,
+      "AUC_Liver_uM_h": 2.5524,
+      "RTI_Irrad": 0.366,
+      "Ratio_Nom_Irrad": 0.1309,
+      "Ratio_Unb_fu0.015": 0.0164,
+      "Ratio_Unb_fu0.050": 0.0545,
+      "T_gt_10uM_Irrad_h": 0.0
+    },
+    {
+      "Regimen": "IV_Free (10 mg/kg, No US)",
+      "Dose_mg_kg": 10.0,
+      "Mass_Err": "1.9e-10",
+      "Cmax_Kid_Irrad_uM": 5.2354,
+      "Cmax_Kid_Bilat_uM": 5.2354,
+      "AUC_Kid_Irrad_uM_h": 3.734,
+      "AUC_Liver_uM_h": 10.2092,
+      "RTI_Irrad": 0.366,
+      "Ratio_Nom_Irrad": 0.5235,
+      "Ratio_Unb_fu0.015": 0.0654,
+      "Ratio_Unb_fu0.050": 0.2181,
+      "T_gt_10uM_Irrad_h": 0.0
+    },
+    {
+      "Regimen": "Arch1_Monolayer_MB (5e8, 2 fg/bub)",
+      "Dose_mg_kg": 0.04,
+      "Mass_Err": "2.9e-09",
+      "Cmax_Kid_Irrad_uM": 1.018,
+      "Cmax_Kid_Bilat_uM": 0.5124,
+      "AUC_Kid_Irrad_uM_h": 0.6112,
+      "AUC_Liver_uM_h": 0.0306,
+      "RTI_Irrad": 19.958,
+      "Ratio_Nom_Irrad": 0.1018,
+      "Ratio_Unb_fu0.015": 0.0127,
+      "Ratio_Unb_fu0.050": 0.0424,
+      "T_gt_10uM_Irrad_h": 0.0
+    },
+    {
+      "Regimen": "Arch2_LipoMB_Lit (5e8, 6 fg/bub)",
+      "Dose_mg_kg": 0.12,
+      "Mass_Err": "6.6e-09",
+      "Cmax_Kid_Irrad_uM": 3.0544,
+      "Cmax_Kid_Bilat_uM": 1.5373,
+      "AUC_Kid_Irrad_uM_h": 1.8337,
+      "AUC_Liver_uM_h": 0.0919,
+      "RTI_Irrad": 19.959,
+      "Ratio_Nom_Irrad": 0.3054,
+      "Ratio_Unb_fu0.015": 0.0382,
+      "Ratio_Unb_fu0.050": 0.1273,
+      "T_gt_10uM_Irrad_h": 0.0
+    },
+    {
+      "Regimen": "Arch2_NP_MB_High (5e8, 50 fg/bub)",
+      "Dose_mg_kg": 1.0,
+      "Mass_Err": "8.2e-09",
+      "Cmax_Kid_Irrad_uM": 25.4487,
+      "Cmax_Kid_Bilat_uM": 12.8087,
+      "AUC_Kid_Irrad_uM_h": 15.282,
+      "AUC_Liver_uM_h": 0.7657,
+      "RTI_Irrad": 19.959,
+      "Ratio_Nom_Irrad": 2.5449,
+      "Ratio_Unb_fu0.015": 0.3181,
+      "Ratio_Unb_fu0.050": 1.0604,
+      "T_gt_10uM_Irrad_h": 0.054
+    },
+    {
+      "Regimen": "Arch2_DesignTarget (5e8, 250 fg/bub)",
+      "Dose_mg_kg": 5.0,
+      "Mass_Err": "9.7e-08",
+      "Cmax_Kid_Irrad_uM": 127.2434,
+      "Cmax_Kid_Bilat_uM": 64.0433,
+      "AUC_Kid_Irrad_uM_h": 76.4129,
+      "AUC_Liver_uM_h": 3.8284,
+      "RTI_Irrad": 19.959,
+      "Ratio_Nom_Irrad": 12.7243,
+      "Ratio_Unb_fu0.015": 1.5905,
+      "Ratio_Unb_fu0.050": 5.3018,
+      "T_gt_10uM_Irrad_h": 2.714
+    },
+    {
+      "Regimen": "Arch3_CoAdmin_Nano2.5 + BlankMB",
+      "Dose_mg_kg": 2.5,
+      "Mass_Err": "7.0e-09",
+      "Cmax_Kid_Irrad_uM": 1.7274,
+      "Cmax_Kid_Bilat_uM": 1.5138,
+      "AUC_Kid_Irrad_uM_h": 4.2635,
+      "AUC_Liver_uM_h": 2.5509,
+      "RTI_Irrad": 1.671,
+      "Ratio_Nom_Irrad": 0.1727,
+      "Ratio_Unb_fu0.015": 0.0216,
+      "Ratio_Unb_fu0.050": 0.072,
+      "T_gt_10uM_Irrad_h": 0.0
+    },
+    {
+      "Regimen": "Arch3_CoAdmin_Nano10 + BlankMB",
+      "Dose_mg_kg": 10.0,
+      "Mass_Err": "4.7e-09",
+      "Cmax_Kid_Irrad_uM": 6.9097,
+      "Cmax_Kid_Bilat_uM": 6.0553,
+      "AUC_Kid_Irrad_uM_h": 17.0541,
+      "AUC_Liver_uM_h": 10.2034,
+      "RTI_Irrad": 1.671,
+      "Ratio_Nom_Irrad": 0.691,
+      "Ratio_Unb_fu0.015": 0.0864,
+      "Ratio_Unb_fu0.050": 0.2879,
+      "T_gt_10uM_Irrad_h": 0.0
+    }
+  ],
+  "module6_Lcrit_design_space_mouse": {
+    "N_MB_2e+08": {
+      "E_endo_0.05": {
+        "L_crit_nominal_10uM_fg": 81.9,
+        "L_crit_unbound_fu0p05_fg": 196.6,
+        "cmax_at_50fg_uM": 6.1
+      },
+      "E_endo_0.10": {
+        "L_crit_nominal_10uM_fg": 61.7,
+        "L_crit_unbound_fu0p05_fg": 148.0,
+        "cmax_at_50fg_uM": 8.11
+      },
+      "E_endo_0.15": {
+        "L_crit_nominal_10uM_fg": 49.1,
+        "L_crit_unbound_fu0p05_fg": 117.9,
+        "cmax_at_50fg_uM": 10.18
+      },
+      "E_endo_0.25": {
+        "L_crit_nominal_10uM_fg": 34.9,
+        "L_crit_unbound_fu0p05_fg": 83.8,
+        "cmax_at_50fg_uM": 14.32
+      },
+      "E_endo_0.35": {
+        "L_crit_nominal_10uM_fg": 27.1,
+        "L_crit_unbound_fu0p05_fg": 65.0,
+        "cmax_at_50fg_uM": 18.46
+      },
+      "E_endo_0.50": {
+        "L_crit_nominal_10uM_fg": 20.3,
+        "L_crit_unbound_fu0p05_fg": 48.7,
+        "cmax_at_50fg_uM": 24.66
+      }
+    },
+    "N_MB_5e+08": {
+      "E_endo_0.05": {
+        "L_crit_nominal_10uM_fg": 32.8,
+        "L_crit_unbound_fu0p05_fg": 78.6,
+        "cmax_at_50fg_uM": 15.26
+      },
+      "E_endo_0.10": {
+        "L_crit_nominal_10uM_fg": 24.7,
+        "L_crit_unbound_fu0p05_fg": 59.2,
+        "cmax_at_50fg_uM": 20.27
+      },
+      "E_endo_0.15": {
+        "L_crit_nominal_10uM_fg": 19.6,
+        "L_crit_unbound_fu0p05_fg": 47.2,
+        "cmax_at_50fg_uM": 25.45
+      },
+      "E_endo_0.25": {
+        "L_crit_nominal_10uM_fg": 14.0,
+        "L_crit_unbound_fu0p05_fg": 33.5,
+        "cmax_at_50fg_uM": 35.8
+      },
+      "E_endo_0.35": {
+        "L_crit_nominal_10uM_fg": 10.8,
+        "L_crit_unbound_fu0p05_fg": 26.0,
+        "cmax_at_50fg_uM": 46.14
+      },
+      "E_endo_0.50": {
+        "L_crit_nominal_10uM_fg": 8.1,
+        "L_crit_unbound_fu0p05_fg": 19.5,
+        "cmax_at_50fg_uM": 61.67
+      }
+    },
+    "N_MB_1e+09": {
+      "E_endo_0.05": {
+        "L_crit_nominal_10uM_fg": 16.4,
+        "L_crit_unbound_fu0p05_fg": 39.3,
+        "cmax_at_50fg_uM": 30.52
+      },
+      "E_endo_0.10": {
+        "L_crit_nominal_10uM_fg": 12.3,
+        "L_crit_unbound_fu0p05_fg": 29.6,
+        "cmax_at_50fg_uM": 40.55
+      },
+      "E_endo_0.15": {
+        "L_crit_nominal_10uM_fg": 9.8,
+        "L_crit_unbound_fu0p05_fg": 23.6,
+        "cmax_at_50fg_uM": 50.9
+      },
+      "E_endo_0.25": {
+        "L_crit_nominal_10uM_fg": 7.0,
+        "L_crit_unbound_fu0p05_fg": 16.8,
+        "cmax_at_50fg_uM": 71.59
+      },
+      "E_endo_0.35": {
+        "L_crit_nominal_10uM_fg": 5.4,
+        "L_crit_unbound_fu0p05_fg": 13.0,
+        "cmax_at_50fg_uM": 92.29
+      },
+      "E_endo_0.50": {
+        "L_crit_nominal_10uM_fg": 4.1,
+        "L_crit_unbound_fu0p05_fg": 9.7,
+        "cmax_at_50fg_uM": 123.33
+      }
+    }
+  },
+  "module6_dkd_stage_scenarios": [
+    {
+      "Species": "mouse",
+      "DKD_Stage": "early_G1_G2",
+      "Arch2_50fg_Cmax_Irrad_uM": 26.7199,
+      "Arch2_50fg_RTI": 18.146,
+      "Arch3_5mgkg_Cmax_Irrad_uM": 3.6833,
+      "Arch3_5mgkg_RTI": 1.676
+    },
+    {
+      "Species": "mouse",
+      "DKD_Stage": "moderate_G3a",
+      "Arch2_50fg_Cmax_Irrad_uM": 22.6852,
+      "Arch2_50fg_RTI": 24.494,
+      "Arch3_5mgkg_Cmax_Irrad_uM": 3.3526,
+      "Arch3_5mgkg_RTI": 1.637
+    },
+    {
+      "Species": "mouse",
+      "DKD_Stage": "advanced_G3b_G4",
+      "Arch2_50fg_Cmax_Irrad_uM": 19.1156,
+      "Arch2_50fg_RTI": 32.962,
+      "Arch3_5mgkg_Cmax_Irrad_uM": 3.0496,
+      "Arch3_5mgkg_RTI": 1.545
+    },
+    {
+      "Species": "human",
+      "DKD_Stage": "early_G1_G2",
+      "Arch2_50fg_Cmax_Irrad_uM": 5.5735,
+      "Arch2_50fg_RTI": 24.167,
+      "Arch3_5mgkg_Cmax_Irrad_uM": 23.2543,
+      "Arch3_5mgkg_RTI": 0.88
+    },
+    {
+      "Species": "human",
+      "DKD_Stage": "moderate_G3a",
+      "Arch2_50fg_Cmax_Irrad_uM": 4.2543,
+      "Arch2_50fg_RTI": 30.02,
+      "Arch3_5mgkg_Cmax_Irrad_uM": 14.7874,
+      "Arch3_5mgkg_RTI": 0.811
+    },
+    {
+      "Species": "human",
+      "DKD_Stage": "advanced_G3b_G4",
+      "Arch2_50fg_Cmax_Irrad_uM": 2.8253,
+      "Arch2_50fg_RTI": 36.307,
+      "Arch3_5mgkg_Cmax_Irrad_uM": 8.5851,
+      "Arch3_5mgkg_RTI": 0.709
+    }
+  ],
+  "updated_at": "2026-12-15T06:47:12.450159",
+  "module4_md_baseline_721ns": {
+    "time_accounting": {
+      "warmup_npt_ns": 2.0,
+      "unbiased_prod_eq_ns": 100.0,
+      "smd_pulling_ns": 9.0,
+      "umbrella_28win_ns": 370.0,
+      "tension_8grad_rep1_ns": 240.0,
+      "production_subtotal_ns": 710.0,
+      "grand_total_ns": 721.0,
+      "planned_2B_added_ns": 300.0,
+      "planned_final_grand_total_ns": 1021.0
+    },
+    "charge_accounting": {
+      "DPPC": {
+        "count": 102,
+        "charge_e": 0,
+        "subtotal_e": 0
+      },
+      "DPPG": {
+        "count": 12,
+        "charge_e": -1,
+        "subtotal_e": -12
+      },
+      "DSPE_PEG2000_anionic_PO4": {
+        "count": 6,
+        "charge_e": -1,
+        "subtotal_e": -6
+      },
+      "Quercetin_neutral": {
+        "count": 1,
+        "charge_e": 0,
+        "subtotal_e": 0
+      },
+      "Na_plus": {
+        "count": 44,
+        "charge_e": 1,
+        "subtotal_e": 44
+      },
+      "Cl_minus": {
+        "count": 26,
+        "charge_e": -1,
+        "subtotal_e": -26
+      },
+      "Net_System_Charge_e": 0,
+      "QUE_mol_pct_infinite_dilution": 0.83
+    },
+    "zero_tension_fluctuation_KA": [
+      {
+        "Window_ns": "40-100",
+        "Mean_APL_nm2": 0.5201,
+        "SD_APL_nm2": 0.009,
+        "KA_fluct_bilayer_N_m": 0.456,
+        "KA_fluct_monolayer_half_N_m": 0.228,
+        "APL_tau_1overE_ns": 8.99
+      },
+      {
+        "Window_ns": "50-100",
+        "Mean_APL_nm2": 0.5172,
+        "SD_APL_nm2": 0.0066,
+        "KA_fluct_bilayer_N_m": 0.849,
+        "KA_fluct_monolayer_half_N_m": 0.425,
+        "APL_tau_1overE_ns": 6.18
+      },
+      {
+        "Window_ns": "60-100",
+        "Mean_APL_nm2": 0.5153,
+        "SD_APL_nm2": 0.0055,
+        "KA_fluct_bilayer_N_m": 1.207,
+        "KA_fluct_monolayer_half_N_m": 0.604,
+        "APL_tau_1overE_ns": 6.21
+      }
+    ],
+    "linear_slope_KA_0to55_bilayer_N_m": 1.103,
+    "linear_slope_KA_0to55_half_N_m": 0.551,
+    "pmf_summary": {
+      "dG_well_kcal_mol": -3.36,
+      "z_well_nm": 1.57,
+      "dG_core_peak_kcal_mol": 5.39,
+      "trans_core_barrier_kcal_mol": 8.75,
+      "length_normalized_Kmw": [
+        {
+          "z_membrane_cut_nm": 2.3,
+          "K_mw_vol_norm": 48.7,
+          "K_mw_CI95_lo": 32.2,
+          "K_mw_CI95_hi": 74.8,
+          "log10_K_mw": 1.69,
+          "K_x_mole_frac_approx": 2703.0,
+          "log10_K_x_approx": 3.43
+        },
+        {
+          "z_membrane_cut_nm": 2.5,
+          "K_mw_vol_norm": 44.8,
+          "K_mw_CI95_lo": 29.2,
+          "K_mw_CI95_hi": 67.5,
+          "log10_K_mw": 1.65,
+          "K_x_mole_frac_approx": 2486.0,
+          "log10_K_x_approx": 3.4
+        },
+        {
+          "z_membrane_cut_nm": 2.7,
+          "K_mw_vol_norm": 41.5,
+          "K_mw_CI95_lo": 26.4,
+          "K_mw_CI95_hi": 63.4,
+          "log10_K_mw": 1.62,
+          "K_x_mole_frac_approx": 2301.0,
+          "log10_K_x_approx": 3.36
+        }
+      ]
+    },
+    "tension_series_rep1_clean": [
+      {
+        "Gamma_Bilayer_mN_m": 0,
+        "Gamma_Half_Approx_mN_m": 0.0,
+        "Mean_APL_nm2_Clean": 0.4985,
+        "SD_APL_nm2_Clean": 0.0033,
+        "Max_APL_nm2_Clean": 0.5093,
+        "Mean_dPP_nm_Clean": 4.5,
+        "Max_Core_H2O_PreRunaway": 11,
+        "Pore25_Onset_ns": null,
+        "Runaway_Onset_ns": null,
+        "Regime_Note": "Intact / fluidizing"
+      },
+      {
+        "Gamma_Bilayer_mN_m": 20,
+        "Gamma_Half_Approx_mN_m": 10.0,
+        "Mean_APL_nm2_Clean": 0.5074,
+        "SD_APL_nm2_Clean": 0.005,
+        "Max_APL_nm2_Clean": 0.5268,
+        "Mean_dPP_nm_Clean": 4.434,
+        "Max_Core_H2O_PreRunaway": 11,
+        "Pore25_Onset_ns": null,
+        "Runaway_Onset_ns": null,
+        "Regime_Note": "Intact / fluidizing"
+      },
+      {
+        "Gamma_Bilayer_mN_m": 40,
+        "Gamma_Half_Approx_mN_m": 20.0,
+        "Mean_APL_nm2_Clean": 0.5186,
+        "SD_APL_nm2_Clean": 0.0044,
+        "Max_APL_nm2_Clean": 0.5332,
+        "Mean_dPP_nm_Clean": 4.38,
+        "Max_Core_H2O_PreRunaway": 11,
+        "Pore25_Onset_ns": null,
+        "Runaway_Onset_ns": null,
+        "Regime_Note": "Intact / fluidizing"
+      },
+      {
+        "Gamma_Bilayer_mN_m": 55,
+        "Gamma_Half_Approx_mN_m": 27.5,
+        "Mean_APL_nm2_Clean": 0.5224,
+        "SD_APL_nm2_Clean": 0.0039,
+        "Max_APL_nm2_Clean": 0.5331,
+        "Mean_dPP_nm_Clean": 4.359,
+        "Max_Core_H2O_PreRunaway": 11,
+        "Pore25_Onset_ns": null,
+        "Runaway_Onset_ns": null,
+        "Regime_Note": "Intact / fluidizing"
+      },
+      {
+        "Gamma_Bilayer_mN_m": 70,
+        "Gamma_Half_Approx_mN_m": 35.0,
+        "Mean_APL_nm2_Clean": 0.5734,
+        "SD_APL_nm2_Clean": 0.0233,
+        "Max_APL_nm2_Clean": 0.6243,
+        "Mean_dPP_nm_Clean": 4.148,
+        "Max_Core_H2O_PreRunaway": 18,
+        "Pore25_Onset_ns": null,
+        "Runaway_Onset_ns": null,
+        "Regime_Note": "Intact / fluidizing"
+      },
+      {
+        "Gamma_Bilayer_mN_m": 85,
+        "Gamma_Half_Approx_mN_m": 42.5,
+        "Mean_APL_nm2_Clean": 0.5501,
+        "SD_APL_nm2_Clean": 0.008,
+        "Max_APL_nm2_Clean": 0.5804,
+        "Mean_dPP_nm_Clean": 4.215,
+        "Max_Core_H2O_PreRunaway": 21,
+        "Pore25_Onset_ns": null,
+        "Runaway_Onset_ns": null,
+        "Regime_Note": "Intact / fluidizing"
+      },
+      {
+        "Gamma_Bilayer_mN_m": 100,
+        "Gamma_Half_Approx_mN_m": 50.0,
+        "Mean_APL_nm2_Clean": 0.6533,
+        "SD_APL_nm2_Clean": 0.0689,
+        "Max_APL_nm2_Clean": 0.8144,
+        "Mean_dPP_nm_Clean": 3.791,
+        "Max_Core_H2O_PreRunaway": 88,
+        "Pore25_Onset_ns": 21.3,
+        "Runaway_Onset_ns": null,
+        "Regime_Note": "Water-bridge nucleation (no runaway)"
+      },
+      {
+        "Gamma_Bilayer_mN_m": 115,
+        "Gamma_Half_Approx_mN_m": 57.5,
+        "Mean_APL_nm2_Clean": 0.7533,
+        "SD_APL_nm2_Clean": 0.1574,
+        "Max_APL_nm2_Clean": 1.1948,
+        "Mean_dPP_nm_Clean": 3.502,
+        "Max_Core_H2O_PreRunaway": 518,
+        "Pore25_Onset_ns": 9.5,
+        "Runaway_Onset_ns": 24.11,
+        "Regime_Note": "Pre-rupture 5-24.0 ns reported; numerical runaway > 24.11 ns excluded from APL/d_PP"
+      }
+    ]
+  },
+  "module4_md_option2B_final": {
+    "actual_opt2b_simulated_ns": 284.2,
+    "nominal_scheduled_opt2b_ns": 300.0,
+    "actual_grand_total_ns": 1005.2,
+    "nominal_grand_total_ns": 1021.0,
+    "per_trajectory_summary": [
+      {
+        "Trajectory": "gamma_70_rep1",
+        "Total_ns": 30.0,
+        "PreRunaway_Mean_APL": 0.5653,
+        "PreRunaway_Mean_dPP": 4.183,
+        "Max_Core_H2O_PreRunaway": 14,
+        "Formed_Spanning_WaterChain": false,
+        "First_Spanning_ns": NaN,
+        "Last_Spanning_ns": NaN,
+        "Spanning_Frac_Pct": 0.0,
+        "Runaway_Onset_ns": NaN,
+        "Closed_In_Final5ns": true,
+        "Final5ns_Mean_Core_H2O": 7.6
+      },
+      {
+        "Trajectory": "gamma_85_rep1",
+        "Total_ns": 30.0,
+        "PreRunaway_Mean_APL": 0.547,
+        "PreRunaway_Mean_dPP": 4.233,
+        "Max_Core_H2O_PreRunaway": 17,
+        "Formed_Spanning_WaterChain": false,
+        "First_Spanning_ns": NaN,
+        "Last_Spanning_ns": NaN,
+        "Spanning_Frac_Pct": 0.0,
+        "Runaway_Onset_ns": NaN,
+        "Closed_In_Final5ns": true,
+        "Final5ns_Mean_Core_H2O": 10.3
+      },
+      {
+        "Trajectory": "gamma_100_rep1",
+        "Total_ns": 30.0,
+        "PreRunaway_Mean_APL": 0.635,
+        "PreRunaway_Mean_dPP": 3.861,
+        "Max_Core_H2O_PreRunaway": 68,
+        "Formed_Spanning_WaterChain": false,
+        "First_Spanning_ns": NaN,
+        "Last_Spanning_ns": NaN,
+        "Spanning_Frac_Pct": 0.0,
+        "Runaway_Onset_ns": NaN,
+        "Closed_In_Final5ns": false,
+        "Final5ns_Mean_Core_H2O": 31.1
+      },
+      {
+        "Trajectory": "gamma_115_rep1",
+        "Total_ns": 28.9,
+        "PreRunaway_Mean_APL": 0.7564,
+        "PreRunaway_Mean_dPP": 3.498,
+        "Max_Core_H2O_PreRunaway": 475,
+        "Formed_Spanning_WaterChain": true,
+        "First_Spanning_ns": 23.1,
+        "Last_Spanning_ns": 28.9,
+        "Spanning_Frac_Pct": 20.3,
+        "Runaway_Onset_ns": 24.2,
+        "Closed_In_Final5ns": false,
+        "Final5ns_Mean_Core_H2O": 5308.4
+      },
+      {
+        "Trajectory": "gamma_70_rep2",
+        "Total_ns": 30.0,
+        "PreRunaway_Mean_APL": 0.6079,
+        "PreRunaway_Mean_dPP": 3.941,
+        "Max_Core_H2O_PreRunaway": 12,
+        "Formed_Spanning_WaterChain": false,
+        "First_Spanning_ns": NaN,
+        "Last_Spanning_ns": NaN,
+        "Spanning_Frac_Pct": 0.0,
+        "Runaway_Onset_ns": NaN,
+        "Closed_In_Final5ns": true,
+        "Final5ns_Mean_Core_H2O": 1.5
+      },
+      {
+        "Trajectory": "gamma_70_rep3",
+        "Total_ns": 30.0,
+        "PreRunaway_Mean_APL": 0.5619,
+        "PreRunaway_Mean_dPP": 4.177,
+        "Max_Core_H2O_PreRunaway": 13,
+        "Formed_Spanning_WaterChain": false,
+        "First_Spanning_ns": NaN,
+        "Last_Spanning_ns": NaN,
+        "Spanning_Frac_Pct": 0.0,
+        "Runaway_Onset_ns": NaN,
+        "Closed_In_Final5ns": true,
+        "Final5ns_Mean_Core_H2O": 3.5
+      },
+      {
+        "Trajectory": "gamma_85_rep2",
+        "Total_ns": 30.0,
+        "PreRunaway_Mean_APL": 0.6305,
+        "PreRunaway_Mean_dPP": 3.851,
+        "Max_Core_H2O_PreRunaway": 12,
+        "Formed_Spanning_WaterChain": false,
+        "First_Spanning_ns": NaN,
+        "Last_Spanning_ns": NaN,
+        "Spanning_Frac_Pct": 0.0,
+        "Runaway_Onset_ns": NaN,
+        "Closed_In_Final5ns": true,
+        "Final5ns_Mean_Core_H2O": 5.0
+      },
+      {
+        "Trajectory": "gamma_85_rep3",
+        "Total_ns": 30.0,
+        "PreRunaway_Mean_APL": 0.6577,
+        "PreRunaway_Mean_dPP": 3.773,
+        "Max_Core_H2O_PreRunaway": 24,
+        "Formed_Spanning_WaterChain": false,
+        "First_Spanning_ns": NaN,
+        "Last_Spanning_ns": NaN,
+        "Spanning_Frac_Pct": 0.0,
+        "Runaway_Onset_ns": NaN,
+        "Closed_In_Final5ns": true,
+        "Final5ns_Mean_Core_H2O": 10.7
+      },
+      {
+        "Trajectory": "gamma_100_rep2",
+        "Total_ns": 30.0,
+        "PreRunaway_Mean_APL": 0.7844,
+        "PreRunaway_Mean_dPP": 3.413,
+        "Max_Core_H2O_PreRunaway": 212,
+        "Formed_Spanning_WaterChain": true,
+        "First_Spanning_ns": 29.6,
+        "Last_Spanning_ns": 29.6,
+        "Spanning_Frac_Pct": 0.3,
+        "Runaway_Onset_ns": NaN,
+        "Closed_In_Final5ns": false,
+        "Final5ns_Mean_Core_H2O": 99.9
+      },
+      {
+        "Trajectory": "gamma_100_rep3",
+        "Total_ns": 30.0,
+        "PreRunaway_Mean_APL": 0.6815,
+        "PreRunaway_Mean_dPP": 3.686,
+        "Max_Core_H2O_PreRunaway": 52,
+        "Formed_Spanning_WaterChain": false,
+        "First_Spanning_ns": NaN,
+        "Last_Spanning_ns": NaN,
+        "Spanning_Frac_Pct": 0.0,
+        "Runaway_Onset_ns": NaN,
+        "Closed_In_Final5ns": false,
+        "Final5ns_Mean_Core_H2O": 29.5
+      },
+      {
+        "Trajectory": "gamma_115_rep2",
+        "Total_ns": 22.1,
+        "PreRunaway_Mean_APL": 0.8185,
+        "PreRunaway_Mean_dPP": 3.3,
+        "Max_Core_H2O_PreRunaway": 243,
+        "Formed_Spanning_WaterChain": true,
+        "First_Spanning_ns": 17.0,
+        "Last_Spanning_ns": 22.1,
+        "Spanning_Frac_Pct": 23.0,
+        "Runaway_Onset_ns": 16.8,
+        "Closed_In_Final5ns": false,
+        "Final5ns_Mean_Core_H2O": 4971.9
+      },
+      {
+        "Trajectory": "gamma_115_rep3",
+        "Total_ns": 22.1,
+        "PreRunaway_Mean_APL": 0.8279,
+        "PreRunaway_Mean_dPP": 3.3,
+        "Max_Core_H2O_PreRunaway": 213,
+        "Formed_Spanning_WaterChain": true,
+        "First_Spanning_ns": 14.6,
+        "Last_Spanning_ns": 22.1,
+        "Spanning_Frac_Pct": 19.4,
+        "Runaway_Onset_ns": 16.2,
+        "Closed_In_Final5ns": false,
+        "Final5ns_Mean_Core_H2O": 4953.2
+      },
+      {
+        "Trajectory": "unload_100_from25ns",
+        "Total_ns": 30.0,
+        "PreRunaway_Mean_APL": 0.544,
+        "PreRunaway_Mean_dPP": 4.228,
+        "Max_Core_H2O_PreRunaway": 21,
+        "Formed_Spanning_WaterChain": false,
+        "First_Spanning_ns": NaN,
+        "Last_Spanning_ns": NaN,
+        "Spanning_Frac_Pct": 0.0,
+        "Runaway_Onset_ns": NaN,
+        "Closed_In_Final5ns": true,
+        "Final5ns_Mean_Core_H2O": 8.2
+      },
+      {
+        "Trajectory": "unload_100_from30ns",
+        "Total_ns": 30.0,
+        "PreRunaway_Mean_APL": 0.5749,
+        "PreRunaway_Mean_dPP": 4.107,
+        "Max_Core_H2O_PreRunaway": 57,
+        "Formed_Spanning_WaterChain": false,
+        "First_Spanning_ns": NaN,
+        "Last_Spanning_ns": NaN,
+        "Spanning_Frac_Pct": 0.0,
+        "Runaway_Onset_ns": NaN,
+        "Closed_In_Final5ns": true,
+        "Final5ns_Mean_Core_H2O": 3.8
+      }
+    ],
+    "aggregated_high_tension_n3": [
+      {
+        "Gamma_Bilayer_mN_m": 70,
+        "Gamma_Half_mN_m": 35.0,
+        "N_Replicates": 3,
+        "APL_Mean_nm2": 0.5784,
+        "APL_SD_nm2": 0.0256,
+        "dPP_Mean_nm": 4.1,
+        "dPP_SD_nm": 0.138,
+        "Spanning_Rate": "0/3",
+        "N_Spanning": 0,
+        "Spanning_Onsets_ns": [],
+        "N_Runaway": 0,
+        "Runaway_Onsets_ns": [],
+        "Total_Simulated_ns": 90.0
+      },
+      {
+        "Gamma_Bilayer_mN_m": 85,
+        "Gamma_Half_mN_m": 42.5,
+        "N_Replicates": 3,
+        "APL_Mean_nm2": 0.6117,
+        "APL_SD_nm2": 0.0577,
+        "dPP_Mean_nm": 3.952,
+        "dPP_SD_nm": 0.246,
+        "Spanning_Rate": "0/3",
+        "N_Spanning": 0,
+        "Spanning_Onsets_ns": [],
+        "N_Runaway": 0,
+        "Runaway_Onsets_ns": [],
+        "Total_Simulated_ns": 90.0
+      },
+      {
+        "Gamma_Bilayer_mN_m": 100,
+        "Gamma_Half_mN_m": 50.0,
+        "N_Replicates": 3,
+        "APL_Mean_nm2": 0.7003,
+        "APL_SD_nm2": 0.0765,
+        "dPP_Mean_nm": 3.653,
+        "dPP_SD_nm": 0.226,
+        "Spanning_Rate": "1/3",
+        "N_Spanning": 1,
+        "Spanning_Onsets_ns": [
+          29.6
+        ],
+        "N_Runaway": 0,
+        "Runaway_Onsets_ns": [],
+        "Total_Simulated_ns": 90.0
+      },
+      {
+        "Gamma_Bilayer_mN_m": 115,
+        "Gamma_Half_mN_m": 57.5,
+        "N_Replicates": 3,
+        "APL_Mean_nm2": 0.8009,
+        "APL_SD_nm2": 0.0389,
+        "dPP_Mean_nm": 3.366,
+        "dPP_SD_nm": 0.114,
+        "Spanning_Rate": "3/3",
+        "N_Spanning": 3,
+        "Spanning_Onsets_ns": [
+          14.6,
+          17.0,
+          23.1
+        ],
+        "N_Runaway": 3,
+        "Runaway_Onsets_ns": [
+          16.2,
+          16.8,
+          24.2
+        ],
+        "Total_Simulated_ns": 73.1
+      }
+    ],
+    "unloading_30ns_verification": [
+      {
+        "Trajectory": "unload_100_from25ns",
+        "Total_ns": 30.0,
+        "PreRunaway_Mean_APL": 0.544,
+        "PreRunaway_Mean_dPP": 4.228,
+        "Max_Core_H2O_PreRunaway": 21,
+        "Formed_Spanning_WaterChain": false,
+        "First_Spanning_ns": NaN,
+        "Last_Spanning_ns": NaN,
+        "Spanning_Frac_Pct": 0.0,
+        "Runaway_Onset_ns": NaN,
+        "Closed_In_Final5ns": true,
+        "Final5ns_Mean_Core_H2O": 8.2
+      },
+      {
+        "Trajectory": "unload_100_from30ns",
+        "Total_ns": 30.0,
+        "PreRunaway_Mean_APL": 0.5749,
+        "PreRunaway_Mean_dPP": 4.107,
+        "Max_Core_H2O_PreRunaway": 57,
+        "Formed_Spanning_WaterChain": false,
+        "First_Spanning_ns": NaN,
+        "Last_Spanning_ns": NaN,
+        "Spanning_Frac_Pct": 0.0,
+        "Runaway_Onset_ns": NaN,
+        "Closed_In_Final5ns": true,
+        "Final5ns_Mean_Core_H2O": 3.8
+      }
+    ]
+  },
+  "v2_upgrades": {
+    "generated_at": "2026-12-15T18:36:06.793211",
+    "md_reconciliation": {
+      "warmup_ns": 2.0,
+      "prod_eq_ns": 100.0,
+      "smd_ns": 9.0,
+      "umbrella_28win_ns": 370.0,
+      "tension_rep1_8tiers_executed_ns": 238.9,
+      "tension_opt2b_8reps_executed_ns": 224.2,
+      "unloading_2x30ns": 60.0,
+      "production_executed_ns": 993.1,
+      "grand_total_executed_ns": 1004.1,
+      "grand_total_scheduled_ns": 1021.0,
+      "unloading_25ns_seed": {
+        "t0_core_H2O": 13,
+        "early_peak_H2O": 21,
+        "final5ns_mean_H2O": 8.2,
+        "APL_start": 0.698,
+        "APL_end": 0.519
+      },
+      "unloading_30ns_seed": {
+        "t0_core_H2O": 43,
+        "early_peak_H2O": 57,
+        "final5ns_mean_H2O": 3.8,
+        "APL_start": 0.8,
+        "APL_end": 0.568
+      },
+      "partition_K_mw_2p5nm": 44.8,
+      "partition_K_mw_CI95": [
+        29.2,
+        67.5
+      ],
+      "V_molar_DPPC_L_per_mol": 0.72,
+      "V_molar_water_L_per_mol": 0.018,
+      "molar_volume_ratio": 40.0,
+      "K_x_molar_volume_corrected": 1792.0,
+      "log10_K_x_corrected": 3.25,
+      "log10_K_x_CI95": [
+        3.07,
+        3.43
+      ],
+      "binomial_95pct_upper_0of3": 0.632
+    },
+    "polydisperse_stoichiometry": [
+      {
+        "R0_um": 0.75,
+        "L_monolayer_10mol_fg": 0.71,
+        "V_bubble_fL": 1.767,
+        "Active_Que_ug_per_uL_gas": 0.402,
+        "Mouse_Dose_at_4p09uL_Gas_mg_kg": 0.0657
+      },
+      {
+        "R0_um": 1.0,
+        "L_monolayer_10mol_fg": 1.261,
+        "V_bubble_fL": 4.189,
+        "Active_Que_ug_per_uL_gas": 0.301,
+        "Mouse_Dose_at_4p09uL_Gas_mg_kg": 0.0493
+      },
+      {
+        "R0_um": 1.25,
+        "L_monolayer_10mol_fg": 1.971,
+        "V_bubble_fL": 8.181,
+        "Active_Que_ug_per_uL_gas": 0.241,
+        "Mouse_Dose_at_4p09uL_Gas_mg_kg": 0.0394
+      },
+      {
+        "R0_um": 1.75,
+        "L_monolayer_10mol_fg": 3.863,
+        "V_bubble_fL": 22.449,
+        "Active_Que_ug_per_uL_gas": 0.172,
+        "Mouse_Dose_at_4p09uL_Gas_mg_kg": 0.0282
+      },
+      {
+        "R0_um": 2.5,
+        "L_monolayer_10mol_fg": 7.884,
+        "V_bubble_fL": 65.45,
+        "Active_Que_ug_per_uL_gas": 0.12,
+        "Mouse_Dose_at_4p09uL_Gas_mg_kg": 0.0197
+      }
+    ],
+    "np_mb_active_vs_total_mass": {
+      "NP_diameter_nm": 100,
+      "PLGA_density_g_cm3": 1.2,
+      "single_NP_total_mass_fg": 0.628,
+      "drug_loading_wt_pct_range": [
+        5.0,
+        10.0
+      ],
+      "active_drug_per_NP_fg": [
+        0.0314,
+        0.0628
+      ],
+      "tethered_NPs_per_bubble_for_5_to_50fg_active_drug_at_10wt": [
+        80.0,
+        796.0
+      ],
+      "total_tethered_NP_mass_fg_for_50fg_active_drug_at_10wt": 500.0,
+      "projected_surface_coverage_pct_at_796_NPs_on_19p6um2": 31.8
+    },
+    "polydisperse_cavitation_summary": {
+      "Linear_SmallStrain_MD_chi0p55": {
+        "P50_rupture_MPa_1MHz": 0.08,
+        "P_median_Rmax_0p5Rcap_MPa": 0.26,
+        "Mean_x_rupt": 1.031,
+        "Mean_area_strain_at_rupt_pct": 6.4
+      },
+      "MD_Fluctuation_Band_chi0p23_0p60": {
+        "P50_rupture_MPa_1MHz": 0.08,
+        "P_median_Rmax_0p5Rcap_MPa": 0.26,
+        "Mean_x_rupt": 1.043,
+        "Mean_area_strain_at_rupt_pct": 8.8
+      },
+      "MD_HighStrain_Softened_Secant_chi0p08_0p12": {
+        "P50_rupture_MPa_1MHz": 0.12,
+        "P_median_Rmax_0p5Rcap_MPa": 0.26,
+        "Mean_x_rupt": 1.166,
+        "Mean_area_strain_at_rupt_pct": 36.1
+      }
+    },
+    "etot_firstpass_and_fu_audit": [
+      {
+        "alpha_UTMD": 0.0,
+        "E_endo": 0.0,
+        "E_passive_firstpass_pct": 2.26,
+        "E_total_analytic_pct": 2.26,
+        "Cmax_at_50fg_uM": 5.1739,
+        "Lcrit_10uM_nom_fg": 96.6,
+        "Lcrit_24uM_fu0p05_fg": 231.9,
+        "Lcrit_80uM_fu0p015_fg": 773.1,
+        "Peak_Kid_Mass_Pct": 1.13,
+        "RES_Cleared_Pct": 25.2
+      },
+      {
+        "alpha_UTMD": 0.0,
+        "E_endo": 0.05,
+        "E_passive_firstpass_pct": 2.26,
+        "E_total_analytic_pct": 7.15,
+        "Cmax_at_50fg_uM": 15.6649,
+        "Lcrit_10uM_nom_fg": 31.9,
+        "Lcrit_24uM_fu0p05_fg": 76.6,
+        "Lcrit_80uM_fu0p015_fg": 255.3,
+        "Peak_Kid_Mass_Pct": 3.42,
+        "RES_Cleared_Pct": 25.2
+      },
+      {
+        "alpha_UTMD": 0.0,
+        "E_endo": 0.15,
+        "E_passive_firstpass_pct": 2.26,
+        "E_total_analytic_pct": 16.92,
+        "Cmax_at_50fg_uM": 36.6468,
+        "Lcrit_10uM_nom_fg": 13.6,
+        "Lcrit_24uM_fu0p05_fg": 32.7,
+        "Lcrit_80uM_fu0p015_fg": 109.2,
+        "Peak_Kid_Mass_Pct": 8.0,
+        "RES_Cleared_Pct": 25.2
+      },
+      {
+        "alpha_UTMD": 0.0,
+        "E_endo": 0.5,
+        "E_passive_firstpass_pct": 2.26,
+        "E_total_analytic_pct": 51.13,
+        "Cmax_at_50fg_uM": 110.1179,
+        "Lcrit_10uM_nom_fg": 4.5,
+        "Lcrit_24uM_fu0p05_fg": 10.9,
+        "Lcrit_80uM_fu0p015_fg": 36.3,
+        "Peak_Kid_Mass_Pct": 24.04,
+        "RES_Cleared_Pct": 25.2
+      },
+      {
+        "alpha_UTMD": 5.0,
+        "E_endo": 0.0,
+        "E_passive_firstpass_pct": 12.19,
+        "E_total_analytic_pct": 12.19,
+        "Cmax_at_50fg_uM": 10.3185,
+        "Lcrit_10uM_nom_fg": 48.5,
+        "Lcrit_24uM_fu0p05_fg": 116.3,
+        "Lcrit_80uM_fu0p015_fg": 387.7,
+        "Peak_Kid_Mass_Pct": 2.25,
+        "RES_Cleared_Pct": 25.2
+      },
+      {
+        "alpha_UTMD": 5.0,
+        "E_endo": 0.05,
+        "E_passive_firstpass_pct": 12.19,
+        "E_total_analytic_pct": 16.58,
+        "Cmax_at_50fg_uM": 15.2997,
+        "Lcrit_10uM_nom_fg": 32.7,
+        "Lcrit_24uM_fu0p05_fg": 78.4,
+        "Lcrit_80uM_fu0p015_fg": 261.4,
+        "Peak_Kid_Mass_Pct": 3.34,
+        "RES_Cleared_Pct": 25.2
+      },
+      {
+        "alpha_UTMD": 5.0,
+        "E_endo": 0.15,
+        "E_passive_firstpass_pct": 12.19,
+        "E_total_analytic_pct": 25.36,
+        "Cmax_at_50fg_uM": 25.2621,
+        "Lcrit_10uM_nom_fg": 19.8,
+        "Lcrit_24uM_fu0p05_fg": 47.5,
+        "Lcrit_80uM_fu0p015_fg": 158.3,
+        "Peak_Kid_Mass_Pct": 5.52,
+        "RES_Cleared_Pct": 25.2
+      },
+      {
+        "alpha_UTMD": 5.0,
+        "E_endo": 0.5,
+        "E_passive_firstpass_pct": 12.19,
+        "E_total_analytic_pct": 56.09,
+        "Cmax_at_50fg_uM": 61.5595,
+        "Lcrit_10uM_nom_fg": 8.1,
+        "Lcrit_24uM_fu0p05_fg": 19.5,
+        "Lcrit_80uM_fu0p015_fg": 65.0,
+        "Peak_Kid_Mass_Pct": 13.44,
+        "RES_Cleared_Pct": 25.2
+      }
+    ],
+    "leakage_sweep": [
+      {
+        "Leakage_Regime": "Slow (5.8 h, nominal)",
+        "k_mb_leak_per_h": 0.12,
+        "Monolayer_2fg_Cmax_uM": 1.0104,
+        "NPMB_50fg_Cmax_uM": 25.2621,
+        "NPMB_50fg_RTI": 19.95,
+        "Lcrit_10uM_nom_fg": 19.8,
+        "Lcrit_24uM_fu0p05_fg": 47.5
+      },
+      {
+        "Leakage_Regime": "Moderate (30 min)",
+        "k_mb_leak_per_h": 1.39,
+        "Monolayer_2fg_Cmax_uM": 0.9971,
+        "NPMB_50fg_Cmax_uM": 24.9304,
+        "NPMB_50fg_RTI": 19.01,
+        "Lcrit_10uM_nom_fg": 20.1,
+        "Lcrit_24uM_fu0p05_fg": 48.1
+      },
+      {
+        "Leakage_Regime": "Fast (10 min)",
+        "k_mb_leak_per_h": 4.16,
+        "Monolayer_2fg_Cmax_uM": 0.976,
+        "NPMB_50fg_Cmax_uM": 24.3909,
+        "NPMB_50fg_RTI": 17.5,
+        "Lcrit_10uM_nom_fg": 20.5,
+        "Lcrit_24uM_fu0p05_fg": 49.2
+      },
+      {
+        "Leakage_Regime": "Rapid albumin sink (3 min)",
+        "k_mb_leak_per_h": 13.86,
+        "Monolayer_2fg_Cmax_uM": 0.908,
+        "NPMB_50fg_Cmax_uM": 22.6898,
+        "NPMB_50fg_RTI": 14.32,
+        "Lcrit_10uM_nom_fg": 22.0,
+        "Lcrit_24uM_fu0p05_fg": 52.9
+      },
+      {
+        "Leakage_Regime": "Ultra-rapid (1 min)",
+        "k_mb_leak_per_h": 41.59,
+        "Monolayer_2fg_Cmax_uM": 0.7459,
+        "NPMB_50fg_Cmax_uM": 18.6496,
+        "NPMB_50fg_RTI": 9.83,
+        "Lcrit_10uM_nom_fg": 26.8,
+        "Lcrit_24uM_fu0p05_fg": 64.3
+      }
+    ],
+    "np_sustained_release_sweep": [
+      {
+        "NP_Release_Regime": "Instantaneous burst (0 h)",
+        "t_half_rel_h": 0.0,
+        "NPMB_50fg_Cmax_uM": 25.2621,
+        "NPMB_50fg_AUC_uM_h": 15.2808,
+        "NPMB_50fg_T_gt10_h": 0.055,
+        "Lcrit_10uM_Cmax_fg": 19.8,
+        "Lcrit_24uM_Cmax_fg": 47.5,
+        "AUC_pct_of_240uMh": 6.37
+      },
+      {
+        "NP_Release_Regime": "Fast NP release (5 min)",
+        "t_half_rel_h": 0.083,
+        "NPMB_50fg_Cmax_uM": 11.0594,
+        "NPMB_50fg_AUC_uM_h": 15.0495,
+        "NPMB_50fg_T_gt10_h": 0.025,
+        "Lcrit_10uM_Cmax_fg": 45.2,
+        "Lcrit_24uM_Cmax_fg": 108.5,
+        "AUC_pct_of_240uMh": 6.27
+      },
+      {
+        "NP_Release_Regime": "Moderate NP release (15 min)",
+        "t_half_rel_h": 0.25,
+        "NPMB_50fg_Cmax_uM": 9.5049,
+        "NPMB_50fg_AUC_uM_h": 14.6327,
+        "NPMB_50fg_T_gt10_h": 0.0,
+        "Lcrit_10uM_Cmax_fg": 52.6,
+        "Lcrit_24uM_Cmax_fg": 126.3,
+        "AUC_pct_of_240uMh": 6.1
+      },
+      {
+        "NP_Release_Regime": "Sustained PLGA (1 h)",
+        "t_half_rel_h": 1.0,
+        "NPMB_50fg_Cmax_uM": 8.9391,
+        "NPMB_50fg_AUC_uM_h": 14.0789,
+        "NPMB_50fg_T_gt10_h": 0.0,
+        "Lcrit_10uM_Cmax_fg": 55.9,
+        "Lcrit_24uM_Cmax_fg": 134.2,
+        "AUC_pct_of_240uMh": 5.87
+      },
+      {
+        "NP_Release_Regime": "Slow PLGA (6 h)",
+        "t_half_rel_h": 6.0,
+        "NPMB_50fg_Cmax_uM": 8.7991,
+        "NPMB_50fg_AUC_uM_h": 11.3907,
+        "NPMB_50fg_T_gt10_h": 0.0,
+        "Lcrit_10uM_Cmax_fg": 56.8,
+        "Lcrit_24uM_Cmax_fg": 136.4,
+        "AUC_pct_of_240uMh": 4.75
+      }
+    ],
+    "mass_recovery_and_arch3": [
+      {
+        "dose_mg_kg": 2.5,
+        "mass_err": 1.0516291237872793e-08,
+        "cmax_kid_irrad_uM": 1.7274,
+        "auc_kid_irrad_uM_h": 4.2624,
+        "auc_liver_uM_h": 2.5434,
+        "rti": 1.68,
+        "t_above_10uM_h": 0.0,
+        "peak_kid_mass_pct_dose": 0.15,
+        "peak_liv_mass_pct_dose": 13.12,
+        "res_cleared_pct_dose": 0.0,
+        "Regimen": "Arch3_Mouse_2.5mgkg"
+      },
+      {
+        "dose_mg_kg": 10.0,
+        "mass_err": 2.0119579931488262e-08,
+        "cmax_kid_irrad_uM": 6.9097,
+        "auc_kid_irrad_uM_h": 17.0503,
+        "auc_liver_uM_h": 10.1733,
+        "rti": 1.68,
+        "t_above_10uM_h": 0.0,
+        "peak_kid_mass_pct_dose": 0.15,
+        "peak_liv_mass_pct_dose": 13.12,
+        "res_cleared_pct_dose": 0.0,
+        "Regimen": "Arch3_Mouse_10.0mgkg"
+      },
+      {
+        "dose_mg_kg": 14.5,
+        "mass_err": 2.0074822249067625e-08,
+        "cmax_kid_irrad_uM": 10.0192,
+        "auc_kid_irrad_uM_h": 24.7235,
+        "auc_liver_uM_h": 14.7512,
+        "rti": 1.68,
+        "t_above_10uM_h": 0.035,
+        "peak_kid_mass_pct_dose": 0.15,
+        "peak_liv_mass_pct_dose": 13.12,
+        "res_cleared_pct_dose": 0.0,
+        "Regimen": "Arch3_Mouse_14.5mgkg"
+      },
+      {
+        "dose_mg_kg": 35.0,
+        "mass_err": 2.2866215955998217e-10,
+        "cmax_kid_irrad_uM": 24.182,
+        "auc_kid_irrad_uM_h": 59.6758,
+        "auc_liver_uM_h": 35.6044,
+        "rti": 1.68,
+        "t_above_10uM_h": 2.028,
+        "peak_kid_mass_pct_dose": 0.15,
+        "peak_liv_mass_pct_dose": 13.12,
+        "res_cleared_pct_dose": 0.0,
+        "Regimen": "Arch3_Mouse_35.0mgkg"
+      },
+      {
+        "dose_mg_kg": 0.04,
+        "mass_err": 6.237660721808424e-09,
+        "cmax_kid_irrad_uM": 1.0104,
+        "auc_kid_irrad_uM_h": 0.6112,
+        "auc_liver_uM_h": 0.0306,
+        "rti": 19.95,
+        "t_above_10uM_h": 0.0,
+        "peak_kid_mass_pct_dose": 5.51,
+        "peak_liv_mass_pct_dose": 6.49,
+        "res_cleared_pct_dose": 25.2,
+        "Regimen": "Arch1_Monolayer_2fg"
+      },
+      {
+        "dose_mg_kg": 0.12,
+        "mass_err": 1.1722996386254181e-08,
+        "cmax_kid_irrad_uM": 3.0311,
+        "auc_kid_irrad_uM_h": 1.8334,
+        "auc_liver_uM_h": 0.0919,
+        "rti": 19.95,
+        "t_above_10uM_h": 0.0,
+        "peak_kid_mass_pct_dose": 5.52,
+        "peak_liv_mass_pct_dose": 6.49,
+        "res_cleared_pct_dose": 25.2,
+        "Regimen": "Arch2a_LipoMB_6fg"
+      },
+      {
+        "dose_mg_kg": 1.0,
+        "mass_err": 3.875107943604234e-08,
+        "cmax_kid_irrad_uM": 25.2621,
+        "auc_kid_irrad_uM_h": 15.2808,
+        "auc_liver_uM_h": 0.7659,
+        "rti": 19.95,
+        "t_above_10uM_h": 0.055,
+        "peak_kid_mass_pct_dose": 5.52,
+        "peak_liv_mass_pct_dose": 6.49,
+        "res_cleared_pct_dose": 25.2,
+        "Regimen": "Arch2b_NPMB_50fg"
+      },
+      {
+        "dose_mg_kg": 10.0,
+        "mass_err": 1.2723790093150457e-09,
+        "cmax_kid_irrad_uM": 5.2352,
+        "auc_kid_irrad_uM_h": 3.7328,
+        "auc_liver_uM_h": 10.1789,
+        "rti": 0.37,
+        "t_above_10uM_h": 0.0,
+        "peak_kid_mass_pct_dose": 0.11,
+        "peak_liv_mass_pct_dose": 13.13,
+        "res_cleared_pct_dose": 0.0,
+        "Regimen": "IV_Free_10mgkg"
+      }
+    ],
+    "global_monte_carlo_uq": {
+      "n_exact_ode_draws": 600,
+      "Lcrit_nom10_instant_fg": {
+        "med": 16.2,
+        "p05": 6.7,
+        "p95": 45.7
+      },
+      "Lcrit_unbound_instant_fg": {
+        "med": 63.6,
+        "p05": 23.3,
+        "p95": 194.0
+      },
+      "Lcrit_nom10_with_NPrel_fg": {
+        "med": 46.4,
+        "p05": 8.7,
+        "p95": 143.1
+      },
+      "Lcrit_unbound_with_NPrel_fg": {
+        "med": 176.7,
+        "p05": 34.3,
+        "p95": 635.6
+      },
+      "Lcrit_AUC240uMh_instant_fg": {
+        "med": 898.1,
+        "p05": 286.1,
+        "p95": 3105.2
+      },
+      "target_attainment_probabilities": {
+        "Arch1_Monolayer_2fg": {
+          "P_meet_10uM_nom_instant": 0.0,
+          "P_meet_unbound_instant": 0.0,
+          "P_meet_10uM_nom_with_NP_rel": 0.0,
+          "P_meet_unbound_with_NP_rel": 0.0,
+          "P_meet_AUC_240uMh": 0.0
+        },
+        "Arch2a_LipoMB_6fg": {
+          "P_meet_10uM_nom_instant": 0.0267,
+          "P_meet_unbound_instant": 0.0,
+          "P_meet_10uM_nom_with_NP_rel": 0.0083,
+          "P_meet_unbound_with_NP_rel": 0.0,
+          "P_meet_AUC_240uMh": 0.0
+        },
+        "Arch2b_NPMB_50fg": {
+          "P_meet_10uM_nom_instant": 0.96,
+          "P_meet_unbound_instant": 0.355,
+          "P_meet_10uM_nom_with_NP_rel": 0.5217,
+          "P_meet_unbound_with_NP_rel": 0.13,
+          "P_meet_AUC_240uMh": 0.0
+        }
+      },
+      "spearman_sensitivity_nom10_with_rel": {
+        "E_endo (5-50%)": -0.189,
+        "f_u,tis (0.015-0.050)": 0.042,
+        "f_dest (0.30-0.95)": -0.148,
+        "t_half_NP_release (0-1 h)": 0.792,
+        "k_mb_leak (t1/2 3min-5.8h)": 0.034,
+        "alpha_UTMD_PS (0-6)": -0.007,
+        "kp_kid_uncertainty": -0.445,
+        "cl_sys_scale": -0.287
+      },
+      "spearman_sensitivity_unbound_with_rel": {
+        "E_endo (5-50%)": -0.17,
+        "f_u,tis (0.015-0.050)": -0.319,
+        "f_dest (0.30-0.95)": -0.126,
+        "t_half_NP_release (0-1 h)": 0.765,
+        "k_mb_leak (t1/2 3min-5.8h)": 0.041,
+        "alpha_UTMD_PS (0-6)": 0.007,
+        "kp_kid_uncertainty": -0.37,
+        "cl_sys_scale": -0.233
+      },
+      "continuous_Cref_curve": [
+        {
+          "C_ref_total_uM": 1.0,
+          "Lcrit_Instant_Med_fg": 1.6,
+          "Lcrit_Instant_P05_fg": 0.7,
+          "Lcrit_Instant_P95_fg": 4.6,
+          "Lcrit_WithRel_Med_fg": 4.6,
+          "Lcrit_WithRel_P05_fg": 0.9,
+          "Lcrit_WithRel_P95_fg": 14.3,
+          "P_NPMB_50fg_Meets_Instant": 1.0,
+          "P_NPMB_50fg_Meets_WithRel": 1.0
+        },
+        {
+          "C_ref_total_uM": 2.5,
+          "Lcrit_Instant_Med_fg": 4.1,
+          "Lcrit_Instant_P05_fg": 1.7,
+          "Lcrit_Instant_P95_fg": 11.4,
+          "Lcrit_WithRel_Med_fg": 11.6,
+          "Lcrit_WithRel_P05_fg": 2.2,
+          "Lcrit_WithRel_P95_fg": 35.8,
+          "P_NPMB_50fg_Meets_Instant": 1.0,
+          "P_NPMB_50fg_Meets_WithRel": 0.985
+        },
+        {
+          "C_ref_total_uM": 5.0,
+          "Lcrit_Instant_Med_fg": 8.1,
+          "Lcrit_Instant_P05_fg": 3.4,
+          "Lcrit_Instant_P95_fg": 22.9,
+          "Lcrit_WithRel_Med_fg": 23.2,
+          "Lcrit_WithRel_P05_fg": 4.4,
+          "Lcrit_WithRel_P95_fg": 71.6,
+          "P_NPMB_50fg_Meets_Instant": 1.0,
+          "P_NPMB_50fg_Meets_WithRel": 0.86
+        },
+        {
+          "C_ref_total_uM": 10.0,
+          "Lcrit_Instant_Med_fg": 16.2,
+          "Lcrit_Instant_P05_fg": 6.7,
+          "Lcrit_Instant_P95_fg": 45.7,
+          "Lcrit_WithRel_Med_fg": 46.4,
+          "Lcrit_WithRel_P05_fg": 8.7,
+          "Lcrit_WithRel_P95_fg": 143.1,
+          "P_NPMB_50fg_Meets_Instant": 0.96,
+          "P_NPMB_50fg_Meets_WithRel": 0.522
+        },
+        {
+          "C_ref_total_uM": 15.0,
+          "Lcrit_Instant_Med_fg": 24.4,
+          "Lcrit_Instant_P05_fg": 10.1,
+          "Lcrit_Instant_P95_fg": 68.6,
+          "Lcrit_WithRel_Med_fg": 69.6,
+          "Lcrit_WithRel_P05_fg": 13.1,
+          "Lcrit_WithRel_P95_fg": 214.7,
+          "P_NPMB_50fg_Meets_Instant": 0.872,
+          "P_NPMB_50fg_Meets_WithRel": 0.407
+        },
+        {
+          "C_ref_total_uM": 20.0,
+          "Lcrit_Instant_Med_fg": 32.5,
+          "Lcrit_Instant_P05_fg": 13.4,
+          "Lcrit_Instant_P95_fg": 91.5,
+          "Lcrit_WithRel_Med_fg": 92.8,
+          "Lcrit_WithRel_P05_fg": 17.4,
+          "Lcrit_WithRel_P95_fg": 286.3,
+          "P_NPMB_50fg_Meets_Instant": 0.763,
+          "P_NPMB_50fg_Meets_WithRel": 0.313
+        },
+        {
+          "C_ref_total_uM": 24.0,
+          "Lcrit_Instant_Med_fg": 39.0,
+          "Lcrit_Instant_P05_fg": 16.1,
+          "Lcrit_Instant_P95_fg": 109.8,
+          "Lcrit_WithRel_Med_fg": 111.4,
+          "Lcrit_WithRel_P05_fg": 20.9,
+          "Lcrit_WithRel_P95_fg": 343.6,
+          "P_NPMB_50fg_Meets_Instant": 0.63,
+          "P_NPMB_50fg_Meets_WithRel": 0.248
+        },
+        {
+          "C_ref_total_uM": 30.0,
+          "Lcrit_Instant_Med_fg": 48.7,
+          "Lcrit_Instant_P05_fg": 20.1,
+          "Lcrit_Instant_P95_fg": 137.2,
+          "Lcrit_WithRel_Med_fg": 139.2,
+          "Lcrit_WithRel_P05_fg": 26.1,
+          "Lcrit_WithRel_P95_fg": 429.4,
+          "P_NPMB_50fg_Meets_Instant": 0.508,
+          "P_NPMB_50fg_Meets_WithRel": 0.188
+        }
+      ]
+    }
+  },
+  "v3_locked": {
+    "generated_at": "2026-12-15T19:02:23.815605",
+    "stoichiometry_and_thermo": {
+      "unified_R0_range_um": [
+        0.6,
+        2.5
+      ],
+      "lognormal_Sauter_mean_R32_um": 1.626,
+      "dist_integrated_gas_norm_5_to_10mol_ug_per_uL": [
+        0.093,
+        0.185
+      ],
+      "monodisperse_1p25um_gas_norm_5_to_10mol_ug_per_uL": [
+        0.12,
+        0.241
+      ],
+      "static_R0_gt_0p5Rcap_pct": 6.42,
+      "lipo_mb_exact_lipid_mass_fg": 99.6,
+      "burke2011_518_NPs_100nm_1_5_10wt_active_fg": [
+        3.3,
+        16.3,
+        32.5
+      ],
+      "burke2011_518_NPs_150nm_1_5_10wt_active_fg": [
+        11.0,
+        54.9,
+        109.8
+      ],
+      "burke2011_518_NPs_150nm_total_mass_fg": 1098.5,
+      "thermo_lipid_conc_in_1p8mL_blood_uM": 18.11,
+      "thermo_albumin_bound_to_free_ratio": 65.67,
+      "thermo_eq_retained_frac_MD_Kx1792": 8.77e-06,
+      "thermo_eq_retained_frac_ExpMax_logKp3p8": 3.09e-05,
+      "fu_med_10pct_FBS_plasma_dilution_derived": 0.132,
+      "monodisperse_table": [
+        {
+          "R0_um": 0.6,
+          "Static_R0_over_Rcap": 0.141,
+          "Monolayer_10mol_fg": 0.454,
+          "GasNorm_5mol_ug_per_uL": 0.251,
+          "GasNorm_10mol_ug_per_uL": 0.502,
+          "CovPct_796x100nm_NP": 138.2,
+          "CovPct_518x150nm_NP": 202.3
+        },
+        {
+          "R0_um": 0.75,
+          "Static_R0_over_Rcap": 0.176,
+          "Monolayer_10mol_fg": 0.71,
+          "GasNorm_5mol_ug_per_uL": 0.201,
+          "GasNorm_10mol_ug_per_uL": 0.402,
+          "CovPct_796x100nm_NP": 88.4,
+          "CovPct_518x150nm_NP": 129.5
+        },
+        {
+          "R0_um": 1.0,
+          "Static_R0_over_Rcap": 0.235,
+          "Monolayer_10mol_fg": 1.261,
+          "GasNorm_5mol_ug_per_uL": 0.151,
+          "GasNorm_10mol_ug_per_uL": 0.301,
+          "CovPct_796x100nm_NP": 49.8,
+          "CovPct_518x150nm_NP": 72.8
+        },
+        {
+          "R0_um": 1.25,
+          "Static_R0_over_Rcap": 0.294,
+          "Monolayer_10mol_fg": 1.971,
+          "GasNorm_5mol_ug_per_uL": 0.12,
+          "GasNorm_10mol_ug_per_uL": 0.241,
+          "CovPct_796x100nm_NP": 31.8,
+          "CovPct_518x150nm_NP": 46.6
+        },
+        {
+          "R0_um": 1.75,
+          "Static_R0_over_Rcap": 0.412,
+          "Monolayer_10mol_fg": 3.863,
+          "GasNorm_5mol_ug_per_uL": 0.086,
+          "GasNorm_10mol_ug_per_uL": 0.172,
+          "CovPct_796x100nm_NP": 16.2,
+          "CovPct_518x150nm_NP": 23.8
+        },
+        {
+          "R0_um": 2.5,
+          "Static_R0_over_Rcap": 0.588,
+          "Monolayer_10mol_fg": 7.884,
+          "GasNorm_5mol_ug_per_uL": 0.06,
+          "GasNorm_10mol_ug_per_uL": 0.12,
+          "CovPct_796x100nm_NP": 8.0,
+          "CovPct_518x150nm_NP": 11.7
+        }
+      ]
+    },
+    "cavitation_factorial": [
+      {
+        "sigma_break_mN_m": 36.0,
+        "chi_N_m": 0.08,
+        "x_rupt": 1.095,
+        "area_strain_pct": 20.0,
+        "P50_MPa_1MHz": 0.08,
+        "P90_MPa_1MHz": 0.1,
+        "f_rupt_at_0p12MPa": 1.0,
+        "f_rupt_at_0p18MPa": 1.0,
+        "f_rupt_at_0p22MPa": 1.0,
+        "frac_Rmax_gt_0p5Rcap_at_0p18MPa": 0.333,
+        "frac_Rmax_gt_0p5Rcap_at_0p26MPa": 0.583
+      },
+      {
+        "sigma_break_mN_m": 36.0,
+        "chi_N_m": 0.12,
+        "x_rupt": 1.065,
+        "area_strain_pct": 13.3,
+        "P50_MPa_1MHz": 0.06,
+        "P90_MPa_1MHz": 0.08,
+        "f_rupt_at_0p12MPa": 1.0,
+        "f_rupt_at_0p18MPa": 1.0,
+        "f_rupt_at_0p22MPa": 1.0,
+        "frac_Rmax_gt_0p5Rcap_at_0p18MPa": 0.333,
+        "frac_Rmax_gt_0p5Rcap_at_0p26MPa": 0.583
+      },
+      {
+        "sigma_break_mN_m": 36.0,
+        "chi_N_m": 0.25,
+        "x_rupt": 1.032,
+        "area_strain_pct": 6.4,
+        "P50_MPa_1MHz": 0.04,
+        "P90_MPa_1MHz": 0.06,
+        "f_rupt_at_0p12MPa": 1.0,
+        "f_rupt_at_0p18MPa": 1.0,
+        "f_rupt_at_0p22MPa": 1.0,
+        "frac_Rmax_gt_0p5Rcap_at_0p18MPa": 0.333,
+        "frac_Rmax_gt_0p5Rcap_at_0p26MPa": 0.583
+      },
+      {
+        "sigma_break_mN_m": 36.0,
+        "chi_N_m": 0.55,
+        "x_rupt": 1.014,
+        "area_strain_pct": 2.9,
+        "P50_MPa_1MHz": 0.04,
+        "P90_MPa_1MHz": 0.06,
+        "f_rupt_at_0p12MPa": 1.0,
+        "f_rupt_at_0p18MPa": 1.0,
+        "f_rupt_at_0p22MPa": 1.0,
+        "frac_Rmax_gt_0p5Rcap_at_0p18MPa": 0.333,
+        "frac_Rmax_gt_0p5Rcap_at_0p26MPa": 0.583
+      },
+      {
+        "sigma_break_mN_m": 45.0,
+        "chi_N_m": 0.08,
+        "x_rupt": 1.146,
+        "area_strain_pct": 31.2,
+        "P50_MPa_1MHz": 0.12,
+        "P90_MPa_1MHz": 0.16,
+        "f_rupt_at_0p12MPa": 0.75,
+        "f_rupt_at_0p18MPa": 1.0,
+        "f_rupt_at_0p22MPa": 1.0,
+        "frac_Rmax_gt_0p5Rcap_at_0p18MPa": 0.333,
+        "frac_Rmax_gt_0p5Rcap_at_0p26MPa": 0.583
+      },
+      {
+        "sigma_break_mN_m": 45.0,
+        "chi_N_m": 0.12,
+        "x_rupt": 1.099,
+        "area_strain_pct": 20.8,
+        "P50_MPa_1MHz": 0.1,
+        "P90_MPa_1MHz": 0.12,
+        "f_rupt_at_0p12MPa": 0.917,
+        "f_rupt_at_0p18MPa": 1.0,
+        "f_rupt_at_0p22MPa": 1.0,
+        "frac_Rmax_gt_0p5Rcap_at_0p18MPa": 0.333,
+        "frac_Rmax_gt_0p5Rcap_at_0p26MPa": 0.583
+      },
+      {
+        "sigma_break_mN_m": 45.0,
+        "chi_N_m": 0.25,
+        "x_rupt": 1.049,
+        "area_strain_pct": 10.0,
+        "P50_MPa_1MHz": 0.06,
+        "P90_MPa_1MHz": 0.1,
+        "f_rupt_at_0p12MPa": 1.0,
+        "f_rupt_at_0p18MPa": 1.0,
+        "f_rupt_at_0p22MPa": 1.0,
+        "frac_Rmax_gt_0p5Rcap_at_0p18MPa": 0.333,
+        "frac_Rmax_gt_0p5Rcap_at_0p26MPa": 0.583
+      },
+      {
+        "sigma_break_mN_m": 45.0,
+        "chi_N_m": 0.55,
+        "x_rupt": 1.022,
+        "area_strain_pct": 4.5,
+        "P50_MPa_1MHz": 0.06,
+        "P90_MPa_1MHz": 0.08,
+        "f_rupt_at_0p12MPa": 1.0,
+        "f_rupt_at_0p18MPa": 1.0,
+        "f_rupt_at_0p22MPa": 1.0,
+        "frac_Rmax_gt_0p5Rcap_at_0p18MPa": 0.333,
+        "frac_Rmax_gt_0p5Rcap_at_0p26MPa": 0.583
+      },
+      {
+        "sigma_break_mN_m": 55.0,
+        "chi_N_m": 0.08,
+        "x_rupt": 1.199,
+        "area_strain_pct": 43.7,
+        "P50_MPa_1MHz": 0.14,
+        "P90_MPa_1MHz": 0.22,
+        "f_rupt_at_0p12MPa": 0.333,
+        "f_rupt_at_0p18MPa": 0.875,
+        "f_rupt_at_0p22MPa": 0.958,
+        "frac_Rmax_gt_0p5Rcap_at_0p18MPa": 0.333,
+        "frac_Rmax_gt_0p5Rcap_at_0p26MPa": 0.583
+      },
+      {
+        "sigma_break_mN_m": 55.0,
+        "chi_N_m": 0.12,
+        "x_rupt": 1.137,
+        "area_strain_pct": 29.2,
+        "P50_MPa_1MHz": 0.12,
+        "P90_MPa_1MHz": 0.16,
+        "f_rupt_at_0p12MPa": 0.625,
+        "f_rupt_at_0p18MPa": 0.958,
+        "f_rupt_at_0p22MPa": 1.0,
+        "frac_Rmax_gt_0p5Rcap_at_0p18MPa": 0.333,
+        "frac_Rmax_gt_0p5Rcap_at_0p26MPa": 0.583
+      },
+      {
+        "sigma_break_mN_m": 55.0,
+        "chi_N_m": 0.25,
+        "x_rupt": 1.068,
+        "area_strain_pct": 14.0,
+        "P50_MPa_1MHz": 0.1,
+        "P90_MPa_1MHz": 0.12,
+        "f_rupt_at_0p12MPa": 0.917,
+        "f_rupt_at_0p18MPa": 1.0,
+        "f_rupt_at_0p22MPa": 1.0,
+        "frac_Rmax_gt_0p5Rcap_at_0p18MPa": 0.333,
+        "frac_Rmax_gt_0p5Rcap_at_0p26MPa": 0.583
+      },
+      {
+        "sigma_break_mN_m": 55.0,
+        "chi_N_m": 0.55,
+        "x_rupt": 1.031,
+        "area_strain_pct": 6.4,
+        "P50_MPa_1MHz": 0.08,
+        "P90_MPa_1MHz": 0.12,
+        "f_rupt_at_0p12MPa": 0.958,
+        "f_rupt_at_0p18MPa": 1.0,
+        "f_rupt_at_0p22MPa": 1.0,
+        "frac_Rmax_gt_0p5Rcap_at_0p18MPa": 0.333,
+        "frac_Rmax_gt_0p5Rcap_at_0p26MPa": 0.583
+      },
+      {
+        "sigma_break_mN_m": 72.0,
+        "chi_N_m": 0.08,
+        "x_rupt": 1.285,
+        "area_strain_pct": 65.0,
+        "P50_MPa_1MHz": 0.18,
+        "P90_MPa_1MHz": 0.26,
+        "f_rupt_at_0p12MPa": 0.042,
+        "f_rupt_at_0p18MPa": 0.542,
+        "f_rupt_at_0p22MPa": 0.792,
+        "frac_Rmax_gt_0p5Rcap_at_0p18MPa": 0.333,
+        "frac_Rmax_gt_0p5Rcap_at_0p26MPa": 0.583
+      },
+      {
+        "sigma_break_mN_m": 72.0,
+        "chi_N_m": 0.12,
+        "x_rupt": 1.197,
+        "area_strain_pct": 43.3,
+        "P50_MPa_1MHz": 0.16,
+        "P90_MPa_1MHz": 0.22,
+        "f_rupt_at_0p12MPa": 0.208,
+        "f_rupt_at_0p18MPa": 0.75,
+        "f_rupt_at_0p22MPa": 0.917,
+        "frac_Rmax_gt_0p5Rcap_at_0p18MPa": 0.333,
+        "frac_Rmax_gt_0p5Rcap_at_0p26MPa": 0.583
+      },
+      {
+        "sigma_break_mN_m": 72.0,
+        "chi_N_m": 0.25,
+        "x_rupt": 1.099,
+        "area_strain_pct": 20.8,
+        "P50_MPa_1MHz": 0.12,
+        "P90_MPa_1MHz": 0.18,
+        "f_rupt_at_0p12MPa": 0.542,
+        "f_rupt_at_0p18MPa": 0.917,
+        "f_rupt_at_0p22MPa": 1.0,
+        "frac_Rmax_gt_0p5Rcap_at_0p18MPa": 0.333,
+        "frac_Rmax_gt_0p5Rcap_at_0p26MPa": 0.583
+      },
+      {
+        "sigma_break_mN_m": 72.0,
+        "chi_N_m": 0.55,
+        "x_rupt": 1.046,
+        "area_strain_pct": 9.5,
+        "P50_MPa_1MHz": 0.1,
+        "P90_MPa_1MHz": 0.16,
+        "f_rupt_at_0p12MPa": 0.75,
+        "f_rupt_at_0p18MPa": 0.958,
+        "f_rupt_at_0p22MPa": 1.0,
+        "frac_Rmax_gt_0p5Rcap_at_0p18MPa": 0.333,
+        "frac_Rmax_gt_0p5Rcap_at_0p26MPa": 0.583
+      }
+    ],
+    "cavitation_quad_vs_mc300_conv": {
+      "P_0.10MPa": {
+        "quad24_f_rupt": 0.125,
+        "mc300_f_rupt": 0.143,
+        "abs_diff": 0.018,
+        "mc300_frac_Rmax_gt_0p5Rcap": 0.177
+      },
+      "P_0.12MPa": {
+        "quad24_f_rupt": 0.333,
+        "mc300_f_rupt": 0.33,
+        "abs_diff": 0.003,
+        "mc300_frac_Rmax_gt_0p5Rcap": 0.197
+      },
+      "P_0.14MPa": {
+        "quad24_f_rupt": 0.583,
+        "mc300_f_rupt": 0.57,
+        "abs_diff": 0.013,
+        "mc300_frac_Rmax_gt_0p5Rcap": 0.21
+      },
+      "P_0.18MPa": {
+        "quad24_f_rupt": 0.875,
+        "mc300_f_rupt": 0.89,
+        "abs_diff": 0.015,
+        "mc300_frac_Rmax_gt_0p5Rcap": 0.31
+      },
+      "P_0.26MPa": {
+        "quad24_f_rupt": 1.0,
+        "mc300_f_rupt": 1.0,
+        "abs_diff": 0.0,
+        "mc300_frac_Rmax_gt_0p5Rcap": 0.55
+      }
+    },
+    "ode_13state_unit_tests": {
+      "max_rel_mass_error_24h": 4.138516286166123e-08,
+      "dose_linearity_50fg_over_2fg": 25.0058,
+      "f_dest_0_zero_leak_kid_Cmax_uM": 0.0,
+      "E_endo_1p0_Cmax_paren_uM": 111.6429,
+      "paren_vs_interstitial_Cmax_at_50fg_instant": [
+        25.4384,
+        109.4679
+      ]
+    },
+    "corrected_np_release_24h": [
+      {
+        "Release_Regime": "Instantaneous free-drug burst (0 h)",
+        "t_half_rel_h": 0.0,
+        "Cmax_Paren_uM": 25.4384,
+        "Cmax_Int_uM": 109.4679,
+        "AUC24_uM_h": 15.5158,
+        "AUC24_pct_of_240": 6.46,
+        "T_gt10_h": 0.05,
+        "RTI_24h": 20.28,
+        "Lcrit_10uM_fg": 19.7,
+        "Lcrit_24uM_fu0p05_fg": 47.2,
+        "Lcrit_80uM_fu0p015_fg": 157.2
+      },
+      {
+        "Release_Regime": "Fast NP (5 min)",
+        "t_half_rel_h": 0.083,
+        "Cmax_Paren_uM": 4.4454,
+        "Cmax_Int_uM": 16.1523,
+        "AUC24_uM_h": 10.0327,
+        "AUC24_pct_of_240": 4.18,
+        "T_gt10_h": 0.0,
+        "RTI_24h": 14.86,
+        "Lcrit_10uM_fg": 112.5,
+        "Lcrit_24uM_fu0p05_fg": 269.9,
+        "Lcrit_80uM_fu0p015_fg": 899.8
+      },
+      {
+        "Release_Regime": "Moderate NP (15 min)",
+        "t_half_rel_h": 0.25,
+        "Cmax_Paren_uM": 3.2398,
+        "Cmax_Int_uM": 6.977,
+        "AUC24_uM_h": 9.319,
+        "AUC24_pct_of_240": 3.88,
+        "T_gt10_h": 0.0,
+        "RTI_24h": 16.9,
+        "Lcrit_10uM_fg": 154.3,
+        "Lcrit_24uM_fu0p05_fg": 370.4,
+        "Lcrit_80uM_fu0p015_fg": 1234.6
+      },
+      {
+        "Release_Regime": "PLGA (1 h)",
+        "t_half_rel_h": 1.0,
+        "Cmax_Paren_uM": 1.9804,
+        "Cmax_Int_uM": 4.5762,
+        "AUC24_uM_h": 8.5076,
+        "AUC24_pct_of_240": 3.54,
+        "T_gt10_h": 0.0,
+        "RTI_24h": 25.46,
+        "Lcrit_10uM_fg": 252.5,
+        "Lcrit_24uM_fu0p05_fg": 605.9,
+        "Lcrit_80uM_fu0p015_fg": 2019.8
+      },
+      {
+        "Release_Regime": "PLGA (6 h)",
+        "t_half_rel_h": 6.0,
+        "Cmax_Paren_uM": 0.5846,
+        "Cmax_Int_uM": 1.3534,
+        "AUC24_uM_h": 7.4378,
+        "AUC24_pct_of_240": 3.1,
+        "T_gt10_h": 0.0,
+        "RTI_24h": 46.54,
+        "Lcrit_10uM_fg": 855.3,
+        "Lcrit_24uM_fu0p05_fg": 2052.7,
+        "Lcrit_80uM_fu0p015_fg": 6842.3
+      },
+      {
+        "Release_Regime": "Slow PLGA (12 h)",
+        "t_half_rel_h": 12.0,
+        "Cmax_Paren_uM": 0.3379,
+        "Cmax_Int_uM": 0.7329,
+        "AUC24_uM_h": 5.7921,
+        "AUC24_pct_of_240": 2.41,
+        "T_gt10_h": 0.0,
+        "RTI_24h": 50.64,
+        "Lcrit_10uM_fg": 1479.7,
+        "Lcrit_24uM_fu0p05_fg": 3551.3,
+        "Lcrit_80uM_fu0p015_fg": 11837.8
+      }
+    ],
+    "res_routing_sensitivity": [
+      {
+        "RES_to_Liver_Free_Agly_Frac": 0.0,
+        "Cmax_Kid_uM": 25.4384,
+        "AUC24_Kid": 15.5158,
+        "AUC24_Liv": 0.7652,
+        "RTI_24h": 20.28
+      },
+      {
+        "RES_to_Liver_Free_Agly_Frac": 0.5,
+        "Cmax_Kid_uM": 25.4626,
+        "AUC24_Kid": 15.6953,
+        "AUC24_Liv": 1.0449,
+        "RTI_24h": 15.02
+      },
+      {
+        "RES_to_Liver_Free_Agly_Frac": 1.0,
+        "Cmax_Kid_uM": 25.4862,
+        "AUC24_Kid": 15.8827,
+        "AUC24_Liv": 1.3243,
+        "RTI_24h": 11.99
+      }
+    ],
+    "n_mb_axis": [
+      {
+        "N_MB": "3.06e+07",
+        "Note": "Clinical Definity equiv (10 uL/kg = 0.25 uL gas)",
+        "Lcrit_10uM_Instant_fg": 323.5,
+        "Lcrit_10uM_15minRel_fg": 2521.2,
+        "Lcrit_24uM_Instant_fg": 776.1
+      },
+      {
+        "N_MB": "1.00e+08",
+        "Note": "Preclinical low (0.82 uL, 33 uL/kg)",
+        "Lcrit_10uM_Instant_fg": 99.0,
+        "Lcrit_10uM_15minRel_fg": 771.5,
+        "Lcrit_24uM_Instant_fg": 237.5
+      },
+      {
+        "N_MB": "2.00e+08",
+        "Note": "Preclinical mod-low (1.64 uL, 65 uL/kg)",
+        "Lcrit_10uM_Instant_fg": 49.5,
+        "Lcrit_10uM_15minRel_fg": 385.8,
+        "Lcrit_24uM_Instant_fg": 118.8
+      },
+      {
+        "N_MB": "5.00e+08",
+        "Note": "Preclinical nominal (4.09 uL, 164 uL/kg)",
+        "Lcrit_10uM_Instant_fg": 19.8,
+        "Lcrit_10uM_15minRel_fg": 154.3,
+        "Lcrit_24uM_Instant_fg": 47.5
+      },
+      {
+        "N_MB": "1.00e+09",
+        "Note": "Preclinical high (8.18 uL, 327 uL/kg)",
+        "Lcrit_10uM_Instant_fg": 9.9,
+        "Lcrit_10uM_15minRel_fg": 77.2,
+        "Lcrit_24uM_Instant_fg": 23.8
+      }
+    ],
+    "coupled_mc_uq_v3": {
+      "n_draws": 2000,
+      "coupled_f_rupt_med_UI90": [
+        1.0,
+        0.451,
+        1.0
+      ],
+      "coupled_f_payload_med_UI90": [
+        0.625,
+        0.28,
+        0.944
+      ],
+      "prior_sensitivity_table": [
+        {
+          "Prior_Regime": "Pure_Instantaneous_Burst (0 h)",
+          "Lcrit_nom10_fg": {
+            "med": 16.4,
+            "p05": 7.2,
+            "p95": 50.4,
+            "med_N600": 15.8
+          },
+          "Lcrit_unbound_fg": {
+            "med": 72.6,
+            "p05": 23.2,
+            "p95": 299.1
+          },
+          "Lcrit_AUC240_fg": {
+            "med": 866.6,
+            "p05": 304.4,
+            "p95": 3398.7
+          },
+          "Attainment_2fg_nom": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95_text": "< 0.15% (1-sided 95% UB)"
+          },
+          "Attainment_6fg_nom": {
+            "k_of_N": "32/2000",
+            "pct": 1.6,
+            "ci95_text": "1.1\u20132.2%"
+          },
+          "Attainment_25fg_nom": {
+            "k_of_N": "1446/2000",
+            "pct": 72.3,
+            "ci95_text": "70.2\u201374.3%"
+          },
+          "Attainment_50fg_nom": {
+            "k_of_N": "1897/2000",
+            "pct": 94.85,
+            "ci95_text": "93.8\u201395.8%"
+          },
+          "Attainment_50fg_unb": {
+            "k_of_N": "624/2000",
+            "pct": 31.2,
+            "ci95_text": "29.2\u201333.2%"
+          },
+          "Attainment_50fg_auc240": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95_text": "< 0.15% (1-sided 95% UB)"
+          }
+        },
+        {
+          "Prior_Regime": "Pure_Fast_NP_Release (5 min-1 h)",
+          "Lcrit_nom10_fg": {
+            "med": 122.6,
+            "p05": 34.9,
+            "p95": 589.6,
+            "med_N600": 119.9
+          },
+          "Lcrit_unbound_fg": {
+            "med": 541.8,
+            "p05": 121.1,
+            "p95": 2975.2
+          },
+          "Lcrit_AUC240_fg": {
+            "med": 1135.4,
+            "p05": 370.2,
+            "p95": 5278.2
+          },
+          "Attainment_2fg_nom": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95_text": "< 0.15% (1-sided 95% UB)"
+          },
+          "Attainment_6fg_nom": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95_text": "< 0.15% (1-sided 95% UB)"
+          },
+          "Attainment_25fg_nom": {
+            "k_of_N": "32/2000",
+            "pct": 1.6,
+            "ci95_text": "1.1\u20132.1%"
+          },
+          "Attainment_50fg_nom": {
+            "k_of_N": "257/2000",
+            "pct": 12.85,
+            "ci95_text": "11.5\u201314.3%"
+          },
+          "Attainment_50fg_unb": {
+            "k_of_N": "5/2000",
+            "pct": 0.25,
+            "ci95_text": "0.1\u20130.5%"
+          },
+          "Attainment_50fg_auc240": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95_text": "< 0.15% (1-sided 95% UB)"
+          }
+        },
+        {
+          "Prior_Regime": "Pure_PLGA_Release (15 min-12 h)",
+          "Lcrit_nom10_fg": {
+            "med": 337.8,
+            "p05": 68.9,
+            "p95": 1981.0,
+            "med_N600": 325.8
+          },
+          "Lcrit_unbound_fg": {
+            "med": 1472.1,
+            "p05": 256.4,
+            "p95": 9912.2
+          },
+          "Lcrit_AUC240_fg": {
+            "med": 1240.6,
+            "p05": 406.1,
+            "p95": 5695.1
+          },
+          "Attainment_2fg_nom": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95_text": "< 0.15% (1-sided 95% UB)"
+          },
+          "Attainment_6fg_nom": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95_text": "< 0.15% (1-sided 95% UB)"
+          },
+          "Attainment_25fg_nom": {
+            "k_of_N": "1/2000",
+            "pct": 0.05,
+            "ci95_text": "0.0\u20130.1%"
+          },
+          "Attainment_50fg_nom": {
+            "k_of_N": "34/2000",
+            "pct": 1.7,
+            "ci95_text": "1.1\u20132.3%"
+          },
+          "Attainment_50fg_unb": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95_text": "< 0.15% (1-sided 95% UB)"
+          },
+          "Attainment_50fg_auc240": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95_text": "< 0.15% (1-sided 95% UB)"
+          }
+        },
+        {
+          "Prior_Regime": "StressTest_WideKp_Instant (0.5x-2x Kp)",
+          "Lcrit_nom10_fg": {
+            "med": 16.7,
+            "p05": 6.9,
+            "p95": 53.4,
+            "med_N600": 16.7
+          },
+          "Lcrit_unbound_fg": {
+            "med": 73.4,
+            "p05": 23.1,
+            "p95": 303.9
+          },
+          "Lcrit_AUC240_fg": {
+            "med": 866.6,
+            "p05": 304.4,
+            "p95": 3398.7
+          },
+          "Attainment_2fg_nom": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95_text": "< 0.15% (1-sided 95% UB)"
+          },
+          "Attainment_6fg_nom": {
+            "k_of_N": "36/2000",
+            "pct": 1.8,
+            "ci95_text": "1.2\u20132.4%"
+          },
+          "Attainment_25fg_nom": {
+            "k_of_N": "1455/2000",
+            "pct": 72.75,
+            "ci95_text": "70.7\u201374.7%"
+          },
+          "Attainment_50fg_nom": {
+            "k_of_N": "1883/2000",
+            "pct": 94.15,
+            "ci95_text": "93.2\u201395.1%"
+          },
+          "Attainment_50fg_unb": {
+            "k_of_N": "628/2000",
+            "pct": 31.4,
+            "ci95_text": "29.4\u201333.6%"
+          },
+          "Attainment_50fg_auc240": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95_text": "< 0.15% (1-sided 95% UB)"
+          }
+        },
+        {
+          "Prior_Regime": "StressTest_WideKp_FastNP (0.5x-2x Kp)",
+          "Lcrit_nom10_fg": {
+            "med": 127.5,
+            "p05": 32.7,
+            "p95": 633.0,
+            "med_N600": 122.5
+          },
+          "Lcrit_unbound_fg": {
+            "med": 541.6,
+            "p05": 117.7,
+            "p95": 3208.7
+          },
+          "Lcrit_AUC240_fg": {
+            "med": 1135.4,
+            "p05": 370.2,
+            "p95": 5278.2
+          },
+          "Attainment_2fg_nom": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95_text": "< 0.15% (1-sided 95% UB)"
+          },
+          "Attainment_6fg_nom": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95_text": "< 0.15% (1-sided 95% UB)"
+          },
+          "Attainment_25fg_nom": {
+            "k_of_N": "40/2000",
+            "pct": 2.0,
+            "ci95_text": "1.4\u20132.6%"
+          },
+          "Attainment_50fg_nom": {
+            "k_of_N": "296/2000",
+            "pct": 14.8,
+            "ci95_text": "13.4\u201316.6%"
+          },
+          "Attainment_50fg_unb": {
+            "k_of_N": "5/2000",
+            "pct": 0.25,
+            "ci95_text": "0.1\u20130.5%"
+          },
+          "Attainment_50fg_auc240": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95_text": "< 0.15% (1-sided 95% UB)"
+          }
+        }
+      ],
+      "spearman_PLGA_unbound": {
+        "NP Release t_1/2,rel (15m-12h)": 0.574,
+        "Endothelial Capture E_endo (5-50%)": -0.457,
+        "Tissue Unbound f_u,tis (0.015-0.05)": -0.278,
+        "Renal Kp Uncertainty": -0.396,
+        "Coupled Payload Release (f_rupt*eta)": -0.17,
+        "Medium Unbound f_u,med (0.08-0.20)": 0.261,
+        "Pre-US Leakage k_leak (1m-5.8h)": 0.082,
+        "Systemic Clearance Scale": -0.212,
+        "PS Gain alpha_UTMD (0-6)": -0.041
+      },
+      "arch3_symmetric_mc": {
+        "Arch3_10mgkg_Cmax_med_UI90_uM": [
+          6.27,
+          4.66,
+          9.98
+        ],
+        "Arch3_10mgkg_attain_10uM": {
+          "k_of_N": "98/2000",
+          "pct": 4.9,
+          "ci95_text": "4.0\u20135.8%"
+        },
+        "Arch3_14p5mgkg_Cmax_med_UI90_uM": [
+          9.1,
+          6.75,
+          14.48
+        ],
+        "Arch3_14p5mgkg_attain_10uM": {
+          "k_of_N": "682/2000",
+          "pct": 34.1,
+          "ci95_text": "31.9\u201336.1%"
+        },
+        "Arch3_14p5mgkg_attain_unbound": {
+          "k_of_N": "0/2000",
+          "pct": 0.0,
+          "ci95_text": "< 0.15% (1-sided 95% UB)"
+        },
+        "Arch3_Spearman_alpha_UTMD": 0.377,
+        "Arch3_Spearman_cl_sys": -0.304
+      },
+      "continuous_Cref_3priors": [
+        {
+          "C_ref_uM": 1.0,
+          "Inst_Med": 1.6,
+          "Inst_P05": 0.7,
+          "Inst_P95": 5.0,
+          "FastNP_Med": 12.3,
+          "FastNP_P05": 3.5,
+          "FastNP_P95": 59.0,
+          "PLGA_Med": 33.8,
+          "PLGA_P05": 6.9,
+          "PLGA_P95": 198.1
+        },
+        {
+          "C_ref_uM": 2.5,
+          "Inst_Med": 4.1,
+          "Inst_P05": 1.8,
+          "Inst_P95": 12.6,
+          "FastNP_Med": 30.6,
+          "FastNP_P05": 8.7,
+          "FastNP_P95": 147.4,
+          "PLGA_Med": 84.4,
+          "PLGA_P05": 17.2,
+          "PLGA_P95": 495.2
+        },
+        {
+          "C_ref_uM": 5.0,
+          "Inst_Med": 8.2,
+          "Inst_P05": 3.6,
+          "Inst_P95": 25.2,
+          "FastNP_Med": 61.3,
+          "FastNP_P05": 17.4,
+          "FastNP_P95": 294.8,
+          "PLGA_Med": 168.9,
+          "PLGA_P05": 34.4,
+          "PLGA_P95": 990.5
+        },
+        {
+          "C_ref_uM": 10.0,
+          "Inst_Med": 16.4,
+          "Inst_P05": 7.2,
+          "Inst_P95": 50.4,
+          "FastNP_Med": 122.6,
+          "FastNP_P05": 34.9,
+          "FastNP_P95": 589.6,
+          "PLGA_Med": 337.8,
+          "PLGA_P05": 68.9,
+          "PLGA_P95": 1981.0
+        },
+        {
+          "C_ref_uM": 15.0,
+          "Inst_Med": 24.6,
+          "Inst_P05": 10.7,
+          "Inst_P95": 75.7,
+          "FastNP_Med": 183.9,
+          "FastNP_P05": 52.3,
+          "FastNP_P95": 884.3,
+          "PLGA_Med": 506.7,
+          "PLGA_P05": 103.3,
+          "PLGA_P95": 2971.5
+        },
+        {
+          "C_ref_uM": 20.0,
+          "Inst_Med": 32.9,
+          "Inst_P05": 14.3,
+          "Inst_P95": 100.9,
+          "FastNP_Med": 245.2,
+          "FastNP_P05": 69.7,
+          "FastNP_P95": 1179.1,
+          "PLGA_Med": 675.6,
+          "PLGA_P05": 137.8,
+          "PLGA_P95": 3962.0
+        },
+        {
+          "C_ref_uM": 24.0,
+          "Inst_Med": 39.4,
+          "Inst_P05": 17.2,
+          "Inst_P95": 121.1,
+          "FastNP_Med": 294.2,
+          "FastNP_P05": 83.7,
+          "FastNP_P95": 1415.0,
+          "PLGA_Med": 810.7,
+          "PLGA_P05": 165.3,
+          "PLGA_P95": 4754.4
+        },
+        {
+          "C_ref_uM": 30.0,
+          "Inst_Med": 49.3,
+          "Inst_P05": 21.5,
+          "Inst_P95": 151.3,
+          "FastNP_Med": 367.8,
+          "FastNP_P05": 104.6,
+          "FastNP_P95": 1768.7,
+          "PLGA_Med": 1013.3,
+          "PLGA_P05": 206.6,
+          "PLGA_P95": 5942.9
+        }
+      ]
+    }
+  },
+  "v4_final": {
+    "generated_at": "2026-12-15T19:40:04.519242",
+    "stoichiometry_v4": {
+      "unified_R0_range_um": [
+        0.6,
+        2.5
+      ],
+      "Sauter_R32_um": 1.627,
+      "E_V_fL": 13.262,
+      "V_mono_125_fL": 8.181,
+      "vol_ratio_poly_over_mono": 1.621,
+      "V_gas_preclin_uL": 4.091,
+      "V_gas_preclin_uL_per_kg": 163.6,
+      "N_MB_poly_at_4p09uL": "3.084e+08",
+      "N_MB_mono_at_4p09uL": "5.000e+08",
+      "static_R0_gt_0p5Rcap_pct": 6.48,
+      "mono_gas_5_10mol_poly_ug_per_uL": [
+        0.093,
+        0.185
+      ],
+      "mono_gas_5_10mol_mono_ug_per_uL": [
+        0.12,
+        0.241
+      ],
+      "sauter_penalty_pct": 23.1,
+      "V_kid_irrad_mL": 0.1806,
+      "total_mono_10mol_poly_ug": 0.757,
+      "total_mono_10mol_mono_ug": 0.985,
+      "single_kidney_100pct_dep_Cmax_poly_uM": 13.87,
+      "single_kidney_100pct_dep_Cmax_mono_uM": 18.05,
+      "req_single_kidney_dep_pct_poly_10_25_40uM": [
+        72.1,
+        180.2,
+        288.3
+      ],
+      "req_single_kidney_dep_pct_mono_10_40uM": [
+        55.4,
+        221.6
+      ],
+      "carrier_gas_norm_poly_ug_per_uL": {
+        "Monolayer_10mol": 0.185,
+        "Lipo_MB_area_scaled": 0.563,
+        "NP_MB_50fg_comparator_area_scaled": 4.7,
+        "Burke_518x150nm_5wt_area_scaled": 5.16,
+        "RSA_55pct_cap_100nm_5wt": 4.06,
+        "RSA_55pct_cap_100nm_10wt": 8.12,
+        "RSA_55pct_cap_150nm_5wt": 6.09
+      },
+      "RSA_55pct_limits_at_1p25um": {
+        "max_100nm_NPs": 1375,
+        "max_100nm_10wt_active_fg": 86.4,
+        "max_150nm_NPs": 611,
+        "max_150nm_5wt_active_fg": 64.8,
+        "burke_518x150nm_cov_pct": 46.6
+      },
+      "FDA_Definity_clinical_bolus_25g_mouse": {
+        "suspension_uL": 0.25,
+        "max_bubbles": "3.00e+06",
+        "gas_uL": 0.0375,
+        "gas_uL_per_kg": 1.5,
+        "preclin_4p09uL_over_Definity_ratio": 109.1
+      },
+      "albumin_sink_thermo": {
+        "poly_monolayer_lipid_uM": 13.92,
+        "poly_lipo_mb_lipid_uM": 42.28,
+        "mono_eq_ret_MD_Kx1792": 6.74e-06,
+        "mono_eq_ret_Exp_mol_3p8": 2.37e-05,
+        "mono_eq_ret_Exp_volx40_3p8": 0.000949,
+        "lipo_eq_ret_MD_Kx1792": 2.05e-05,
+        "lipo_eq_ret_Exp_volx40_3p8": 0.00288
+      },
+      "FBS_10pct_fu_med_proxy": {
+        "range_from_15_25gL_FBS": [
+          0.196,
+          0.233,
+          0.289
+        ],
+        "unified_nominal": 0.2,
+        "mc_prior": [
+          0.1,
+          0.3
+        ],
+        "unbound_conc_at_10uM_nom_uM": 2.0,
+        "equiv_renal_total_at_fu0p05_uM": 40.0,
+        "equiv_renal_total_at_fu0p015_uM": 133.3
+      }
+    },
+    "cavitation_massweighted_factorial": [
+      {
+        "sigma_break_mN_m": 36.0,
+        "chi_N_m": 0.08,
+        "x_rupt": 1.095,
+        "P50_num_MPa": 0.08,
+        "P50_mass_MPa": 0.08,
+        "P90_mass_MPa": 0.1,
+        "f_mass_0p12": 1.0,
+        "f_mass_0p18": 1.0,
+        "f_mass_lowconf_0p18": 0.403,
+        "f_wall_0p18": 0.333
+      },
+      {
+        "sigma_break_mN_m": 36.0,
+        "chi_N_m": 0.12,
+        "x_rupt": 1.065,
+        "P50_num_MPa": 0.06,
+        "P50_mass_MPa": 0.06,
+        "P90_mass_MPa": 0.08,
+        "f_mass_0p12": 1.0,
+        "f_mass_0p18": 1.0,
+        "f_mass_lowconf_0p18": 0.403,
+        "f_wall_0p18": 0.333
+      },
+      {
+        "sigma_break_mN_m": 36.0,
+        "chi_N_m": 0.25,
+        "x_rupt": 1.032,
+        "P50_num_MPa": 0.04,
+        "P50_mass_MPa": 0.04,
+        "P90_mass_MPa": 0.06,
+        "f_mass_0p12": 1.0,
+        "f_mass_0p18": 1.0,
+        "f_mass_lowconf_0p18": 0.403,
+        "f_wall_0p18": 0.333
+      },
+      {
+        "sigma_break_mN_m": 36.0,
+        "chi_N_m": 0.55,
+        "x_rupt": 1.014,
+        "P50_num_MPa": 0.04,
+        "P50_mass_MPa": 0.04,
+        "P90_mass_MPa": 0.04,
+        "f_mass_0p12": 1.0,
+        "f_mass_0p18": 1.0,
+        "f_mass_lowconf_0p18": 0.403,
+        "f_wall_0p18": 0.333
+      },
+      {
+        "sigma_break_mN_m": 45.0,
+        "chi_N_m": 0.08,
+        "x_rupt": 1.146,
+        "P50_num_MPa": 0.12,
+        "P50_mass_MPa": 0.1,
+        "P90_mass_MPa": 0.12,
+        "f_mass_0p12": 0.913,
+        "f_mass_0p18": 1.0,
+        "f_mass_lowconf_0p18": 0.403,
+        "f_wall_0p18": 0.333
+      },
+      {
+        "sigma_break_mN_m": 45.0,
+        "chi_N_m": 0.12,
+        "x_rupt": 1.099,
+        "P50_num_MPa": 0.1,
+        "P50_mass_MPa": 0.08,
+        "P90_mass_MPa": 0.1,
+        "f_mass_0p12": 0.981,
+        "f_mass_0p18": 1.0,
+        "f_mass_lowconf_0p18": 0.403,
+        "f_wall_0p18": 0.333
+      },
+      {
+        "sigma_break_mN_m": 45.0,
+        "chi_N_m": 0.25,
+        "x_rupt": 1.049,
+        "P50_num_MPa": 0.06,
+        "P50_mass_MPa": 0.06,
+        "P90_mass_MPa": 0.08,
+        "f_mass_0p12": 1.0,
+        "f_mass_0p18": 1.0,
+        "f_mass_lowconf_0p18": 0.403,
+        "f_wall_0p18": 0.333
+      },
+      {
+        "sigma_break_mN_m": 45.0,
+        "chi_N_m": 0.55,
+        "x_rupt": 1.022,
+        "P50_num_MPa": 0.06,
+        "P50_mass_MPa": 0.04,
+        "P90_mass_MPa": 0.06,
+        "f_mass_0p12": 1.0,
+        "f_mass_0p18": 1.0,
+        "f_mass_lowconf_0p18": 0.403,
+        "f_wall_0p18": 0.333
+      },
+      {
+        "sigma_break_mN_m": 55.0,
+        "chi_N_m": 0.08,
+        "x_rupt": 1.199,
+        "P50_num_MPa": 0.14,
+        "P50_mass_MPa": 0.12,
+        "P90_mass_MPa": 0.16,
+        "f_mass_0p12": 0.597,
+        "f_mass_0p18": 0.967,
+        "f_mass_lowconf_0p18": 0.37,
+        "f_wall_0p18": 0.333
+      },
+      {
+        "sigma_break_mN_m": 55.0,
+        "chi_N_m": 0.12,
+        "x_rupt": 1.137,
+        "P50_num_MPa": 0.12,
+        "P50_mass_MPa": 0.1,
+        "P90_mass_MPa": 0.14,
+        "f_mass_0p12": 0.842,
+        "f_mass_0p18": 0.992,
+        "f_mass_lowconf_0p18": 0.395,
+        "f_wall_0p18": 0.333
+      },
+      {
+        "sigma_break_mN_m": 55.0,
+        "chi_N_m": 0.25,
+        "x_rupt": 1.068,
+        "P50_num_MPa": 0.1,
+        "P50_mass_MPa": 0.08,
+        "P90_mass_MPa": 0.1,
+        "f_mass_0p12": 0.981,
+        "f_mass_0p18": 1.0,
+        "f_mass_lowconf_0p18": 0.403,
+        "f_wall_0p18": 0.333
+      },
+      {
+        "sigma_break_mN_m": 55.0,
+        "chi_N_m": 0.55,
+        "x_rupt": 1.031,
+        "P50_num_MPa": 0.08,
+        "P50_mass_MPa": 0.06,
+        "P90_mass_MPa": 0.1,
+        "f_mass_0p12": 0.992,
+        "f_mass_0p18": 1.0,
+        "f_mass_lowconf_0p18": 0.403,
+        "f_wall_0p18": 0.333
+      },
+      {
+        "sigma_break_mN_m": 72.0,
+        "chi_N_m": 0.08,
+        "x_rupt": 1.285,
+        "P50_num_MPa": 0.18,
+        "P50_mass_MPa": 0.16,
+        "P90_mass_MPa": 0.22,
+        "f_mass_0p12": 0.133,
+        "f_mass_0p18": 0.784,
+        "f_mass_lowconf_0p18": 0.187,
+        "f_wall_0p18": 0.333
+      },
+      {
+        "sigma_break_mN_m": 72.0,
+        "chi_N_m": 0.12,
+        "x_rupt": 1.197,
+        "P50_num_MPa": 0.16,
+        "P50_mass_MPa": 0.14,
+        "P90_mass_MPa": 0.18,
+        "f_mass_0p12": 0.443,
+        "f_mass_0p18": 0.913,
+        "f_mass_lowconf_0p18": 0.316,
+        "f_wall_0p18": 0.333
+      },
+      {
+        "sigma_break_mN_m": 72.0,
+        "chi_N_m": 0.25,
+        "x_rupt": 1.099,
+        "P50_num_MPa": 0.12,
+        "P50_mass_MPa": 0.1,
+        "P90_mass_MPa": 0.14,
+        "f_mass_0p12": 0.784,
+        "f_mass_0p18": 0.981,
+        "f_mass_lowconf_0p18": 0.383,
+        "f_wall_0p18": 0.333
+      },
+      {
+        "sigma_break_mN_m": 72.0,
+        "chi_N_m": 0.55,
+        "x_rupt": 1.046,
+        "P50_num_MPa": 0.1,
+        "P50_mass_MPa": 0.1,
+        "P90_mass_MPa": 0.12,
+        "f_mass_0p12": 0.913,
+        "f_mass_0p18": 0.992,
+        "f_mass_lowconf_0p18": 0.395,
+        "f_wall_0p18": 0.333
+      }
+    ],
+    "unit_tests_v4": {
+      "max_rel_mass_error_24h": 8.499844088658872e-08,
+      "linearity_ratio_err_pct": 0.0137,
+      "zero_burst_leak_cmax": 0.0
+    },
+    "iv_free_matched_at_npmb_dose": {
+      "dose_mg_kg": 0.769,
+      "mass_err": 7.983401730505499e-10,
+      "cmax_kid_uM": 0.4026,
+      "cmax_int_uM": 1.7818,
+      "cmax_pl_uM": 57.8285,
+      "auc24_kid_uM_h": 0.2899,
+      "auc24_liv_uM_h": 0.777,
+      "auc24_pl_uM_h": 0.4283,
+      "rti_liv_24h": 0.37,
+      "rti_pl_24h": 0.68
+    },
+    "deterministic_release_gains_50pctRES": [
+      {
+        "Regime": "Idealized Free-Drug Burst (0 h)",
+        "t_half_h": 0.0,
+        "Dose_mg_kg": 0.769,
+        "Cmax_Kid_uM": 19.4505,
+        "Cmax_Int_uM": 83.1431,
+        "Gain_Cmax_vs_IV": 48.31,
+        "AUC24_Kid": 12.07,
+        "AUC24_pct_240": 5.03,
+        "Gain_AUC_vs_IV": 41.64,
+        "RTI_Liv_50pctRES": 15.02,
+        "RTI_Pl_24h": 49.26,
+        "Mcrit_10uM_ug_uL": 2.42,
+        "Mcrit_25uM_ug_uL": 6.04,
+        "Mcrit_40uM_unb_ug_uL": 9.67
+      },
+      {
+        "Regime": "Fast NP (5 min)",
+        "t_half_h": 0.083,
+        "Dose_mg_kg": 0.769,
+        "Cmax_Kid_uM": 3.4829,
+        "Cmax_Int_uM": 12.6103,
+        "Gain_Cmax_vs_IV": 8.65,
+        "AUC24_Kid": 7.8968,
+        "AUC24_pct_240": 3.29,
+        "Gain_AUC_vs_IV": 27.24,
+        "RTI_Liv_50pctRES": 9.73,
+        "RTI_Pl_24h": 33.44,
+        "Mcrit_10uM_ug_uL": 13.49,
+        "Mcrit_25uM_ug_uL": 33.74,
+        "Mcrit_40uM_unb_ug_uL": 53.98
+      },
+      {
+        "Regime": "Moderate NP (15 min)",
+        "t_half_h": 0.25,
+        "Dose_mg_kg": 0.769,
+        "Cmax_Kid_uM": 2.569,
+        "Cmax_Int_uM": 5.5831,
+        "Gain_Cmax_vs_IV": 6.38,
+        "AUC24_Kid": 7.3883,
+        "AUC24_pct_240": 3.08,
+        "Gain_AUC_vs_IV": 25.49,
+        "RTI_Liv_50pctRES": 9.01,
+        "RTI_Pl_24h": 33.84,
+        "Mcrit_10uM_ug_uL": 18.3,
+        "Mcrit_25uM_ug_uL": 45.74,
+        "Mcrit_40uM_unb_ug_uL": 73.18
+      },
+      {
+        "Regime": "PLGA (1 h)",
+        "t_half_h": 1.0,
+        "Dose_mg_kg": 0.769,
+        "Cmax_Kid_uM": 1.5933,
+        "Cmax_Int_uM": 3.5885,
+        "Gain_Cmax_vs_IV": 3.96,
+        "AUC24_Kid": 6.8178,
+        "AUC24_pct_240": 2.84,
+        "Gain_AUC_vs_IV": 23.52,
+        "RTI_Liv_50pctRES": 8.17,
+        "RTI_Pl_24h": 36.47,
+        "Mcrit_10uM_ug_uL": 29.5,
+        "Mcrit_25uM_ug_uL": 73.75,
+        "Mcrit_40uM_unb_ug_uL": 117.99
+      },
+      {
+        "Regime": "PLGA (6 h)",
+        "t_half_h": 6.0,
+        "Dose_mg_kg": 0.769,
+        "Cmax_Kid_uM": 0.4949,
+        "Cmax_Int_uM": 1.0876,
+        "Gain_Cmax_vs_IV": 1.23,
+        "AUC24_Kid": 6.021,
+        "AUC24_pct_240": 2.51,
+        "Gain_AUC_vs_IV": 20.77,
+        "RTI_Liv_50pctRES": 7.17,
+        "RTI_Pl_24h": 37.45,
+        "Mcrit_10uM_ug_uL": 94.97,
+        "Mcrit_25uM_ug_uL": 237.42,
+        "Mcrit_40uM_unb_ug_uL": 379.87
+      },
+      {
+        "Regime": "Slow PLGA (12 h)",
+        "t_half_h": 12.0,
+        "Dose_mg_kg": 0.769,
+        "Cmax_Kid_uM": 0.2943,
+        "Cmax_Int_uM": 0.6087,
+        "Gain_Cmax_vs_IV": 0.73,
+        "AUC24_Kid": 4.7597,
+        "AUC24_pct_240": 1.98,
+        "Gain_AUC_vs_IV": 16.42,
+        "RTI_Liv_50pctRES": 5.77,
+        "RTI_Pl_24h": 31.45,
+        "Mcrit_10uM_ug_uL": 159.7,
+        "Mcrit_25uM_ug_uL": 399.25,
+        "Mcrit_40uM_unb_ug_uL": 638.8
+      }
+    ],
+    "res_routing_sensitivity_both_pools": [
+      {
+        "Regime": "Burst_0h",
+        "RES_to_Liver_Frac": 0.0,
+        "Cmax_Kid_uM": 19.4304,
+        "AUC24_Kid": 11.9313,
+        "AUC24_Liv": 0.5884,
+        "RTI_Liv_24h": 20.28
+      },
+      {
+        "Regime": "Burst_0h",
+        "RES_to_Liver_Frac": 0.5,
+        "Cmax_Kid_uM": 19.4505,
+        "AUC24_Kid": 12.07,
+        "AUC24_Liv": 0.8034,
+        "RTI_Liv_24h": 15.02
+      },
+      {
+        "Regime": "Burst_0h",
+        "RES_to_Liver_Frac": 1.0,
+        "Cmax_Kid_uM": 19.4707,
+        "AUC24_Kid": 12.2104,
+        "AUC24_Liv": 1.0184,
+        "RTI_Liv_24h": 11.99
+      },
+      {
+        "Regime": "PLGA_1h",
+        "RES_to_Liver_Frac": 0.0,
+        "Cmax_Kid_uM": 1.5233,
+        "AUC24_Kid": 6.5449,
+        "AUC24_Liv": 0.257,
+        "RTI_Liv_24h": 25.46
+      },
+      {
+        "Regime": "PLGA_1h",
+        "RES_to_Liver_Frac": 0.5,
+        "Cmax_Kid_uM": 1.5933,
+        "AUC24_Kid": 6.8178,
+        "AUC24_Liv": 0.8347,
+        "RTI_Liv_24h": 8.17
+      },
+      {
+        "Regime": "PLGA_1h",
+        "RES_to_Liver_Frac": 1.0,
+        "Cmax_Kid_uM": 1.6642,
+        "AUC24_Kid": 7.0909,
+        "AUC24_Liv": 1.4124,
+        "RTI_Liv_24h": 5.02
+      },
+      {
+        "Regime": "PLGA_6h",
+        "RES_to_Liver_Frac": 0.0,
+        "Cmax_Kid_uM": 0.4493,
+        "AUC24_Kid": 5.7165,
+        "AUC24_Liv": 0.1228,
+        "RTI_Liv_24h": 46.54
+      },
+      {
+        "Regime": "PLGA_6h",
+        "RES_to_Liver_Frac": 0.5,
+        "Cmax_Kid_uM": 0.4949,
+        "AUC24_Kid": 6.021,
+        "AUC24_Liv": 0.8401,
+        "RTI_Liv_24h": 7.17
+      },
+      {
+        "Regime": "PLGA_6h",
+        "RES_to_Liver_Frac": 1.0,
+        "Cmax_Kid_uM": 0.5552,
+        "AUC24_Kid": 6.3265,
+        "AUC24_Liv": 1.5573,
+        "RTI_Liv_24h": 4.06
+      }
+    ],
+    "seconds_scale_leakage_sweep": [
+      {
+        "t_half_leak": "10 s",
+        "k_leak_h_inv": 249.53,
+        "Cmax_Kid_uM": 6.6604,
+        "RTI_Liv_24h": 3.54,
+        "Mcrit_10uM_ug_uL": 7.06
+      },
+      {
+        "t_half_leak": "30 s",
+        "k_leak_h_inv": 83.18,
+        "Cmax_Kid_uM": 11.3946,
+        "RTI_Liv_24h": 6.55,
+        "Mcrit_10uM_ug_uL": 4.12
+      },
+      {
+        "t_half_leak": "1 min",
+        "k_leak_h_inv": 41.59,
+        "Cmax_Kid_uM": 14.4697,
+        "RTI_Liv_24h": 9.12,
+        "Mcrit_10uM_ug_uL": 3.25
+      },
+      {
+        "t_half_leak": "3 min",
+        "k_leak_h_inv": 13.86,
+        "Cmax_Kid_uM": 17.2118,
+        "RTI_Liv_24h": 12.48,
+        "Mcrit_10uM_ug_uL": 2.73
+      },
+      {
+        "t_half_leak": "5.8 h",
+        "k_leak_h_inv": 0.12,
+        "Cmax_Kid_uM": 19.4506,
+        "RTI_Liv_24h": 15.02,
+        "Mcrit_10uM_ug_uL": 2.42
+      }
+    ],
+    "gas_volume_axis": [
+      {
+        "Gas_Scenario": "FDA Definity 10 uL/kg susp (1.5 uL/kg gas)",
+        "V_gas_uL": 0.0375,
+        "Mcrit_10uM_Burst_ug_uL": 263.6,
+        "Mcrit_10uM_15mNP_ug_uL": 2000.0
+      },
+      {
+        "Gas_Scenario": "10 uL/kg gas-volume scenario",
+        "V_gas_uL": 0.25,
+        "Mcrit_10uM_Burst_ug_uL": 39.55,
+        "Mcrit_10uM_15mNP_ug_uL": 299.4
+      },
+      {
+        "Gas_Scenario": "Preclinical low (65 uL/kg gas)",
+        "V_gas_uL": 1.636,
+        "Mcrit_10uM_Burst_ug_uL": 6.04,
+        "Mcrit_10uM_15mNP_ug_uL": 45.7
+      },
+      {
+        "Gas_Scenario": "Preclinical nominal (164 uL/kg gas)",
+        "V_gas_uL": 4.0906,
+        "Mcrit_10uM_Burst_ug_uL": 2.42,
+        "Mcrit_10uM_15mNP_ug_uL": 18.3
+      },
+      {
+        "Gas_Scenario": "Preclinical high (327 uL/kg gas)",
+        "V_gas_uL": 8.1812,
+        "Mcrit_10uM_Burst_ug_uL": 1.21,
+        "Mcrit_10uM_15mNP_ug_uL": 9.1
+      }
+    ],
+    "coupled_mc_uq_v4": {
+      "n_draws": 2000,
+      "coupled_f_rupt_mass_med_UI90": [
+        0.977,
+        0.724,
+        1.0
+      ],
+      "coupled_f_rupt_lowconf_med_UI90": [
+        0.366,
+        0.251,
+        0.542
+      ],
+      "coupled_f_payload_mass_med_UI90": [
+        0.645,
+        0.397,
+        0.942
+      ],
+      "prior_sensitivity_table": [
+        {
+          "Prior_Regime": "Idealized_FreeDrug_Burst (0 h, non-PLGA ceiling)",
+          "Mcrit_nom10_ug_uL": {
+            "med": 2.26,
+            "p05": 0.89,
+            "p95": 7.35,
+            "UI90_ratio": 8.2
+          },
+          "Mcrit_nom25_ug_uL": {
+            "med": 5.64,
+            "p05": 2.23,
+            "p95": 18.37
+          },
+          "Mcrit_unb10_ug_uL": {
+            "med": 13.92,
+            "p05": 4.22,
+            "p95": 54.6
+          },
+          "Mcrit_auc240_ug_uL": {
+            "med": 130.35,
+            "p05": 41.25,
+            "p95": 545.7
+          },
+          "Equiv_100nm_10wt_at_med_M10": {
+            "N_NPs_at_1p25um": 382,
+            "Surface_Cov_pct": 15.3,
+            "Exceeds_55pct_RSA_Jamming": false
+          },
+          "RTI_24h_med_UI90": [
+            11.95,
+            3.15,
+            31.44
+          ],
+          "Attain_Mono_0p185_nom10": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_Lipo_0p562_nom10": {
+            "k_of_N": "4/2000",
+            "pct": 0.2,
+            "ci95": "0.1\u20130.5%"
+          },
+          "Attain_NP50_4p70_nom10": {
+            "k_of_N": "1704/2000",
+            "pct": 85.2,
+            "ci95": "83.6\u201386.7%"
+          },
+          "Attain_RSA_8p12_nom10": {
+            "k_of_N": "1930/2000",
+            "pct": 96.5,
+            "ci95": "95.6\u201397.3%"
+          },
+          "Attain_NP50_4p70_nom25": {
+            "k_of_N": "796/2000",
+            "pct": 39.8,
+            "ci95": "37.6\u201342.0%"
+          },
+          "Attain_NP50_4p70_unb10": {
+            "k_of_N": "143/2000",
+            "pct": 7.15,
+            "ci95": "6.1\u20138.4%"
+          },
+          "Attain_NP50_4p70_auc240": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          }
+        },
+        {
+          "Prior_Regime": "Fast_NP_Release (5 min-1 h, Wide E_endo 5-50%)",
+          "Mcrit_nom10_ug_uL": {
+            "med": 17.58,
+            "p05": 4.35,
+            "p95": 77.04,
+            "UI90_ratio": 17.7
+          },
+          "Mcrit_nom25_ug_uL": {
+            "med": 43.94,
+            "p05": 10.88,
+            "p95": 192.59
+          },
+          "Mcrit_unb10_ug_uL": {
+            "med": 107.92,
+            "p05": 22.27,
+            "p95": 557.35
+          },
+          "Mcrit_auc240_ug_uL": {
+            "med": 165.89,
+            "p05": 48.13,
+            "p95": 727.64
+          },
+          "Equiv_100nm_10wt_at_med_M10": {
+            "N_NPs_at_1p25um": 2976,
+            "Surface_Cov_pct": 119.0,
+            "Exceeds_55pct_RSA_Jamming": true
+          },
+          "RTI_24h_med_UI90": [
+            9.07,
+            2.35,
+            26.08
+          ],
+          "Attain_Mono_0p185_nom10": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_Lipo_0p562_nom10": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_NP50_4p70_nom10": {
+            "k_of_N": "123/2000",
+            "pct": 6.15,
+            "ci95": "5.1\u20137.3%"
+          },
+          "Attain_RSA_8p12_nom10": {
+            "k_of_N": "372/2000",
+            "pct": 18.6,
+            "ci95": "16.9\u201320.4%"
+          },
+          "Attain_NP50_4p70_nom25": {
+            "k_of_N": "3/2000",
+            "pct": 0.15,
+            "ci95": "0.0\u20130.4%"
+          },
+          "Attain_NP50_4p70_unb10": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_NP50_4p70_auc240": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          }
+        },
+        {
+          "Prior_Regime": "Slow_Release_PLGA (15 min-12 h, Wide E_endo 5-50%)",
+          "Mcrit_nom10_ug_uL": {
+            "med": 47.64,
+            "p05": 8.5,
+            "p95": 190.52,
+            "UI90_ratio": 22.4
+          },
+          "Mcrit_nom25_ug_uL": {
+            "med": 119.1,
+            "p05": 21.24,
+            "p95": 476.31
+          },
+          "Mcrit_unb10_ug_uL": {
+            "med": 284.87,
+            "p05": 44.45,
+            "p95": 1400.53
+          },
+          "Mcrit_auc240_ug_uL": {
+            "med": 184.4,
+            "p05": 51.42,
+            "p95": 792.64
+          },
+          "Equiv_100nm_10wt_at_med_M10": {
+            "N_NPs_at_1p25um": 8066,
+            "Surface_Cov_pct": 322.6,
+            "Exceeds_55pct_RSA_Jamming": true
+          },
+          "RTI_24h_med_UI90": [
+            8.27,
+            2.15,
+            23.72
+          ],
+          "Attain_Mono_0p185_nom10": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_Lipo_0p562_nom10": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_NP50_4p70_nom10": {
+            "k_of_N": "18/2000",
+            "pct": 0.9,
+            "ci95": "0.5\u20131.4%"
+          },
+          "Attain_RSA_8p12_nom10": {
+            "k_of_N": "94/2000",
+            "pct": 4.7,
+            "ci95": "3.8\u20135.7%"
+          },
+          "Attain_NP50_4p70_nom25": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_NP50_4p70_unb10": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_NP50_4p70_auc240": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          }
+        },
+        {
+          "Prior_Regime": "Fast_NP_Release + Burke_Anchored_E_endo (2-15%)",
+          "Mcrit_nom10_ug_uL": {
+            "med": 45.22,
+            "p05": 14.17,
+            "p95": 125.81,
+            "UI90_ratio": 8.9
+          },
+          "Mcrit_nom25_ug_uL": {
+            "med": 113.05,
+            "p05": 35.42,
+            "p95": 314.52
+          },
+          "Mcrit_unb10_ug_uL": {
+            "med": 269.74,
+            "p05": 67.85,
+            "p95": 1007.88
+          },
+          "Mcrit_auc240_ug_uL": {
+            "med": 436.43,
+            "p05": 150.74,
+            "p95": 1350.26
+          },
+          "Equiv_100nm_10wt_at_med_M10": {
+            "N_NPs_at_1p25um": 7656,
+            "Surface_Cov_pct": 306.2,
+            "Exceeds_55pct_RSA_Jamming": true
+          },
+          "RTI_24h_med_UI90": [
+            3.41,
+            1.28,
+            8.39
+          ],
+          "Attain_Mono_0p185_nom10": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_Lipo_0p562_nom10": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_NP50_4p70_nom10": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_RSA_8p12_nom10": {
+            "k_of_N": "12/2000",
+            "pct": 0.6,
+            "ci95": "0.3\u20131.0%"
+          },
+          "Attain_NP50_4p70_nom25": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_NP50_4p70_unb10": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_NP50_4p70_auc240": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          }
+        },
+        {
+          "Prior_Regime": "Slow_Release_PLGA + Burke_Anchored_E_endo (2-15%)",
+          "Mcrit_nom10_ug_uL": {
+            "med": 96.33,
+            "p05": 25.69,
+            "p95": 321.71,
+            "UI90_ratio": 12.5
+          },
+          "Mcrit_nom25_ug_uL": {
+            "med": 240.83,
+            "p05": 64.23,
+            "p95": 804.27
+          },
+          "Mcrit_unb10_ug_uL": {
+            "med": 610.28,
+            "p05": 130.03,
+            "p95": 2442.9
+          },
+          "Mcrit_auc240_ug_uL": {
+            "med": 477.34,
+            "p05": 159.22,
+            "p95": 1547.25
+          },
+          "Equiv_100nm_10wt_at_med_M10": {
+            "N_NPs_at_1p25um": 16310,
+            "Surface_Cov_pct": 652.4,
+            "Exceeds_55pct_RSA_Jamming": true
+          },
+          "RTI_24h_med_UI90": [
+            3.05,
+            1.13,
+            7.5
+          ],
+          "Attain_Mono_0p185_nom10": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_Lipo_0p562_nom10": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_NP50_4p70_nom10": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_RSA_8p12_nom10": {
+            "k_of_N": "1/2000",
+            "pct": 0.05,
+            "ci95": "0.0\u20130.3%"
+          },
+          "Attain_NP50_4p70_nom25": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_NP50_4p70_unb10": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_NP50_4p70_auc240": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          }
+        },
+        {
+          "Prior_Regime": "Fast_NP_Release + Low_Confinement_Only (Rmax/Rcap<=0.50)",
+          "Mcrit_nom10_ug_uL": {
+            "med": 31.32,
+            "p05": 7.23,
+            "p95": 103.21,
+            "UI90_ratio": 14.3
+          },
+          "Mcrit_nom25_ug_uL": {
+            "med": 78.3,
+            "p05": 18.07,
+            "p95": 258.02
+          },
+          "Mcrit_unb10_ug_uL": {
+            "med": 185.98,
+            "p05": 37.58,
+            "p95": 795.36
+          },
+          "Mcrit_auc240_ug_uL": {
+            "med": 297.66,
+            "p05": 79.64,
+            "p95": 1193.52
+          },
+          "Equiv_100nm_10wt_at_med_M10": {
+            "N_NPs_at_1p25um": 5303,
+            "Surface_Cov_pct": 212.1,
+            "Exceeds_55pct_RSA_Jamming": true
+          },
+          "RTI_24h_med_UI90": [
+            5.1,
+            1.48,
+            15.38
+          ],
+          "Attain_Mono_0p185_nom10": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_Lipo_0p562_nom10": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_NP50_4p70_nom10": {
+            "k_of_N": "23/2000",
+            "pct": 1.15,
+            "ci95": "0.7\u20131.7%"
+          },
+          "Attain_RSA_8p12_nom10": {
+            "k_of_N": "127/2000",
+            "pct": 6.35,
+            "ci95": "5.3\u20137.5%"
+          },
+          "Attain_NP50_4p70_nom25": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_NP50_4p70_unb10": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_NP50_4p70_auc240": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          }
+        },
+        {
+          "Prior_Regime": "StressTest_100x_Kp (0.1x-10x) + FreeDrug_Burst",
+          "Mcrit_nom10_ug_uL": {
+            "med": 2.51,
+            "p05": 0.67,
+            "p95": 12.6,
+            "UI90_ratio": 18.9
+          },
+          "Mcrit_nom25_ug_uL": {
+            "med": 6.28,
+            "p05": 1.67,
+            "p95": 31.5
+          },
+          "Mcrit_unb10_ug_uL": {
+            "med": 15.23,
+            "p05": 3.48,
+            "p95": 89.16
+          },
+          "Mcrit_auc240_ug_uL": {
+            "med": 140.41,
+            "p05": 13.72,
+            "p95": 1679.06
+          },
+          "Equiv_100nm_10wt_at_med_M10": {
+            "N_NPs_at_1p25um": 426,
+            "Surface_Cov_pct": 17.0,
+            "Exceeds_55pct_RSA_Jamming": false
+          },
+          "RTI_24h_med_UI90": [
+            11.04,
+            1.0,
+            100.81
+          ],
+          "Attain_Mono_0p185_nom10": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_Lipo_0p562_nom10": {
+            "k_of_N": "44/2000",
+            "pct": 2.2,
+            "ci95": "1.6\u20132.9%"
+          },
+          "Attain_NP50_4p70_nom10": {
+            "k_of_N": "1490/2000",
+            "pct": 74.5,
+            "ci95": "72.5\u201376.4%"
+          },
+          "Attain_RSA_8p12_nom10": {
+            "k_of_N": "1767/2000",
+            "pct": 88.35,
+            "ci95": "86.9\u201389.7%"
+          },
+          "Attain_NP50_4p70_nom25": {
+            "k_of_N": "773/2000",
+            "pct": 38.65,
+            "ci95": "36.5\u201340.8%"
+          },
+          "Attain_NP50_4p70_unb10": {
+            "k_of_N": "205/2000",
+            "pct": 10.25,
+            "ci95": "9.0\u201311.7%"
+          },
+          "Attain_NP50_4p70_auc240": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          }
+        },
+        {
+          "Prior_Regime": "StressTest_100x_Kp (0.1x-10x) + Fast_NP_Release",
+          "Mcrit_nom10_ug_uL": {
+            "med": 18.56,
+            "p05": 2.03,
+            "p95": 197.81,
+            "UI90_ratio": 97.5
+          },
+          "Mcrit_nom25_ug_uL": {
+            "med": 46.4,
+            "p05": 5.07,
+            "p95": 494.53
+          },
+          "Mcrit_unb10_ug_uL": {
+            "med": 114.18,
+            "p05": 10.74,
+            "p95": 1369.47
+          },
+          "Mcrit_auc240_ug_uL": {
+            "med": 183.85,
+            "p05": 16.32,
+            "p95": 2110.94
+          },
+          "Equiv_100nm_10wt_at_med_M10": {
+            "N_NPs_at_1p25um": 3142,
+            "Surface_Cov_pct": 125.7,
+            "Exceeds_55pct_RSA_Jamming": true
+          },
+          "RTI_24h_med_UI90": [
+            8.21,
+            0.7,
+            83.31
+          ],
+          "Attain_Mono_0p185_nom10": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_Lipo_0p562_nom10": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_NP50_4p70_nom10": {
+            "k_of_N": "384/2000",
+            "pct": 19.2,
+            "ci95": "17.5\u201321.0%"
+          },
+          "Attain_RSA_8p12_nom10": {
+            "k_of_N": "642/2000",
+            "pct": 32.1,
+            "ci95": "30.1\u201334.2%"
+          },
+          "Attain_NP50_4p70_nom25": {
+            "k_of_N": "82/2000",
+            "pct": 4.1,
+            "ci95": "3.3\u20135.1%"
+          },
+          "Attain_NP50_4p70_unb10": {
+            "k_of_N": "17/2000",
+            "pct": 0.85,
+            "ci95": "0.5\u20131.4%"
+          },
+          "Attain_NP50_4p70_auc240": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          }
+        }
+      ],
+      "relative_gains_vs_IV_Free": {
+        "NP_MB_0p77mgkg_vs_Matched_IV_Free": {
+          "dose_mg_kg": 0.769,
+          "FreeDrugBurst_Cmax_gain_med_UI90": [
+            50.94,
+            15.56,
+            131.36
+          ],
+          "FreeDrugBurst_AUC_gain_med_UI90": [
+            33.5,
+            9.06,
+            77.29
+          ],
+          "FastNP_Cmax_gain_med_UI90": [
+            6.61,
+            1.55,
+            24.82
+          ],
+          "FastNP_AUC_gain_med_UI90": [
+            25.84,
+            6.76,
+            67.26
+          ],
+          "SlowPLGA_Cmax_gain_med_UI90": [
+            2.42,
+            0.64,
+            13.27
+          ],
+          "SlowPLGA_AUC_gain_med_UI90": [
+            23.59,
+            6.29,
+            61.86
+          ],
+          "IV_Free_RTI_liv_med_UI90": [
+            0.37,
+            0.23,
+            0.6
+          ]
+        },
+        "Arch3_vs_Matched_IV_Free": {
+          "IV_Free_10mgkg_Cmax_med_UI90": [
+            5.28,
+            4.1,
+            7.33
+          ],
+          "Arch3_10mgkg_Cmax_med_UI90": [
+            6.31,
+            4.65,
+            9.82
+          ],
+          "Arch3_10mgkg_attain_10uM": {
+            "k_of_N": "84/2000",
+            "pct": 4.2,
+            "ci95": "3.4\u20135.2%"
+          },
+          "IV_Free_10mgkg_attain_10uM": {
+            "k_of_N": "1/2000",
+            "pct": 0.05,
+            "ci95": "0.0\u20130.3%"
+          },
+          "IV_Free_14p5mgkg_Cmax_med_UI90": [
+            7.65,
+            5.94,
+            10.63
+          ],
+          "Arch3_14p5mgkg_Cmax_med_UI90": [
+            9.16,
+            6.74,
+            14.24
+          ],
+          "Arch3_14p5mgkg_attain_10uM": {
+            "k_of_N": "702/2000",
+            "pct": 35.1,
+            "ci95": "33.0\u201337.2%"
+          },
+          "IV_Free_14p5mgkg_attain_10uM": {
+            "k_of_N": "171/2000",
+            "pct": 8.55,
+            "ci95": "7.4\u20139.9%"
+          },
+          "Arch3_14p5mgkg_attain_unb": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Arch3_US_Cmax_net_gain_med_UI90": [
+            1.21,
+            1.03,
+            1.44
+          ],
+          "Arch3_US_AUC_net_gain_med_UI90": [
+            2.81,
+            1.18,
+            4.6
+          ],
+          "Arch3_RTI_liv_med_UI90": [
+            0.99,
+            0.41,
+            2.08
+          ]
+        }
+      },
+      "spearman_slow_unbound_with_sec_leak": {
+        "NP Release t_1/2,rel (15m-12h)": 0.586,
+        "Endothelial Capture E_endo (5-50%)": -0.409,
+        "Pre-US Leakage k_leak (10s-5.8h)": 0.209,
+        "Renal Kp Uncertainty": -0.434,
+        "Tissue Unbound f_u,tis (0.015-0.05)": -0.292,
+        "Medium Unbound f_u,med (0.10-0.30)": 0.289,
+        "Systemic Clearance Scale": -0.199,
+        "Mass-Weighted f_rupt*eta_transfer": -0.081,
+        "PS Gain alpha_UTMD (0-6)": 0.006
+      },
+      "continuous_Mcrit_Cref": [
+        {
+          "C_ref_uM": 1.0,
+          "Burst_Med": 0.23,
+          "Burst_P05": 0.09,
+          "Burst_P95": 0.73,
+          "FastNP_Med": 1.76,
+          "FastNP_P05": 0.44,
+          "FastNP_P95": 7.7,
+          "SlowPLGA_Med": 4.76,
+          "SlowPLGA_P05": 0.85,
+          "SlowPLGA_P95": 19.05
+        },
+        {
+          "C_ref_uM": 2.5,
+          "Burst_Med": 0.56,
+          "Burst_P05": 0.22,
+          "Burst_P95": 1.84,
+          "FastNP_Med": 4.39,
+          "FastNP_P05": 1.09,
+          "FastNP_P95": 19.26,
+          "SlowPLGA_Med": 11.91,
+          "SlowPLGA_P05": 2.12,
+          "SlowPLGA_P95": 47.63
+        },
+        {
+          "C_ref_uM": 5.0,
+          "Burst_Med": 1.13,
+          "Burst_P05": 0.45,
+          "Burst_P95": 3.67,
+          "FastNP_Med": 8.79,
+          "FastNP_P05": 2.18,
+          "FastNP_P95": 38.52,
+          "SlowPLGA_Med": 23.82,
+          "SlowPLGA_P05": 4.25,
+          "SlowPLGA_P95": 95.26
+        },
+        {
+          "C_ref_uM": 10.0,
+          "Burst_Med": 2.26,
+          "Burst_P05": 0.89,
+          "Burst_P95": 7.35,
+          "FastNP_Med": 17.58,
+          "FastNP_P05": 4.35,
+          "FastNP_P95": 77.04,
+          "SlowPLGA_Med": 47.64,
+          "SlowPLGA_P05": 8.5,
+          "SlowPLGA_P95": 190.52
+        },
+        {
+          "C_ref_uM": 15.0,
+          "Burst_Med": 3.39,
+          "Burst_P05": 1.34,
+          "Burst_P95": 11.02,
+          "FastNP_Med": 26.37,
+          "FastNP_P05": 6.53,
+          "FastNP_P95": 115.56,
+          "SlowPLGA_Med": 71.46,
+          "SlowPLGA_P05": 12.75,
+          "SlowPLGA_P95": 285.78
+        },
+        {
+          "C_ref_uM": 20.0,
+          "Burst_Med": 4.51,
+          "Burst_P05": 1.78,
+          "Burst_P95": 14.7,
+          "FastNP_Med": 35.15,
+          "FastNP_P05": 8.7,
+          "FastNP_P95": 154.08,
+          "SlowPLGA_Med": 95.28,
+          "SlowPLGA_P05": 17.0,
+          "SlowPLGA_P95": 381.05
+        },
+        {
+          "C_ref_uM": 25.0,
+          "Burst_Med": 5.64,
+          "Burst_P05": 2.23,
+          "Burst_P95": 18.37,
+          "FastNP_Med": 43.94,
+          "FastNP_P05": 10.88,
+          "FastNP_P95": 192.59,
+          "SlowPLGA_Med": 119.1,
+          "SlowPLGA_P05": 21.24,
+          "SlowPLGA_P95": 476.31
+        },
+        {
+          "C_ref_uM": 30.0,
+          "Burst_Med": 6.77,
+          "Burst_P05": 2.68,
+          "Burst_P95": 22.05,
+          "FastNP_Med": 52.73,
+          "FastNP_P05": 13.06,
+          "FastNP_P95": 231.11,
+          "SlowPLGA_Med": 142.92,
+          "SlowPLGA_P05": 25.49,
+          "SlowPLGA_P95": 571.57
+        }
+      ]
+    }
+  },
+  "v5_submission_lock": {
+    "generated_at": "2026-12-15T20:17:13.072848",
+    "stoichiometry_v5": {
+      "Sauter_R32_um": 1.627,
+      "N_MB_poly_at_4p09uL": "3.084e+08",
+      "V_kid_whole_mL": 0.1806,
+      "V_kid_interstitial_mL": 0.0397,
+      "static_R0_gt_0p5Rcap_num_pct": 6.48,
+      "static_R0_gt_0p5Rcap_mass_pct": 18.63,
+      "mono_10mol_poly_ug_uL": 0.185,
+      "mono_5mol_poly_ug_uL": 0.093,
+      "total_mono_10mol_ug": 0.757,
+      "kinetics_independent_bounds": {
+        "whole_kidney_100pct_Cmax_uM": 13.87,
+        "whole_kidney_req_dep_pct_10_25_46p7uM": [
+          72.1,
+          180.2,
+          336.5
+        ],
+        "interstitial_100pct_Cmax_uM": 63.06,
+        "interstitial_req_dep_pct_10_25_46p7uM": [
+          15.9,
+          39.6,
+          74.0
+        ]
+      },
+      "capacities_ug_per_uL": {
+        "Monolayer_10mol": 0.185,
+        "Lipo_MB": 0.563,
+        "NP_MB_Comparator_50fgRef": 4.7,
+        "Burke_518x150nm_5wt": 5.16,
+        "RSA_55pct_100nm_10wt": 8.12,
+        "HCP_90p7pct_100nm_10wt": 13.38,
+        "RSA_55pct_150nm_5wt": 6.09,
+        "HCP_90p7pct_150nm_5wt": 10.04
+      },
+      "packing_counts_at_1p25um": {
+        "RSA_55_100nm": {
+          "N": 1375,
+          "fg_10wt": 86.4
+        },
+        "HCP_90p7_100nm": {
+          "N": 2267,
+          "fg_10wt": 142.5
+        },
+        "RSA_55_150nm": {
+          "N": 611,
+          "fg_5wt": 64.8
+        },
+        "HCP_90p7_150nm": {
+          "N": 1008,
+          "fg_5wt": 106.8
+        }
+      },
+      "unified_fu_med_proxy": {
+        "nominal": 0.233,
+        "mc_prior": [
+          0.1,
+          0.3
+        ],
+        "unbound_at_10uM_uM": 2.33,
+        "equiv_renal_total_at_fu0p05_uM": 46.7
+      },
+      "FDA_Definity_25g_mouse": {
+        "susp_uL": 0.25,
+        "max_MB": "3.00e+06",
+        "gas_uL": 0.0375,
+        "gas_uL_per_kg": 1.5,
+        "preclin_over_Definity": 109.1
+      }
+    },
+    "cavitation_strong_confinement_v5": {
+      "0.10MPa": {
+        "wall_bubble_num_pct": 16.7,
+        "wall_payload_mass_pct": 38.1,
+        "f_rupt_mass": 0.311,
+        "f_rupt_lowconf_totden": 0.0
+      },
+      "0.12MPa": {
+        "wall_bubble_num_pct": 16.7,
+        "wall_payload_mass_pct": 38.1,
+        "f_rupt_mass": 0.597,
+        "f_rupt_lowconf_totden": 0.216
+      },
+      "0.16MPa": {
+        "wall_bubble_num_pct": 25.0,
+        "wall_payload_mass_pct": 49.9,
+        "f_rupt_mass": 0.933,
+        "f_rupt_lowconf_totden": 0.434
+      },
+      "0.18MPa": {
+        "wall_bubble_num_pct": 33.3,
+        "wall_payload_mass_pct": 59.7,
+        "f_rupt_mass": 0.967,
+        "f_rupt_lowconf_totden": 0.37
+      },
+      "0.22MPa": {
+        "wall_bubble_num_pct": 45.8,
+        "wall_payload_mass_pct": 71.8,
+        "f_rupt_mass": 0.992,
+        "f_rupt_lowconf_totden": 0.274
+      },
+      "0.26MPa": {
+        "wall_bubble_num_pct": 58.3,
+        "wall_payload_mass_pct": 81.4,
+        "f_rupt_mass": 1.0,
+        "f_rupt_lowconf_totden": 0.186
+      }
+    },
+    "unit_tests_14state_v5": {
+      "max_rel_mass_err_14state_1h": 6.673158891743216e-10,
+      "max_rel_mass_err_burst_0h": 1.5880408718203238e-08,
+      "linearity_err_pct": 0.021,
+      "zero_burst_leak_res_cmax": 0.0
+    },
+    "deterministic_arms_v5": [
+      {
+        "Arm": "Oral_Free (50 mg/kg, In Vivo Ref)",
+        "Dose_mg_kg": 50.0,
+        "Cmax_uM": 0.4466,
+        "AUC24": 0.996,
+        "T_gt_0p5h": 0.0,
+        "T_gt_1h": 0.0,
+        "RTI_24h": 0.16,
+        "Gain_Cmax_IV": "\u2014",
+        "Equal_AUC_IV_mgkg": 2.64,
+        "Mcrit_10_ug_uL": "\u2014"
+      },
+      {
+        "Arm": "Free-Like IV (0.77 mg/kg, Matched)",
+        "Dose_mg_kg": 0.769,
+        "Cmax_uM": 0.4026,
+        "AUC24": 0.2898,
+        "T_gt_0p5h": 0.0,
+        "T_gt_1h": 0.0,
+        "RTI_24h": 0.37,
+        "Gain_Cmax_IV": 1.0,
+        "Equal_AUC_IV_mgkg": 0.769,
+        "Mcrit_10_ug_uL": "\u2014"
+      },
+      {
+        "Arm": "Free-Like IV (10.0 mg/kg)",
+        "Dose_mg_kg": 10.0,
+        "Cmax_uM": 5.2353,
+        "AUC24": 3.7683,
+        "T_gt_0p5h": 1.58,
+        "T_gt_1h": 0.58,
+        "RTI_24h": 0.37,
+        "Gain_Cmax_IV": 1.0,
+        "Equal_AUC_IV_mgkg": 10.0,
+        "Mcrit_10_ug_uL": "\u2014"
+      },
+      {
+        "Arm": "Arch 1: Monolayer (0.185 ug/uL, 0 h)",
+        "Dose_mg_kg": 0.0303,
+        "Cmax_uM": 0.7557,
+        "AUC24": 0.475,
+        "T_gt_0p5h": 0.04,
+        "T_gt_1h": 0.0,
+        "RTI_24h": 15.02,
+        "Gain_Cmax_IV": 47.6,
+        "Equal_AUC_IV_mgkg": 1.26,
+        "Mcrit_10_ug_uL": 2.42
+      },
+      {
+        "Arm": "Arch 2a: Lipo-MB (0.563 ug/uL, 0 h)",
+        "Dose_mg_kg": 0.0921,
+        "Cmax_uM": 2.2999,
+        "AUC24": 1.4457,
+        "T_gt_0p5h": 0.08,
+        "T_gt_1h": 0.05,
+        "RTI_24h": 15.02,
+        "Gain_Cmax_IV": 47.7,
+        "Equal_AUC_IV_mgkg": 3.84,
+        "Mcrit_10_ug_uL": 2.42
+      },
+      {
+        "Arm": "Arch 2b: Burst Ceiling (0 h, non-PLGA)",
+        "Dose_mg_kg": 0.769,
+        "Cmax_uM": 19.2029,
+        "AUC24": 12.0727,
+        "T_gt_0p5h": 5.88,
+        "T_gt_1h": 3.97,
+        "RTI_24h": 15.03,
+        "Gain_Cmax_IV": 47.7,
+        "Equal_AUC_IV_mgkg": 32.0,
+        "Mcrit_10_ug_uL": 2.4
+      },
+      {
+        "Arm": "Arch 2b: Rapid NP (15 min)",
+        "Dose_mg_kg": 0.769,
+        "Cmax_uM": 2.458,
+        "AUC24": 7.0742,
+        "T_gt_0p5h": 4.42,
+        "T_gt_1h": 2.47,
+        "RTI_24h": 8.65,
+        "Gain_Cmax_IV": 6.11,
+        "Equal_AUC_IV_mgkg": 18.8,
+        "Mcrit_10_ug_uL": 19.1
+      },
+      {
+        "Arm": "Arch 2b: Rapid NP (1 h)",
+        "Dose_mg_kg": 0.769,
+        "Cmax_uM": 1.5388,
+        "AUC24": 6.6196,
+        "T_gt_0p5h": 4.9,
+        "T_gt_1h": 2.49,
+        "RTI_24h": 7.93,
+        "Gain_Cmax_IV": 3.82,
+        "Equal_AUC_IV_mgkg": 17.6,
+        "Mcrit_10_ug_uL": 30.5
+      },
+      {
+        "Arm": "Arch 2b: Sustained PLGA (6 h)",
+        "Dose_mg_kg": 0.769,
+        "Cmax_uM": 0.458,
+        "AUC24": 5.8325,
+        "T_gt_0p5h": 0.0,
+        "T_gt_1h": 0.0,
+        "RTI_24h": 7.36,
+        "Gain_Cmax_IV": 1.14,
+        "Equal_AUC_IV_mgkg": 15.5,
+        "Mcrit_10_ug_uL": 102.6
+      },
+      {
+        "Arm": "Arch 2b: Sustained PLGA (24 h)",
+        "Dose_mg_kg": 0.769,
+        "Cmax_uM": 0.1479,
+        "AUC24": 2.973,
+        "T_gt_0p5h": 0.0,
+        "T_gt_1h": 0.0,
+        "RTI_24h": 7.04,
+        "Gain_Cmax_IV": 0.37,
+        "Equal_AUC_IV_mgkg": 7.9,
+        "Mcrit_10_ug_uL": 317.8
+      }
+    ],
+    "res_hepatic_np_depot_sensitivity": [
+      {
+        "Regime": "Burst_0h",
+        "RES_Frac": 0.0,
+        "Cmax": 19.1791,
+        "AUC_Kid": 11.9315,
+        "AUC_Liv": 0.5884,
+        "RTI_24h": 20.28
+      },
+      {
+        "Regime": "Burst_0h",
+        "RES_Frac": 0.5,
+        "Cmax": 19.2029,
+        "AUC_Kid": 12.0727,
+        "AUC_Liv": 0.8033,
+        "RTI_24h": 15.03
+      },
+      {
+        "Regime": "Burst_0h",
+        "RES_Frac": 1.0,
+        "Cmax": 19.224,
+        "AUC_Kid": 12.2105,
+        "AUC_Liv": 1.0183,
+        "RTI_24h": 11.99
+      },
+      {
+        "Regime": "Rapid_1h",
+        "RES_Frac": 0.0,
+        "Cmax": 1.5127,
+        "AUC_Kid": 6.4995,
+        "AUC_Liv": 0.2688,
+        "RTI_24h": 24.18
+      },
+      {
+        "Regime": "Rapid_1h",
+        "RES_Frac": 0.5,
+        "Cmax": 1.5388,
+        "AUC_Kid": 6.6196,
+        "AUC_Liv": 0.8343,
+        "RTI_24h": 7.93
+      },
+      {
+        "Regime": "Rapid_1h",
+        "RES_Frac": 1.0,
+        "Cmax": 1.5657,
+        "AUC_Kid": 6.7427,
+        "AUC_Liv": 1.3997,
+        "RTI_24h": 4.82
+      },
+      {
+        "Regime": "PLGA_6h",
+        "RES_Frac": 0.0,
+        "Cmax": 0.4492,
+        "AUC_Kid": 5.7148,
+        "AUC_Liv": 0.1227,
+        "RTI_24h": 46.58
+      },
+      {
+        "Regime": "PLGA_6h",
+        "RES_Frac": 0.5,
+        "Cmax": 0.458,
+        "AUC_Kid": 5.8325,
+        "AUC_Liv": 0.7924,
+        "RTI_24h": 7.36
+      },
+      {
+        "Regime": "PLGA_6h",
+        "RES_Frac": 1.0,
+        "Cmax": 0.4663,
+        "AUC_Kid": 5.942,
+        "AUC_Liv": 1.4621,
+        "RTI_24h": 4.06
+      },
+      {
+        "Regime": "PLGA_24h",
+        "RES_Frac": 0.0,
+        "Cmax": 0.145,
+        "AUC_Kid": 2.9159,
+        "AUC_Liv": 0.0541,
+        "RTI_24h": 53.89
+      },
+      {
+        "Regime": "PLGA_24h",
+        "RES_Frac": 0.5,
+        "Cmax": 0.1479,
+        "AUC_Kid": 2.973,
+        "AUC_Liv": 0.4225,
+        "RTI_24h": 7.04
+      },
+      {
+        "Regime": "PLGA_24h",
+        "RES_Frac": 1.0,
+        "Cmax": 0.1507,
+        "AUC_Kid": 3.0308,
+        "AUC_Liv": 0.791,
+        "RTI_24h": 3.83
+      }
+    ],
+    "coupled_mc_uq_v5": {
+      "n_draws": 2000,
+      "monolayer_sufficient_Cref_uM": 0.84,
+      "prior_sensitivity_table": [
+        {
+          "Prior_Regime": "Burst_0h_nonPLGA (Contextual E_endo 2-15%)",
+          "Mcrit_10uM": {
+            "med": 4.7,
+            "p05": 2.24,
+            "p95": 13.0,
+            "UI90_ratio": 5.8
+          },
+          "Mcrit_25uM_med": 11.8,
+          "Mcrit_unb_med_UI90": [
+            29.5,
+            10.3,
+            107.7
+          ],
+          "Mcrit_auc240_med": 240.4,
+          "Equiv_100nm_10wt_cov_pct": 31.8,
+          "Equiv_100nm_N": 796,
+          "Attain_Mono_0p185": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_Comp_4p70": {
+            "k_of_N": "998/2000",
+            "pct": 49.9,
+            "ci95": "47.7\u201352.1%"
+          },
+          "Attain_RSA55_8p12": {
+            "k_of_N": "1625/2000",
+            "pct": 81.25,
+            "ci95": "79.5\u201382.9%"
+          },
+          "Attain_HCP91_13p39": {
+            "k_of_N": "1906/2000",
+            "pct": 95.3,
+            "ci95": "94.3\u201396.2%"
+          },
+          "Attain_Comp_unb": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_Comp_auc240": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Cmax_gain_vs_IV_med_UI90": [
+            24.76,
+            8.72,
+            52.72
+          ],
+          "AUC_gain_vs_IV_med_UI90": [
+            17.45,
+            5.49,
+            36.23
+          ],
+          "Equal_AUC_IV_dose_mgkg_med_UI90": [
+            13.4,
+            4.2,
+            27.9
+          ],
+          "Equal_AUC_Liv_Sparing_ratio_med_UI90": [
+            17.0,
+            5.4,
+            34.1
+          ],
+          "RTI_24h_med_UI90": [
+            6.11,
+            1.87,
+            14.94
+          ],
+          "T_gt_1uM_h_med_UI90": [
+            1.05,
+            0.04,
+            4.2
+          ]
+        },
+        {
+          "Prior_Regime": "Burst_0h_nonPLGA (Wide E_endo 5-50%)",
+          "Mcrit_10uM": {
+            "med": 2.21,
+            "p05": 0.87,
+            "p95": 7.25,
+            "UI90_ratio": 8.4
+          },
+          "Mcrit_25uM_med": 5.5,
+          "Mcrit_unb_med_UI90": [
+            14.0,
+            4.2,
+            56.6
+          ],
+          "Mcrit_auc240_med": 120.2,
+          "Equiv_100nm_10wt_cov_pct": 15.0,
+          "Equiv_100nm_N": 374,
+          "Attain_Mono_0p185": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_Comp_4p70": {
+            "k_of_N": "1708/2000",
+            "pct": 85.4,
+            "ci95": "83.8\u201386.9%"
+          },
+          "Attain_RSA55_8p12": {
+            "k_of_N": "1920/2000",
+            "pct": 96.0,
+            "ci95": "95.0\u201396.8%"
+          },
+          "Attain_HCP91_13p39": {
+            "k_of_N": "1986/2000",
+            "pct": 99.3,
+            "ci95": "98.8\u201399.6%"
+          },
+          "Attain_Comp_unb": {
+            "k_of_N": "147/2000",
+            "pct": 7.35,
+            "ci95": "6.2\u20138.6%"
+          },
+          "Attain_Comp_auc240": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Cmax_gain_vs_IV_med_UI90": [
+            52.4,
+            15.9,
+            132.75
+          ],
+          "AUC_gain_vs_IV_med_UI90": [
+            33.08,
+            8.96,
+            81.78
+          ],
+          "Equal_AUC_IV_dose_mgkg_med_UI90": [
+            25.4,
+            6.9,
+            62.9
+          ],
+          "Equal_AUC_Liv_Sparing_ratio_med_UI90": [
+            32.1,
+            8.7,
+            77.2
+          ],
+          "RTI_24h_med_UI90": [
+            12.07,
+            3.0,
+            32.29
+          ],
+          "T_gt_1uM_h_med_UI90": [
+            2.98,
+            0.06,
+            6.65
+          ]
+        },
+        {
+          "Prior_Regime": "Rapid_NP_5-60min (Contextual E_endo 2-15%)",
+          "Mcrit_10uM": {
+            "med": 38.76,
+            "p05": 12.55,
+            "p95": 145.48,
+            "UI90_ratio": 11.6
+          },
+          "Mcrit_25uM_med": 96.9,
+          "Mcrit_unb_med_UI90": [
+            239.4,
+            67.0,
+            1028.2
+          ],
+          "Mcrit_auc240_med": 357.1,
+          "Equiv_100nm_10wt_cov_pct": 262.5,
+          "Equiv_100nm_N": 6563,
+          "Attain_Mono_0p185": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_Comp_4p70": {
+            "k_of_N": "2/2000",
+            "pct": 0.1,
+            "ci95": "0.0\u20130.4%"
+          },
+          "Attain_RSA55_8p12": {
+            "k_of_N": "21/2000",
+            "pct": 1.05,
+            "ci95": "0.7\u20131.6%"
+          },
+          "Attain_HCP91_13p39": {
+            "k_of_N": "119/2000",
+            "pct": 5.95,
+            "ci95": "5.0\u20137.1%"
+          },
+          "Attain_Comp_unb": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_Comp_auc240": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Cmax_gain_vs_IV_med_UI90": [
+            2.99,
+            0.81,
+            9.26
+          ],
+          "AUC_gain_vs_IV_med_UI90": [
+            11.37,
+            4.63,
+            23.51
+          ],
+          "Equal_AUC_IV_dose_mgkg_med_UI90": [
+            8.7,
+            3.6,
+            18.1
+          ],
+          "Equal_AUC_Liv_Sparing_ratio_med_UI90": [
+            10.8,
+            4.4,
+            21.2
+          ],
+          "RTI_24h_med_UI90": [
+            4.06,
+            1.46,
+            9.25
+          ],
+          "T_gt_1uM_h_med_UI90": [
+            0.49,
+            0.0,
+            3.02
+          ]
+        },
+        {
+          "Prior_Regime": "Rapid_NP_5-60min (Wide E_endo 5-50%)",
+          "Mcrit_10uM": {
+            "med": 13.19,
+            "p05": 4.04,
+            "p95": 62.92,
+            "UI90_ratio": 15.6
+          },
+          "Mcrit_25uM_med": 33.0,
+          "Mcrit_unb_med_UI90": [
+            83.0,
+            20.9,
+            454.2
+          ],
+          "Mcrit_auc240_med": 121.5,
+          "Equiv_100nm_10wt_cov_pct": 89.3,
+          "Equiv_100nm_N": 2232,
+          "Attain_Mono_0p185": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_Comp_4p70": {
+            "k_of_N": "155/2000",
+            "pct": 7.75,
+            "ci95": "6.6\u20139.0%"
+          },
+          "Attain_RSA55_8p12": {
+            "k_of_N": "537/2000",
+            "pct": 26.85,
+            "ci95": "24.9\u201328.9%"
+          },
+          "Attain_HCP91_13p39": {
+            "k_of_N": "1019/2000",
+            "pct": 50.95,
+            "ci95": "48.7\u201353.2%"
+          },
+          "Attain_Comp_unb": {
+            "k_of_N": "1/2000",
+            "pct": 0.05,
+            "ci95": "0.0\u20130.3%"
+          },
+          "Attain_Comp_auc240": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Cmax_gain_vs_IV_med_UI90": [
+            8.7,
+            1.85,
+            27.62
+          ],
+          "AUC_gain_vs_IV_med_UI90": [
+            34.37,
+            9.58,
+            73.7
+          ],
+          "Equal_AUC_IV_dose_mgkg_med_UI90": [
+            26.4,
+            7.4,
+            56.7
+          ],
+          "Equal_AUC_Liv_Sparing_ratio_med_UI90": [
+            33.1,
+            9.2,
+            67.6
+          ],
+          "RTI_24h_med_UI90": [
+            11.87,
+            3.22,
+            29.58
+          ],
+          "T_gt_1uM_h_med_UI90": [
+            3.19,
+            0.0,
+            6.23
+          ]
+        },
+        {
+          "Prior_Regime": "Sustained_PLGA_2-48h (Contextual E_endo 2-15%)",
+          "Mcrit_10uM": {
+            "med": 347.63,
+            "p05": 75.32,
+            "p95": 2186.56,
+            "UI90_ratio": 29.0
+          },
+          "Mcrit_25uM_med": 869.1,
+          "Mcrit_unb_med_UI90": [
+            2126.3,
+            396.2,
+            15364.2
+          ],
+          "Mcrit_auc240_med": 589.0,
+          "Equiv_100nm_10wt_cov_pct": 2354.4,
+          "Equiv_100nm_N": 58859,
+          "Attain_Mono_0p185": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_Comp_4p70": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_RSA55_8p12": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_HCP91_13p39": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_Comp_unb": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_Comp_auc240": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Cmax_gain_vs_IV_med_UI90": [
+            0.34,
+            0.05,
+            1.5
+          ],
+          "AUC_gain_vs_IV_med_UI90": [
+            7.08,
+            1.99,
+            18.8
+          ],
+          "Equal_AUC_IV_dose_mgkg_med_UI90": [
+            5.4,
+            1.5,
+            14.5
+          ],
+          "Equal_AUC_Liv_Sparing_ratio_med_UI90": [
+            9.4,
+            3.4,
+            18.3
+          ],
+          "RTI_24h_med_UI90": [
+            3.55,
+            1.14,
+            8.0
+          ],
+          "T_gt_1uM_h_med_UI90": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Prior_Regime": "Sustained_PLGA_2-48h (Wide E_endo 5-50%)",
+          "Mcrit_10uM": {
+            "med": 116.19,
+            "p05": 22.98,
+            "p95": 792.71,
+            "UI90_ratio": 34.5
+          },
+          "Mcrit_25uM_med": 290.5,
+          "Mcrit_unb_med_UI90": [
+            707.8,
+            117.1,
+            5368.4
+          ],
+          "Mcrit_auc240_med": 191.0,
+          "Equiv_100nm_10wt_cov_pct": 786.9,
+          "Equiv_100nm_N": 19673,
+          "Attain_Mono_0p185": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_Comp_4p70": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_RSA55_8p12": {
+            "k_of_N": "1/2000",
+            "pct": 0.05,
+            "ci95": "0.0\u20130.3%"
+          },
+          "Attain_HCP91_13p39": {
+            "k_of_N": "9/2000",
+            "pct": 0.45,
+            "ci95": "0.2\u20130.9%"
+          },
+          "Attain_Comp_unb": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_Comp_auc240": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Cmax_gain_vs_IV_med_UI90": [
+            0.98,
+            0.15,
+            4.91
+          ],
+          "AUC_gain_vs_IV_med_UI90": [
+            21.73,
+            4.98,
+            61.46
+          ],
+          "Equal_AUC_IV_dose_mgkg_med_UI90": [
+            16.7,
+            3.8,
+            47.3
+          ],
+          "Equal_AUC_Liv_Sparing_ratio_med_UI90": [
+            30.5,
+            8.0,
+            61.4
+          ],
+          "RTI_24h_med_UI90": [
+            10.87,
+            2.8,
+            26.92
+          ],
+          "T_gt_1uM_h_med_UI90": [
+            0.0,
+            0.0,
+            8.91
+          ]
+        },
+        {
+          "Prior_Regime": "Rapid_NP_5-60min + LowConf_Only (Wide E_endo)",
+          "Mcrit_10uM": {
+            "med": 23.09,
+            "p05": 7.01,
+            "p95": 105.7,
+            "UI90_ratio": 15.1
+          },
+          "Mcrit_25uM_med": 57.7,
+          "Mcrit_unb_med_UI90": [
+            145.4,
+            34.3,
+            769.2
+          ],
+          "Mcrit_auc240_med": 215.0,
+          "Equiv_100nm_10wt_cov_pct": 156.4,
+          "Equiv_100nm_N": 3910,
+          "Attain_Mono_0p185": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_Comp_4p70": {
+            "k_of_N": "31/2000",
+            "pct": 1.55,
+            "ci95": "1.1\u20132.2%"
+          },
+          "Attain_RSA55_8p12": {
+            "k_of_N": "170/2000",
+            "pct": 8.5,
+            "ci95": "7.3\u20139.8%"
+          },
+          "Attain_HCP91_13p39": {
+            "k_of_N": "482/2000",
+            "pct": 24.1,
+            "ci95": "22.2\u201326.0%"
+          },
+          "Attain_Comp_unb": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_Comp_auc240": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Cmax_gain_vs_IV_med_UI90": [
+            5.03,
+            1.1,
+            16.01
+          ],
+          "AUC_gain_vs_IV_med_UI90": [
+            19.0,
+            5.63,
+            46.31
+          ],
+          "Equal_AUC_IV_dose_mgkg_med_UI90": [
+            14.6,
+            4.3,
+            35.6
+          ],
+          "Equal_AUC_Liv_Sparing_ratio_med_UI90": [
+            18.1,
+            5.4,
+            41.6
+          ],
+          "RTI_24h_med_UI90": [
+            6.61,
+            1.81,
+            17.1
+          ],
+          "T_gt_1uM_h_med_UI90": [
+            1.58,
+            0.0,
+            4.96
+          ]
+        },
+        {
+          "Prior_Regime": "Rapid_NP_5-60min + 100x_Kp_Stress (0.1x-10x)",
+          "Mcrit_10uM": {
+            "med": 13.68,
+            "p05": 1.74,
+            "p95": 154.5,
+            "UI90_ratio": 88.8
+          },
+          "Mcrit_25uM_med": 34.2,
+          "Mcrit_unb_med_UI90": [
+            86.5,
+            9.4,
+            1020.4
+          ],
+          "Mcrit_auc240_med": 127.6,
+          "Equiv_100nm_10wt_cov_pct": 92.6,
+          "Equiv_100nm_N": 2316,
+          "Attain_Mono_0p185": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Attain_Comp_4p70": {
+            "k_of_N": "494/2000",
+            "pct": 24.7,
+            "ci95": "22.8\u201326.7%"
+          },
+          "Attain_RSA55_8p12": {
+            "k_of_N": "759/2000",
+            "pct": 37.95,
+            "ci95": "35.8\u201340.1%"
+          },
+          "Attain_HCP91_13p39": {
+            "k_of_N": "993/2000",
+            "pct": 49.65,
+            "ci95": "47.4\u201351.9%"
+          },
+          "Attain_Comp_unb": {
+            "k_of_N": "9/2000",
+            "pct": 0.45,
+            "ci95": "0.2\u20130.9%"
+          },
+          "Attain_Comp_auc240": {
+            "k_of_N": "0/2000",
+            "pct": 0.0,
+            "ci95": "< 0.15% (1-sided 95% MC UB)"
+          },
+          "Cmax_gain_vs_IV_med_UI90": [
+            8.36,
+            0.75,
+            69.94
+          ],
+          "AUC_gain_vs_IV_med_UI90": [
+            31.49,
+            2.88,
+            294.69
+          ],
+          "Equal_AUC_IV_dose_mgkg_med_UI90": [
+            24.2,
+            2.2,
+            226.6
+          ],
+          "Equal_AUC_Liv_Sparing_ratio_med_UI90": [
+            29.8,
+            2.8,
+            283.4
+          ],
+          "RTI_24h_med_UI90": [
+            11.3,
+            1.11,
+            98.86
+          ],
+          "T_gt_1uM_h_med_UI90": [
+            3.07,
+            0.0,
+            10.31
+          ]
+        }
+      ],
+      "arch3_vs_iv_free": {
+        "IV_10_Cmax": [
+          5.22,
+          4.11,
+          7.24
+        ],
+        "A3_10_Cmax": [
+          6.21,
+          4.61,
+          9.59
+        ],
+        "A3_10_attain10": {
+          "k_of_N": "78/2000",
+          "pct": 3.9,
+          "ci95": "3.1\u20134.8%"
+        },
+        "IV_10_attain10": {
+          "k_of_N": "3/2000",
+          "pct": 0.15,
+          "ci95": "0.0\u20130.4%"
+        },
+        "IV_14p5_Cmax": [
+          7.56,
+          5.97,
+          10.5
+        ],
+        "A3_14p5_Cmax": [
+          9.01,
+          6.68,
+          13.91
+        ],
+        "A3_14p5_attain10": {
+          "k_of_N": "655/2000",
+          "pct": 32.75,
+          "ci95": "30.7\u201334.9%"
+        },
+        "IV_14p5_attain10": {
+          "k_of_N": "151/2000",
+          "pct": 7.55,
+          "ci95": "6.4\u20138.8%"
+        },
+        "A3_14p5_attain_unb": {
+          "k_of_N": "0/2000",
+          "pct": 0.0,
+          "ci95": "< 0.15% (1-sided 95% MC UB)"
+        },
+        "US_net_Cmax_gain": [
+          1.21,
+          1.03,
+          1.45
+        ],
+        "US_net_AUC_gain": [
+          2.8,
+          1.2,
+          4.58
+        ],
+        "A3_RTI_med_UI90": [
+          1.01,
+          0.39,
+          2.14
+        ]
+      },
+      "spearman_sustained_unbound": {
+        "PLGA Release t_1/2,rel (2-48 h)": 0.632,
+        "Renal Kp Uncertainty": -0.408,
+        "Endothelial Capture E_endo (5-50%)": -0.465,
+        "Tissue Unbound f_u,tis (0.015-0.05)": -0.275,
+        "Medium Proxy f_u,med (0.10-0.30)": 0.269,
+        "Systemic Clearance Scale": -0.247,
+        "Mass-Weighted f_rupt,mass*eta": -0.136,
+        "Plasma/Tissue Release Ratio gamma": 0.015,
+        "PS Gain alpha_UTMD (0-6)": -0.046
+      },
+      "continuous_Mcrit_Cref": [
+        {
+          "C_ref_uM": 0.25,
+          "Burst_Wid_Med": 0.055,
+          "Burst_Wid_P05": 0.022,
+          "Burst_Wid_P95": 0.181,
+          "Rapid_Wid_Med": 0.33,
+          "Rapid_Wid_P05": 0.1,
+          "Rapid_Wid_P95": 1.57,
+          "Sust_Wid_Med": 2.9,
+          "Sust_Wid_P05": 0.57,
+          "Sust_Wid_P95": 19.82,
+          "Rapid_Ctx_Med": 0.97,
+          "Sust_Ctx_Med": 8.69
+        },
+        {
+          "C_ref_uM": 0.5,
+          "Burst_Wid_Med": 0.11,
+          "Burst_Wid_P05": 0.043,
+          "Burst_Wid_P95": 0.363,
+          "Rapid_Wid_Med": 0.66,
+          "Rapid_Wid_P05": 0.2,
+          "Rapid_Wid_P95": 3.15,
+          "Sust_Wid_Med": 5.81,
+          "Sust_Wid_P05": 1.15,
+          "Sust_Wid_P95": 39.64,
+          "Rapid_Ctx_Med": 1.94,
+          "Sust_Ctx_Med": 17.38
+        },
+        {
+          "C_ref_uM": 1.0,
+          "Burst_Wid_Med": 0.221,
+          "Burst_Wid_P05": 0.087,
+          "Burst_Wid_P95": 0.725,
+          "Rapid_Wid_Med": 1.32,
+          "Rapid_Wid_P05": 0.4,
+          "Rapid_Wid_P95": 6.29,
+          "Sust_Wid_Med": 11.62,
+          "Sust_Wid_P05": 2.3,
+          "Sust_Wid_P95": 79.27,
+          "Rapid_Ctx_Med": 3.88,
+          "Sust_Ctx_Med": 34.76
+        },
+        {
+          "C_ref_uM": 2.5,
+          "Burst_Wid_Med": 0.552,
+          "Burst_Wid_P05": 0.217,
+          "Burst_Wid_P95": 1.813,
+          "Rapid_Wid_Med": 3.3,
+          "Rapid_Wid_P05": 1.01,
+          "Rapid_Wid_P95": 15.73,
+          "Sust_Wid_Med": 29.05,
+          "Sust_Wid_P05": 5.74,
+          "Sust_Wid_P95": 198.18,
+          "Rapid_Ctx_Med": 9.69,
+          "Sust_Ctx_Med": 86.91
+        },
+        {
+          "C_ref_uM": 5.0,
+          "Burst_Wid_Med": 1.104,
+          "Burst_Wid_P05": 0.434,
+          "Burst_Wid_P95": 3.626,
+          "Rapid_Wid_Med": 6.59,
+          "Rapid_Wid_P05": 2.02,
+          "Rapid_Wid_P95": 31.46,
+          "Sust_Wid_Med": 58.1,
+          "Sust_Wid_P05": 11.49,
+          "Sust_Wid_P95": 396.36,
+          "Rapid_Ctx_Med": 19.38,
+          "Sust_Ctx_Med": 173.82
+        },
+        {
+          "C_ref_uM": 10.0,
+          "Burst_Wid_Med": 2.208,
+          "Burst_Wid_P05": 0.868,
+          "Burst_Wid_P95": 7.252,
+          "Rapid_Wid_Med": 13.19,
+          "Rapid_Wid_P05": 4.04,
+          "Rapid_Wid_P95": 62.92,
+          "Sust_Wid_Med": 116.19,
+          "Sust_Wid_P05": 22.98,
+          "Sust_Wid_P95": 792.71,
+          "Rapid_Ctx_Med": 38.76,
+          "Sust_Ctx_Med": 347.63
+        },
+        {
+          "C_ref_uM": 15.0,
+          "Burst_Wid_Med": 3.312,
+          "Burst_Wid_P05": 1.301,
+          "Burst_Wid_P95": 10.878,
+          "Rapid_Wid_Med": 19.78,
+          "Rapid_Wid_P05": 6.06,
+          "Rapid_Wid_P95": 94.38,
+          "Sust_Wid_Med": 174.29,
+          "Sust_Wid_P05": 34.47,
+          "Sust_Wid_P95": 1189.07,
+          "Rapid_Ctx_Med": 58.15,
+          "Sust_Ctx_Med": 521.45
+        },
+        {
+          "C_ref_uM": 20.0,
+          "Burst_Wid_Med": 4.416,
+          "Burst_Wid_P05": 1.735,
+          "Burst_Wid_P95": 14.504,
+          "Rapid_Wid_Med": 26.37,
+          "Rapid_Wid_P05": 8.09,
+          "Rapid_Wid_P95": 125.84,
+          "Sust_Wid_Med": 232.39,
+          "Sust_Wid_P05": 45.96,
+          "Sust_Wid_P95": 1585.43,
+          "Rapid_Ctx_Med": 77.53,
+          "Sust_Ctx_Med": 695.27
+        },
+        {
+          "C_ref_uM": 25.0,
+          "Burst_Wid_Med": 5.52,
+          "Burst_Wid_P05": 2.169,
+          "Burst_Wid_P95": 18.13,
+          "Rapid_Wid_Med": 32.96,
+          "Rapid_Wid_P05": 10.11,
+          "Rapid_Wid_P95": 157.3,
+          "Sust_Wid_Med": 290.48,
+          "Sust_Wid_P05": 57.45,
+          "Sust_Wid_P95": 1981.79,
+          "Rapid_Ctx_Med": 96.91,
+          "Sust_Ctx_Med": 869.08
+        },
+        {
+          "C_ref_uM": 30.0,
+          "Burst_Wid_Med": 6.624,
+          "Burst_Wid_P05": 2.603,
+          "Burst_Wid_P95": 21.756,
+          "Rapid_Wid_Med": 39.56,
+          "Rapid_Wid_P05": 12.13,
+          "Rapid_Wid_P95": 188.76,
+          "Sust_Wid_Med": 348.58,
+          "Sust_Wid_P05": 68.94,
+          "Sust_Wid_P95": 2378.14,
+          "Rapid_Ctx_Med": 116.29,
+          "Sust_Ctx_Med": 1042.9
+        }
+      ]
+    }
+  }
+}

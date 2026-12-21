@@ -1,0 +1,5 @@
+Drug_Case,MW,f_u_plasma,CL_L_h_kg,Kp_liv,Kp_kid,Ref_C_tot_uM,Pi_Mono_10mol_assumed,Pi_RSA_100nm_10wt,Eq_Mono_Blood_Retention,Unweighted_RSA_1h_Cmax_uM,Unweighted_RTI_free,Unweighted_RTI_tot_liv,Source
+Quercetin (HK-2 10 uM Nom.),302.24,0.015,8.83,2.85,1.81,10.0,1.39,60.9,6.74e-06,2.6591,7.936,0.289,Chen 2005; Boulton 1998
+Quercetin (Oral 0.45 uM Ref),302.24,0.015,8.83,2.85,1.81,0.45,30.81,1352.3,6.74e-06,2.6591,7.936,0.289,Chen 2005; Zhang 2024
+Dexamethasone (50 nM Ref),392.46,0.175,0.35,6.76,1.51,0.05,277.28,9372.6,2.77e-06,2.0474,0.289,0.173,Song et al. 2020 (DMD 48:941)
+Paclitaxel (20 nM Ref),853.91,0.05,2.37,2.74,1.03,0.02,693.2,10769.2,1.99e-05,0.5986,1.867,0.173,Zang & Kagan 2018; Sparreboom 1996

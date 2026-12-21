@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "Multiscale Stoichiometry, Physiologically Based Pharmacokinetic Modeling, and Uncertainty Quantification for Ultrasound-Targeted Renal Quercetin Delivery"
+message: "If you use this software, please cite the accompanying manuscript."
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Zhongqin
+  - family-names: Wu
+    given-names: Xiaoling
+  - family-names: Jiang
+    given-names: Peiwu
+    orcid: "https://orcid.org/0000-0002-5262-3424"
+    email: pwj055@126.com
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-21"

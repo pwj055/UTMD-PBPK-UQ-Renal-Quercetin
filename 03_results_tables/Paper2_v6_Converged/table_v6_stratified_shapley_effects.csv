@@ -1,0 +1,51 @@
+Regime,Target,CV_R2,Factor,Shapley_Effect,V_singleton,Total_1_minus_V_others
+Burst_0h,log10_Mcrit_10uM,0.9983,Systemic CL (corr PK),0.0349,0.0836,0.0
+Burst_0h,log10_Mcrit_10uM,0.9983,Tissue Kp (corr PK),0.0875,0.129,0.0545
+Burst_0h,log10_Mcrit_10uM,0.9983,Endothelial E_endo,0.4715,0.4859,0.4718
+Burst_0h,log10_Mcrit_10uM,0.9983,Cavitation f_rupt*eta,0.1106,0.1277,0.1074
+Burst_0h,log10_Mcrit_10uM,0.9983,Albumin Leak k_leak,0.2562,0.2699,0.2572
+Burst_0h,log10_Mcrit_10uM,0.9983,PS Gain alpha_UTMD,0.0394,0.0449,0.0429
+Burst_0h,log10_AUC24,0.9986,Systemic CL (corr PK),0.0802,0.1782,0.001
+Burst_0h,log10_AUC24,0.9986,Tissue Kp (corr PK),0.2324,0.3369,0.1536
+Burst_0h,log10_AUC24,0.9986,Endothelial E_endo,0.2597,0.2853,0.2561
+Burst_0h,log10_AUC24,0.9986,Cavitation f_rupt*eta,0.0467,0.081,0.039
+Burst_0h,log10_AUC24,0.9986,Albumin Leak k_leak,0.3372,0.3621,0.3325
+Burst_0h,log10_AUC24,0.9986,PS Gain alpha_UTMD,0.0439,0.0722,0.0406
+Rapid_NP,log10_Mcrit_10uM,0.9982,Systemic CL (corr PK),0.0736,0.1483,0.0002
+Rapid_NP,log10_Mcrit_10uM,0.9982,Tissue Kp (corr PK),0.2139,0.2862,0.1403
+Rapid_NP,log10_Mcrit_10uM,0.9982,Endothelial E_endo,0.4971,0.5008,0.4971
+Rapid_NP,log10_Mcrit_10uM,0.9982,Cavitation f_rupt*eta,0.0316,0.0333,0.0319
+Rapid_NP,log10_Mcrit_10uM,0.9982,"NP Release t_1/2,rel",0.1401,0.1375,0.1488
+Rapid_NP,log10_Mcrit_10uM,0.9982,PS Gain alpha_UTMD,0.0437,0.0312,0.0543
+Rapid_NP,log10_AUC24,0.9987,Systemic CL (corr PK),0.0912,0.176,0.0003
+Rapid_NP,log10_AUC24,0.9987,Tissue Kp (corr PK),0.2754,0.3607,0.1849
+Rapid_NP,log10_AUC24,0.9987,Endothelial E_endo,0.5934,0.5755,0.6008
+Rapid_NP,log10_AUC24,0.9987,Cavitation f_rupt*eta,0.0367,0.0239,0.0395
+Rapid_NP,log10_AUC24,0.9987,"NP Release t_1/2,rel",0.0002,0.0,0.001
+Rapid_NP,log10_AUC24,0.9987,PS Gain alpha_UTMD,0.0031,0.0,0.0045
+Sustained_PLGA,log10_Mcrit_10uM,0.9994,Systemic CL (corr PK),0.0542,0.1372,0.0
+Sustained_PLGA,log10_Mcrit_10uM,0.9994,Tissue Kp (corr PK),0.1379,0.2195,0.0842
+Sustained_PLGA,log10_Mcrit_10uM,0.9994,Endothelial E_endo,0.2974,0.3364,0.2897
+Sustained_PLGA,log10_Mcrit_10uM,0.9994,Cavitation f_rupt*eta,0.0251,0.063,0.0174
+Sustained_PLGA,log10_Mcrit_10uM,0.9994,"PLGA Release t_1/2,rel",0.4782,0.5194,0.4676
+Sustained_PLGA,log10_Mcrit_10uM,0.9994,PS Gain alpha_UTMD,0.0071,0.0392,0.0002
+Sustained_PLGA,log10_AUC24,0.999,Systemic CL (corr PK),0.0737,0.1474,0.0001
+Sustained_PLGA,log10_AUC24,0.999,Tissue Kp (corr PK),0.2094,0.2871,0.1358
+Sustained_PLGA,log10_AUC24,0.999,Endothelial E_endo,0.4627,0.4595,0.464
+Sustained_PLGA,log10_AUC24,0.999,Cavitation f_rupt*eta,0.0306,0.0372,0.0279
+Sustained_PLGA,log10_AUC24,0.999,"PLGA Release t_1/2,rel",0.2236,0.2185,0.2247
+Sustained_PLGA,log10_AUC24,0.999,PS Gain alpha_UTMD,0.0001,0.0006,0.0
+Arch3b_IV_NP,log10_AUC24,0.9945,Systemic CL (corr PK),0.0371,0.0754,0.0062
+Arch3b_IV_NP,log10_AUC24,0.9945,Tissue Kp (corr PK),0.1411,0.1698,0.1133
+Arch3b_IV_NP,log10_AUC24,0.9945,US Extrav. E_open,0.406,0.403,0.4196
+Arch3b_IV_NP,log10_AUC24,0.9945,"Opening t_1/2,open",0.2512,0.2456,0.2641
+Arch3b_IV_NP,log10_AUC24,0.9945,"NP Circ. t_1/2,NP",0.0757,0.0806,0.0817
+Arch3b_IV_NP,log10_AUC24,0.9945,"NP Release t_1/2,rel",0.0518,0.058,0.057
+Arch3b_IV_NP,log10_AUC24,0.9945,US Delay Delta_t,0.0371,0.0453,0.0443
+Arch3b_IV_NP,log10_US_AUC_Gain_vs_IVNP,0.9932,Systemic CL (corr PK),0.0209,0.0282,0.0141
+Arch3b_IV_NP,log10_US_AUC_Gain_vs_IVNP,0.9932,Tissue Kp (corr PK),0.0074,0.0183,0.0002
+Arch3b_IV_NP,log10_US_AUC_Gain_vs_IVNP,0.9932,US Extrav. E_open,0.542,0.5381,0.5574
+Arch3b_IV_NP,log10_US_AUC_Gain_vs_IVNP,0.9932,"Opening t_1/2,open",0.331,0.3171,0.3525
+Arch3b_IV_NP,log10_US_AUC_Gain_vs_IVNP,0.9932,"NP Circ. t_1/2,NP",0.0151,0.0105,0.0253
+Arch3b_IV_NP,log10_US_AUC_Gain_vs_IVNP,0.9932,"NP Release t_1/2,rel",0.0401,0.0431,0.0478
+Arch3b_IV_NP,log10_US_AUC_Gain_vs_IVNP,0.9932,US Delay Delta_t,0.0434,0.0396,0.0571

@@ -1,0 +1,8 @@
+MM_Mode,Km_total_uM,Km_unbound_equiv_uM,Chen_IV2p5_PredObs,Yang_PO100_Cmax_PredObs,Yang_PO100_AUC_PredObs,Khaled_IV50_PredObs,PostHoc_AAFE_3pts,Mouse_Arch2b_1h_Cmax_uM
+linear,Inf (Linear),Inf,0.57,1.09,0.7,0.42,1.54,1.5391
+sys_only,50.0,0.75,0.68,1.13,0.73,0.74,1.28,1.5392
+sys_only,25.0,0.375,0.73,1.17,0.76,0.79,1.25,1.5394
+hep_only,50.0,0.75,0.58,1.09,0.71,0.43,1.54,1.5391
+hep_only,25.0,0.375,0.58,1.1,0.71,0.43,1.54,1.5391
+joint,50.0,0.75,0.69,1.13,0.74,0.75,1.27,1.5392
+joint,25.0,0.375,0.73,1.18,0.77,0.8,1.24,1.5394

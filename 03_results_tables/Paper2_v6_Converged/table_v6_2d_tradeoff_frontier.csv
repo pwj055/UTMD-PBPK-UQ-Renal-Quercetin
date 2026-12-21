@@ -1,0 +1,11 @@
+Architecture,Dose_mg_kg,Cmax_uM,AUC24_uM_h,RTI_24h,Gas_Feasibility
+Oral_Free (50 mg/kg),50.0,0.4467,0.996,0.163,No gas limit
+IV_Free (10 mg/kg),10.0,5.2338,3.7657,0.375,No gas limit
+Arch 1: Monolayer MB (0.03 mg/kg),0.03,0.771,0.4749,15.028,Preclin 4.09 uL gas (109x Definity)
+Arch 2a: Lipo-MB (0.09 mg/kg),0.09,2.3462,1.4454,15.028,Preclin 4.09 uL gas (109x Definity)
+Arch 2b: Rapid NP-MB (0.77 mg/kg),0.77,1.5391,6.6214,7.936,Preclin 4.09 uL gas (32% cov)
+Arch 2b: Sust PLGA-MB (0.77 mg/kg),0.77,0.4578,5.8294,7.356,Preclin 4.09 uL gas (32% cov)
+Arch 3a: IV_Free + Blank MB (10),10.0,6.3229,10.555,1.052,Decoupled blank MB
+IV_NP No-US Control (10 mg/kg),10.0,0.2616,3.4526,0.341,No ultrasound
+Arch 3b: IV-NP + MB Cons. (10 mg/kg),10.0,1.2792,15.7689,1.56,Decoupled blank MB (E_open=0.06%/pass)
+Arch 3b: IV-NP + MB Upper (10 mg/kg),10.0,3.3286,41.7939,4.146,Decoupled blank MB (E_open=0.20%/pass)

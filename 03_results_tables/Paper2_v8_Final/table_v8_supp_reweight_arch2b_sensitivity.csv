@@ -1,0 +1,13 @@
+Arch,Prior_E_endo,Likelihood_Spec,E_endo_pct_med_UI90,Mcrit_10uM_med_UI90,HCP_Attain_pct,RTI_free_med,RTI_tot_liv_med,Kish_ESS_of_20k
+Arch 2b Rapid NP,Log-Uniform [0.5-50%],Unweighted Prior (No Reweight),"[5.05, 0.63, 39.7]","[56.8, 6.8, 287.6]",15.3,2.71,0.43,20000.0
+Arch 2b Rapid NP,Log-Uniform [0.5-50%],"Pooled GeoMean=1.90 %ID/g, sigma_ln=0.85 (v7 narrow)","[0.97, 0.54, 3.13]","[143.4, 53.7, 434.5]",0.0,1.0,0.16,7301.0
+Arch 2b Rapid NP,Log-Uniform [0.5-50%],"Pooled GeoMean=1.90 %ID/g, sigma_ln=1.35 (Random-Effects)","[1.34, 0.55, 8.18]","[121.2, 29.6, 390.9]",1.0,1.2,0.19,11103.0
+Arch 2b Rapid NP,Log-Uniform [0.5-50%],"Pooled GeoMean=1.90 %ID/g, sigma_ln=1.89 (Sample-SD width)","[1.88, 0.57, 18.1]","[100.7, 15.7, 355.8]",3.8,1.45,0.24,14720.0
+Arch 2b Rapid NP,Log-Uniform [0.5-50%],"LOO: Tartis 2008 Only (0.50 %ID/cc, sigma_ln=0.85)","[0.69, 0.51, 1.51]","[160.6, 70.9, 477.7]",0.0,0.86,0.15,3308.0
+Arch 2b Rapid NP,Log-Uniform [0.5-50%],"LOO: Burke 2011 Only (7.20 %ID/g, sigma_ln=0.85)","[2.37, 0.71, 9.74]","[93.0, 24.0, 319.2]",1.1,1.6,0.23,12191.0
+Arch 2b Rapid NP,Uniform [0.5-50%],Unweighted Prior (No Reweight),"[25.26, 2.94, 47.46]","[15.1, 4.1, 106.3]",44.8,10.68,1.46,20000.0
+Arch 2b Rapid NP,Uniform [0.5-50%],"Pooled GeoMean=1.90 %ID/g, sigma_ln=0.85 (v7 narrow)","[1.46, 0.57, 5.74]","[117.9, 34.5, 377.4]",0.3,1.2,0.2,1175.0
+Arch 2b Rapid NP,Uniform [0.5-50%],"Pooled GeoMean=1.90 %ID/g, sigma_ln=1.35 (Random-Effects)","[4.12, 0.74, 27.21]","[63.7, 9.9, 282.9]",8.5,2.32,0.39,4361.0
+Arch 2b Rapid NP,Uniform [0.5-50%],"Pooled GeoMean=1.90 %ID/g, sigma_ln=1.89 (Sample-SD width)","[10.23, 1.05, 42.24]","[31.8, 5.8, 203.4]",22.9,4.82,0.71,11066.0
+Arch 2b Rapid NP,Uniform [0.5-50%],"LOO: Tartis 2008 Only (0.50 %ID/cc, sigma_ln=0.85)","[0.81, 0.51, 2.2]","[158.2, 63.0, 430.4]",0.0,0.92,0.15,325.0
+Arch 2b Rapid NP,Uniform [0.5-50%],"LOO: Burke 2011 Only (7.20 %ID/g, sigma_ln=0.85)","[4.91, 1.19, 19.9]","[56.0, 12.2, 226.0]",6.1,2.6,0.42,4867.0

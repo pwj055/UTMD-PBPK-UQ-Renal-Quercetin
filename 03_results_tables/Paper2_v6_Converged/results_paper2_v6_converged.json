@@ -1,0 +1,914 @@
+{
+  "generated_at": "2026-12-16T20:16:18.635915",
+  "unit_tests_v6": {
+    "max_rel_mass_err_arch3b": 1.391e-08,
+    "null_US_vs_IVNP_NoUS_rel_diff": 0.0,
+    "fast_release_limit_vs_IVFree_rel_diff": 0.00321,
+    "passive_IVNP_NoUS_peak_kid_pctID": 0.09,
+    "passive_IVNP_NoUS_RTI": 0.341,
+    "status": "ALL_PASS"
+  },
+  "arch3b_mc_summary": {
+    "IV_NP_NoUS_10mgkg": {
+      "Cmax_med_UI90": [
+        0.32,
+        0.06,
+        1.37
+      ],
+      "AUC24_med_UI90": [
+        2.74,
+        1.01,
+        5.77
+      ],
+      "RTI_24h_med_UI90": [
+        0.29,
+        0.16,
+        0.53
+      ]
+    },
+    "IV_Free_10mgkg": {
+      "Cmax_med_UI90": [
+        5.22,
+        4.09,
+        7.18
+      ],
+      "AUC24_med_UI90": [
+        3.62,
+        1.62,
+        6.65
+      ],
+      "RTI_24h_med_UI90": [
+        0.38,
+        0.23,
+        0.61
+      ]
+    },
+    "arch3b_scenarios": [
+      {
+        "Scenario_10mgkg": "Conservative E_open (0.02-0.15%/pass), Delta_t=0 min",
+        "Cmax_med_UI90": [
+          1.33,
+          0.18,
+          5.64
+        ],
+        "AUC24_med_UI90": [
+          10.69,
+          2.8,
+          40.55
+        ],
+        "US_AUC_gain_vs_IVNP_med_UI90": [
+          3.95,
+          1.72,
+          11.06
+        ],
+        "US_Cmax_gain_vs_IVNP_med_UI90": [
+          3.67,
+          1.69,
+          10.95
+        ],
+        "AUC_gain_vs_IVFree_med_UI90": [
+          2.98,
+          1.03,
+          8.9
+        ],
+        "RTI_24h_med_UI90": [
+          1.15,
+          0.44,
+          3.73
+        ],
+        "NP_kid_peak_pctID_med_UI90": [
+          0.83,
+          0.24,
+          3.38
+        ],
+        "Attain_10uM": {
+          "k_of_N": "9/1500",
+          "pct": 0.6,
+          "ci95": "0.3\u20131.1%"
+        }
+      },
+      {
+        "Scenario_10mgkg": "Conservative E_open (0.02-0.15%/pass), Delta_t=+30 min",
+        "Cmax_med_UI90": [
+          1.06,
+          0.16,
+          3.92
+        ],
+        "AUC24_med_UI90": [
+          8.51,
+          2.36,
+          30.65
+        ],
+        "US_AUC_gain_vs_IVNP_med_UI90": [
+          3.04,
+          1.52,
+          8.8
+        ],
+        "US_Cmax_gain_vs_IVNP_med_UI90": [
+          2.88,
+          1.44,
+          8.97
+        ],
+        "AUC_gain_vs_IVFree_med_UI90": [
+          2.37,
+          0.87,
+          7.13
+        ],
+        "RTI_24h_med_UI90": [
+          0.9,
+          0.36,
+          2.95
+        ],
+        "NP_kid_peak_pctID_med_UI90": [
+          0.58,
+          0.14,
+          2.75
+        ],
+        "Attain_10uM": {
+          "k_of_N": "3/1500",
+          "pct": 0.2,
+          "ci95": "0.0\u20130.6%"
+        }
+      },
+      {
+        "Scenario_10mgkg": "Conservative E_open (0.02-0.15%/pass), Delta_t=-15 min",
+        "Cmax_med_UI90": [
+          0.95,
+          0.12,
+          4.4
+        ],
+        "AUC24_med_UI90": [
+          7.24,
+          1.76,
+          34.41
+        ],
+        "US_AUC_gain_vs_IVNP_med_UI90": [
+          2.78,
+          1.13,
+          9.69
+        ],
+        "US_Cmax_gain_vs_IVNP_med_UI90": [
+          2.53,
+          1.12,
+          9.31
+        ],
+        "AUC_gain_vs_IVFree_med_UI90": [
+          2.04,
+          0.67,
+          7.47
+        ],
+        "RTI_24h_med_UI90": [
+          0.8,
+          0.26,
+          3.12
+        ],
+        "NP_kid_peak_pctID_med_UI90": [
+          0.48,
+          0.07,
+          2.86
+        ],
+        "Attain_10uM": {
+          "k_of_N": "5/1500",
+          "pct": 0.33,
+          "ci95": "0.1\u20130.8%"
+        }
+      },
+      {
+        "Scenario_10mgkg": "Upper-Range E_open (0.10-0.50%/pass), Delta_t=0 min",
+        "Cmax_med_UI90": [
+          3.55,
+          0.46,
+          15.22
+        ],
+        "AUC24_med_UI90": [
+          28.91,
+          6.7,
+          112.07
+        ],
+        "US_AUC_gain_vs_IVNP_med_UI90": [
+          10.78,
+          3.68,
+          34.53
+        ],
+        "US_Cmax_gain_vs_IVNP_med_UI90": [
+          10.04,
+          3.6,
+          34.08
+        ],
+        "AUC_gain_vs_IVFree_med_UI90": [
+          8.15,
+          2.49,
+          26.38
+        ],
+        "RTI_24h_med_UI90": [
+          3.14,
+          1.0,
+          10.79
+        ],
+        "NP_kid_peak_pctID_med_UI90": [
+          3.26,
+          1.05,
+          11.22
+        ],
+        "Attain_10uM": {
+          "k_of_N": "183/1500",
+          "pct": 12.2,
+          "ci95": "10.6\u201314.0%"
+        }
+      },
+      {
+        "Scenario_10mgkg": "Upper-Range E_open (0.10-0.50%/pass), Delta_t=+30 min",
+        "Cmax_med_UI90": [
+          2.52,
+          0.36,
+          10.12
+        ],
+        "AUC24_med_UI90": [
+          20.25,
+          5.1,
+          84.41
+        ],
+        "US_AUC_gain_vs_IVNP_med_UI90": [
+          7.6,
+          2.81,
+          26.73
+        ],
+        "US_Cmax_gain_vs_IVNP_med_UI90": [
+          7.16,
+          2.54,
+          27.0
+        ],
+        "AUC_gain_vs_IVFree_med_UI90": [
+          5.62,
+          1.87,
+          20.79
+        ],
+        "RTI_24h_med_UI90": [
+          2.26,
+          0.7,
+          8.67
+        ],
+        "NP_kid_peak_pctID_med_UI90": [
+          2.23,
+          0.55,
+          9.28
+        ],
+        "Attain_10uM": {
+          "k_of_N": "77/1500",
+          "pct": 5.13,
+          "ci95": "4.1\u20136.4%"
+        }
+      },
+      {
+        "Scenario_10mgkg": "Upper-Range E_open (0.10-0.50%/pass), Delta_t=-15 min",
+        "Cmax_med_UI90": [
+          2.2,
+          0.2,
+          12.08
+        ],
+        "AUC24_med_UI90": [
+          17.46,
+          2.88,
+          94.24
+        ],
+        "US_AUC_gain_vs_IVNP_med_UI90": [
+          7.05,
+          1.43,
+          29.24
+        ],
+        "US_Cmax_gain_vs_IVNP_med_UI90": [
+          6.1,
+          1.41,
+          28.78
+        ],
+        "AUC_gain_vs_IVFree_med_UI90": [
+          5.11,
+          1.03,
+          22.14
+        ],
+        "RTI_24h_med_UI90": [
+          1.99,
+          0.39,
+          9.36
+        ],
+        "NP_kid_peak_pctID_med_UI90": [
+          1.92,
+          0.2,
+          9.22
+        ],
+        "Attain_10uM": {
+          "k_of_N": "106/1500",
+          "pct": 7.07,
+          "ci95": "5.8\u20138.5%"
+        }
+      }
+    ]
+  },
+  "stratified_shapley_and_sobol": {
+    "Burst_0h": {
+      "log10_Mcrit_10uM": {
+        "surrogate_5fold_CV_R2": 0.9983,
+        "shapley_effects": {
+          "Systemic CL (corr PK)": 0.0349,
+          "Tissue Kp (corr PK)": 0.0875,
+          "Endothelial E_endo": 0.4715,
+          "Cavitation f_rupt*eta": 0.1106,
+          "Albumin Leak k_leak": 0.2562,
+          "PS Gain alpha_UTMD": 0.0394
+        },
+        "shapley_sum": 1.0001,
+        "first_order_V_i": {
+          "Systemic CL (corr PK)": 0.0836,
+          "Tissue Kp (corr PK)": 0.129,
+          "Endothelial E_endo": 0.4859,
+          "Cavitation f_rupt*eta": 0.1277,
+          "Albumin Leak k_leak": 0.2699,
+          "PS Gain alpha_UTMD": 0.0449
+        },
+        "total_effect_1_minus_V_neg_i": {
+          "Systemic CL (corr PK)": 0.0,
+          "Tissue Kp (corr PK)": 0.0545,
+          "Endothelial E_endo": 0.4718,
+          "Cavitation f_rupt*eta": 0.1074,
+          "Albumin Leak k_leak": 0.2572,
+          "PS Gain alpha_UTMD": 0.0429
+        }
+      },
+      "log10_AUC24": {
+        "surrogate_5fold_CV_R2": 0.9986,
+        "shapley_effects": {
+          "Systemic CL (corr PK)": 0.0802,
+          "Tissue Kp (corr PK)": 0.2324,
+          "Endothelial E_endo": 0.2597,
+          "Cavitation f_rupt*eta": 0.0467,
+          "Albumin Leak k_leak": 0.3372,
+          "PS Gain alpha_UTMD": 0.0439
+        },
+        "shapley_sum": 1.0001,
+        "first_order_V_i": {
+          "Systemic CL (corr PK)": 0.1782,
+          "Tissue Kp (corr PK)": 0.3369,
+          "Endothelial E_endo": 0.2853,
+          "Cavitation f_rupt*eta": 0.081,
+          "Albumin Leak k_leak": 0.3621,
+          "PS Gain alpha_UTMD": 0.0722
+        },
+        "total_effect_1_minus_V_neg_i": {
+          "Systemic CL (corr PK)": 0.001,
+          "Tissue Kp (corr PK)": 0.1536,
+          "Endothelial E_endo": 0.2561,
+          "Cavitation f_rupt*eta": 0.039,
+          "Albumin Leak k_leak": 0.3325,
+          "PS Gain alpha_UTMD": 0.0406
+        }
+      }
+    },
+    "Rapid_NP": {
+      "log10_Mcrit_10uM": {
+        "surrogate_5fold_CV_R2": 0.9982,
+        "shapley_effects": {
+          "Systemic CL (corr PK)": 0.0736,
+          "Tissue Kp (corr PK)": 0.2139,
+          "Endothelial E_endo": 0.4971,
+          "Cavitation f_rupt*eta": 0.0316,
+          "NP Release t_1/2,rel": 0.1401,
+          "PS Gain alpha_UTMD": 0.0437
+        },
+        "shapley_sum": 1.0,
+        "first_order_V_i": {
+          "Systemic CL (corr PK)": 0.1483,
+          "Tissue Kp (corr PK)": 0.2862,
+          "Endothelial E_endo": 0.5008,
+          "Cavitation f_rupt*eta": 0.0333,
+          "NP Release t_1/2,rel": 0.1375,
+          "PS Gain alpha_UTMD": 0.0312
+        },
+        "total_effect_1_minus_V_neg_i": {
+          "Systemic CL (corr PK)": 0.0002,
+          "Tissue Kp (corr PK)": 0.1403,
+          "Endothelial E_endo": 0.4971,
+          "Cavitation f_rupt*eta": 0.0319,
+          "NP Release t_1/2,rel": 0.1488,
+          "PS Gain alpha_UTMD": 0.0543
+        }
+      },
+      "log10_AUC24": {
+        "surrogate_5fold_CV_R2": 0.9987,
+        "shapley_effects": {
+          "Systemic CL (corr PK)": 0.0912,
+          "Tissue Kp (corr PK)": 0.2754,
+          "Endothelial E_endo": 0.5934,
+          "Cavitation f_rupt*eta": 0.0367,
+          "NP Release t_1/2,rel": 0.0002,
+          "PS Gain alpha_UTMD": 0.0031
+        },
+        "shapley_sum": 1.0,
+        "first_order_V_i": {
+          "Systemic CL (corr PK)": 0.176,
+          "Tissue Kp (corr PK)": 0.3607,
+          "Endothelial E_endo": 0.5755,
+          "Cavitation f_rupt*eta": 0.0239,
+          "NP Release t_1/2,rel": 0.0,
+          "PS Gain alpha_UTMD": 0.0
+        },
+        "total_effect_1_minus_V_neg_i": {
+          "Systemic CL (corr PK)": 0.0003,
+          "Tissue Kp (corr PK)": 0.1849,
+          "Endothelial E_endo": 0.6008,
+          "Cavitation f_rupt*eta": 0.0395,
+          "NP Release t_1/2,rel": 0.001,
+          "PS Gain alpha_UTMD": 0.0045
+        }
+      }
+    },
+    "Sustained_PLGA": {
+      "log10_Mcrit_10uM": {
+        "surrogate_5fold_CV_R2": 0.9994,
+        "shapley_effects": {
+          "Systemic CL (corr PK)": 0.0542,
+          "Tissue Kp (corr PK)": 0.1379,
+          "Endothelial E_endo": 0.2974,
+          "Cavitation f_rupt*eta": 0.0251,
+          "PLGA Release t_1/2,rel": 0.4782,
+          "PS Gain alpha_UTMD": 0.0071
+        },
+        "shapley_sum": 0.9999,
+        "first_order_V_i": {
+          "Systemic CL (corr PK)": 0.1372,
+          "Tissue Kp (corr PK)": 0.2195,
+          "Endothelial E_endo": 0.3364,
+          "Cavitation f_rupt*eta": 0.063,
+          "PLGA Release t_1/2,rel": 0.5194,
+          "PS Gain alpha_UTMD": 0.0392
+        },
+        "total_effect_1_minus_V_neg_i": {
+          "Systemic CL (corr PK)": 0.0,
+          "Tissue Kp (corr PK)": 0.0842,
+          "Endothelial E_endo": 0.2897,
+          "Cavitation f_rupt*eta": 0.0174,
+          "PLGA Release t_1/2,rel": 0.4676,
+          "PS Gain alpha_UTMD": 0.0002
+        }
+      },
+      "log10_AUC24": {
+        "surrogate_5fold_CV_R2": 0.999,
+        "shapley_effects": {
+          "Systemic CL (corr PK)": 0.0737,
+          "Tissue Kp (corr PK)": 0.2094,
+          "Endothelial E_endo": 0.4627,
+          "Cavitation f_rupt*eta": 0.0306,
+          "PLGA Release t_1/2,rel": 0.2236,
+          "PS Gain alpha_UTMD": 0.0001
+        },
+        "shapley_sum": 1.0001,
+        "first_order_V_i": {
+          "Systemic CL (corr PK)": 0.1474,
+          "Tissue Kp (corr PK)": 0.2871,
+          "Endothelial E_endo": 0.4595,
+          "Cavitation f_rupt*eta": 0.0372,
+          "PLGA Release t_1/2,rel": 0.2185,
+          "PS Gain alpha_UTMD": 0.0006
+        },
+        "total_effect_1_minus_V_neg_i": {
+          "Systemic CL (corr PK)": 0.0001,
+          "Tissue Kp (corr PK)": 0.1358,
+          "Endothelial E_endo": 0.464,
+          "Cavitation f_rupt*eta": 0.0279,
+          "PLGA Release t_1/2,rel": 0.2247,
+          "PS Gain alpha_UTMD": 0.0
+        }
+      }
+    },
+    "Arch3b_IV_NP": {
+      "log10_AUC24": {
+        "surrogate_5fold_CV_R2": 0.9945,
+        "shapley_effects": {
+          "Systemic CL (corr PK)": 0.0371,
+          "Tissue Kp (corr PK)": 0.1411,
+          "US Extrav. E_open": 0.406,
+          "Opening t_1/2,open": 0.2512,
+          "NP Circ. t_1/2,NP": 0.0757,
+          "NP Release t_1/2,rel": 0.0518,
+          "US Delay Delta_t": 0.0371
+        },
+        "shapley_sum": 1.0,
+        "first_order_V_i": {
+          "Systemic CL (corr PK)": 0.0754,
+          "Tissue Kp (corr PK)": 0.1698,
+          "US Extrav. E_open": 0.403,
+          "Opening t_1/2,open": 0.2456,
+          "NP Circ. t_1/2,NP": 0.0806,
+          "NP Release t_1/2,rel": 0.058,
+          "US Delay Delta_t": 0.0453
+        },
+        "total_effect_1_minus_V_neg_i": {
+          "Systemic CL (corr PK)": 0.0062,
+          "Tissue Kp (corr PK)": 0.1133,
+          "US Extrav. E_open": 0.4196,
+          "Opening t_1/2,open": 0.2641,
+          "NP Circ. t_1/2,NP": 0.0817,
+          "NP Release t_1/2,rel": 0.057,
+          "US Delay Delta_t": 0.0443
+        }
+      },
+      "log10_US_AUC_Gain_vs_IVNP": {
+        "surrogate_5fold_CV_R2": 0.9932,
+        "shapley_effects": {
+          "Systemic CL (corr PK)": 0.0209,
+          "Tissue Kp (corr PK)": 0.0074,
+          "US Extrav. E_open": 0.542,
+          "Opening t_1/2,open": 0.331,
+          "NP Circ. t_1/2,NP": 0.0151,
+          "NP Release t_1/2,rel": 0.0401,
+          "US Delay Delta_t": 0.0434
+        },
+        "shapley_sum": 0.9999,
+        "first_order_V_i": {
+          "Systemic CL (corr PK)": 0.0282,
+          "Tissue Kp (corr PK)": 0.0183,
+          "US Extrav. E_open": 0.5381,
+          "Opening t_1/2,open": 0.3171,
+          "NP Circ. t_1/2,NP": 0.0105,
+          "NP Release t_1/2,rel": 0.0431,
+          "US Delay Delta_t": 0.0396
+        },
+        "total_effect_1_minus_V_neg_i": {
+          "Systemic CL (corr PK)": 0.0141,
+          "Tissue Kp (corr PK)": 0.0002,
+          "US Extrav. E_open": 0.5574,
+          "Opening t_1/2,open": 0.3525,
+          "NP Circ. t_1/2,NP": 0.0253,
+          "NP Release t_1/2,rel": 0.0478,
+          "US Delay Delta_t": 0.0571
+        }
+      }
+    },
+    "DirectODE_Sobol_Verification_RapidNP_IndepBlock": {
+      "Endothelial E_endo": {
+        "DirectODE_S1": 0.706,
+        "DirectODE_ST": 0.6962,
+        "Interaction_ST_minus_S1": -0.0098
+      },
+      "Cavitation f_rupt*eta": {
+        "DirectODE_S1": 0.0445,
+        "DirectODE_ST": 0.0444,
+        "Interaction_ST_minus_S1": -0.0001
+      },
+      "NP Release t_1/2,rel": {
+        "DirectODE_S1": 0.1873,
+        "DirectODE_ST": 0.2106,
+        "Interaction_ST_minus_S1": 0.0232
+      },
+      "PS Gain alpha_UTMD": {
+        "DirectODE_S1": 0.0983,
+        "DirectODE_ST": 0.0751,
+        "Interaction_ST_minus_S1": -0.0232
+      }
+    }
+  },
+  "tradeoff_frontier_2d": [
+    {
+      "Architecture": "Oral_Free (50 mg/kg)",
+      "Dose_mg_kg": 50.0,
+      "Cmax_uM": 0.4467,
+      "AUC24_uM_h": 0.996,
+      "RTI_24h": 0.163,
+      "Gas_Feasibility": "No gas limit"
+    },
+    {
+      "Architecture": "IV_Free (10 mg/kg)",
+      "Dose_mg_kg": 10.0,
+      "Cmax_uM": 5.2338,
+      "AUC24_uM_h": 3.7657,
+      "RTI_24h": 0.375,
+      "Gas_Feasibility": "No gas limit"
+    },
+    {
+      "Architecture": "Arch 1: Monolayer MB (0.03 mg/kg)",
+      "Dose_mg_kg": 0.03,
+      "Cmax_uM": 0.771,
+      "AUC24_uM_h": 0.4749,
+      "RTI_24h": 15.028,
+      "Gas_Feasibility": "Preclin 4.09 uL gas (109x Definity)"
+    },
+    {
+      "Architecture": "Arch 2a: Lipo-MB (0.09 mg/kg)",
+      "Dose_mg_kg": 0.09,
+      "Cmax_uM": 2.3462,
+      "AUC24_uM_h": 1.4454,
+      "RTI_24h": 15.028,
+      "Gas_Feasibility": "Preclin 4.09 uL gas (109x Definity)"
+    },
+    {
+      "Architecture": "Arch 2b: Rapid NP-MB (0.77 mg/kg)",
+      "Dose_mg_kg": 0.77,
+      "Cmax_uM": 1.5391,
+      "AUC24_uM_h": 6.6214,
+      "RTI_24h": 7.936,
+      "Gas_Feasibility": "Preclin 4.09 uL gas (32% cov)"
+    },
+    {
+      "Architecture": "Arch 2b: Sust PLGA-MB (0.77 mg/kg)",
+      "Dose_mg_kg": 0.77,
+      "Cmax_uM": 0.4578,
+      "AUC24_uM_h": 5.8294,
+      "RTI_24h": 7.356,
+      "Gas_Feasibility": "Preclin 4.09 uL gas (32% cov)"
+    },
+    {
+      "Architecture": "Arch 3a: IV_Free + Blank MB (10)",
+      "Dose_mg_kg": 10.0,
+      "Cmax_uM": 6.3229,
+      "AUC24_uM_h": 10.555,
+      "RTI_24h": 1.052,
+      "Gas_Feasibility": "Decoupled blank MB"
+    },
+    {
+      "Architecture": "IV_NP No-US Control (10 mg/kg)",
+      "Dose_mg_kg": 10.0,
+      "Cmax_uM": 0.2616,
+      "AUC24_uM_h": 3.4526,
+      "RTI_24h": 0.341,
+      "Gas_Feasibility": "No ultrasound"
+    },
+    {
+      "Architecture": "Arch 3b: IV-NP + MB Cons. (10 mg/kg)",
+      "Dose_mg_kg": 10.0,
+      "Cmax_uM": 1.2792,
+      "AUC24_uM_h": 15.7689,
+      "RTI_24h": 1.56,
+      "Gas_Feasibility": "Decoupled blank MB (E_open=0.06%/pass)"
+    },
+    {
+      "Architecture": "Arch 3b: IV-NP + MB Upper (10 mg/kg)",
+      "Dose_mg_kg": 10.0,
+      "Cmax_uM": 3.3286,
+      "AUC24_uM_h": 41.7939,
+      "RTI_24h": 4.146,
+      "Gas_Feasibility": "Decoupled blank MB (E_open=0.20%/pass)"
+    }
+  ],
+  "suppS3_volume_loaded": [
+    {
+      "Architecture": "Arch 1: Lipid Monolayer (10 mol% upper bound)",
+      "Scaling_Regime": "Surface (R\u00b2)",
+      "Matrix_Solubility_Anchor": "Bilayer/Monolayer",
+      "Gas_Norm_Capacity_ug_per_uL": 0.185,
+      "Single_1p25um_fg": 1.97,
+      "Acoustic_Threshold_vs_GCH": "0.12\u20130.23 MPa (rupture)",
+      "Physical_Bottleneck": "Albumin-sink vulnerable; below 10 uM whole-kidney threshold"
+    },
+    {
+      "Architecture": "Arch 2a: Tethered Lipo-MB (1000x100 nm)",
+      "Scaling_Regime": "Surface (R\u00b2)",
+      "Matrix_Solubility_Anchor": "Liposomal bilayer",
+      "Gas_Norm_Capacity_ug_per_uL": 0.563,
+      "Single_1p25um_fg": 5.99,
+      "Acoustic_Threshold_vs_GCH": "0.12\u20130.23 MPa",
+      "Physical_Bottleneck": "3.0x monolayer; albumin-sink vulnerable"
+    },
+    {
+      "Architecture": "Arch 2b: Tethered PLGA NP-MB (55% RSA / 90.7% HCP)",
+      "Scaling_Regime": "Surface (R\u00b2)",
+      "Matrix_Solubility_Anchor": "Solid PLGA (10 wt% = 120 mg/mL)",
+      "Gas_Norm_Capacity_ug_per_uL": "8.12 / 13.38",
+      "Single_1p25um_fg": "86.4 / 142.5",
+      "Acoustic_Threshold_vs_GCH": "0.12\u20130.23 MPa",
+      "Physical_Bottleneck": "Bounded by surface jamming; sustained PLGA release limits Cmax"
+    },
+    {
+      "Architecture": "Arch 4a: Neat Oil-Shell MB (100 nm MCT / Oleic Oil)",
+      "Scaling_Regime": "Shell Volume (h=100 nm)",
+      "Matrix_Solubility_Anchor": "0.15 mg/mL (Pool 2013; Moghimipour 2022)",
+      "Gas_Norm_Capacity_ug_per_uL": 0.0296,
+      "Single_1p25um_fg": 0.319,
+      "Acoustic_Threshold_vs_GCH": "0.15\u20130.35 MPa (est.)",
+      "Physical_Bottleneck": "SOLUBILITY-LIMITED: 6.2x LOWER than 10 mol% monolayer!"
+    },
+    {
+      "Architecture": "Arch 4b: Surfactant-Blend Oil-Shell MB (100 / 200 nm)",
+      "Scaling_Regime": "Shell Volume",
+      "Matrix_Solubility_Anchor": "5.0 mg/mL (hypothetical cosolvent blend)",
+      "Gas_Norm_Capacity_ug_per_uL": "0.99 / 2.11",
+      "Single_1p25um_fg": "10.6 / 22.9",
+      "Acoustic_Threshold_vs_GCH": "0.15\u20130.40 MPa (est.)",
+      "Physical_Bottleneck": "Still <= 2.3 ug/uL; stability & oil toxicity constrain cosolvent"
+    },
+    {
+      "Architecture": "Arch 4c: Thick Solid-Dispersion PLGA-Shell MB (100 nm)",
+      "Scaling_Regime": "Polymer Shell Volume",
+      "Matrix_Solubility_Anchor": "10 wt% solid PLGA (120 mg/mL, Anwer 2016)",
+      "Gas_Norm_Capacity_ug_per_uL": 23.67,
+      "Single_1p25um_fg": 255.0,
+      "Acoustic_Threshold_vs_GCH": "High stiff-shell threshold (>0.5\u20131.5 MPa)",
+      "Physical_Bottleneck": "Breaks R\u00b2 RSA/HCP ceiling geometrically, but stiff shell & slow PLGA release oppose burst"
+    },
+    {
+      "Architecture": "Arch 4d: Perfluorocarbon ADV Nanodroplet (C4F10 / C5F12)",
+      "Scaling_Regime": "Liquid PFC Core (R\u00b3)",
+      "Matrix_Solubility_Anchor": "~0 mg/mL in fluorous PFC core",
+      "Gas_Norm_Capacity_ug_per_uL": "Core ~0 (shell-limited)",
+      "Single_1p25um_fg": "Shell-limited",
+      "Acoustic_Threshold_vs_GCH": "0.8\u20133.5 MPa (C4F10, Sheeran 2013); 3.2\u20139.4 MPa (C5F12, Williams 2013)",
+      "Physical_Bottleneck": "Polar quercetin insoluble in PFC; ADV thresholds exceed Miller GCH (~0.23\u20130.40 MPa @ 1 MHz) by 3\u201340x"
+    },
+    {
+      "Architecture": "Arch 3b: Dose-Decoupled IV Stealth-NP + Blank MB/US",
+      "Scaling_Regime": "Decoupled (Independent of V_gas)",
+      "Matrix_Solubility_Anchor": "10 mg/kg IV (250 ug/mouse)",
+      "Gas_Norm_Capacity_ug_per_uL": "Decoupled (no gas limit)",
+      "Single_1p25um_fg": "N/A",
+      "Acoustic_Threshold_vs_GCH": "0.12\u20130.23 MPa (blank clinical MB)",
+      "Physical_Bottleneck": "Eliminates gas/surface payload bottleneck; governed by E_open, t_open, t_rel, and Delta_t"
+    }
+  ],
+  "suppS4_pathophysiology_stress": [
+    {
+      "Scenario": "Baseline (Healthy Mouse Reference)",
+      "Q_kid_x": 1.0,
+      "fu_x": 1.0,
+      "f_int": 0.22,
+      "CL_x": 1.0,
+      "Arch2b_Cmax_tot_uM": 1.5391,
+      "Arch2b_Cmax_unb_uM": 0.077,
+      "Arch2b_AUC24_tot": 6.6214,
+      "Arch2b_AUC24_unb": 0.3311,
+      "Arch2b_RTI": 7.936,
+      "Arch3b_Cmax_tot_uM": 1.8725,
+      "Arch3b_Cmax_unb_uM": 0.0936,
+      "Arch3b_AUC24_tot": 23.325,
+      "Arch3b_AUC24_unb": 1.1663,
+      "Arch3b_RTI": 2.309
+    },
+    {
+      "Scenario": "Stress 1: Hyperfiltration-like (Q_kid +20%)",
+      "Q_kid_x": 1.2,
+      "fu_x": 1.0,
+      "f_int": 0.22,
+      "CL_x": 1.0,
+      "Arch2b_Cmax_tot_uM": 1.628,
+      "Arch2b_Cmax_unb_uM": 0.0814,
+      "Arch2b_AUC24_tot": 7.0048,
+      "Arch2b_AUC24_unb": 0.3502,
+      "Arch2b_RTI": 8.408,
+      "Arch3b_Cmax_tot_uM": 2.1683,
+      "Arch3b_Cmax_unb_uM": 0.1084,
+      "Arch3b_AUC24_tot": 27.1593,
+      "Arch3b_AUC24_unb": 1.358,
+      "Arch3b_RTI": 2.69
+    },
+    {
+      "Scenario": "Stress 2: Reduced Perfusion (Q_kid -30%)",
+      "Q_kid_x": 0.7,
+      "fu_x": 1.0,
+      "f_int": 0.22,
+      "CL_x": 1.0,
+      "Arch2b_Cmax_tot_uM": 1.3378,
+      "Arch2b_Cmax_unb_uM": 0.0669,
+      "Arch2b_AUC24_tot": 5.7528,
+      "Arch2b_AUC24_unb": 0.2876,
+      "Arch2b_RTI": 6.871,
+      "Arch3b_Cmax_tot_uM": 1.4264,
+      "Arch3b_Cmax_unb_uM": 0.0713,
+      "Arch3b_AUC24_tot": 17.5222,
+      "Arch3b_AUC24_unb": 0.8761,
+      "Arch3b_RTI": 1.734
+    },
+    {
+      "Scenario": "Stress 3: Severe Low Perfusion (Q_kid -55%)",
+      "Q_kid_x": 0.45,
+      "fu_x": 1.0,
+      "f_int": 0.22,
+      "CL_x": 1.0,
+      "Arch2b_Cmax_tot_uM": 1.0723,
+      "Arch2b_Cmax_unb_uM": 0.0536,
+      "Arch2b_AUC24_tot": 4.6076,
+      "Arch2b_AUC24_unb": 0.2304,
+      "Arch2b_RTI": 5.479,
+      "Arch3b_Cmax_tot_uM": 1.0539,
+      "Arch3b_Cmax_unb_uM": 0.0527,
+      "Arch3b_AUC24_tot": 12.6369,
+      "Arch3b_AUC24_unb": 0.6318,
+      "Arch3b_RTI": 1.25
+    },
+    {
+      "Scenario": "Stress 4: Elevated f_u,plasma (1.5x, bidir)",
+      "Q_kid_x": 1.0,
+      "fu_x": 1.5,
+      "f_int": 0.22,
+      "CL_x": 1.0,
+      "Arch2b_Cmax_tot_uM": 1.5139,
+      "Arch2b_Cmax_unb_uM": 0.1135,
+      "Arch2b_AUC24_tot": 6.5203,
+      "Arch2b_AUC24_unb": 0.489,
+      "Arch2b_RTI": 10.084,
+      "Arch3b_Cmax_tot_uM": 1.7675,
+      "Arch3b_Cmax_unb_uM": 0.1326,
+      "Arch3b_AUC24_tot": 22.2554,
+      "Arch3b_AUC24_unb": 1.6692,
+      "Arch3b_RTI": 2.911
+    },
+    {
+      "Scenario": "Stress 5: Nephrotic f_u,plasma (2.5x, bidir)",
+      "Q_kid_x": 1.0,
+      "fu_x": 2.5,
+      "f_int": 0.22,
+      "CL_x": 1.0,
+      "Arch2b_Cmax_tot_uM": 1.4923,
+      "Arch2b_Cmax_unb_uM": 0.1865,
+      "Arch2b_AUC24_tot": 6.4321,
+      "Arch2b_AUC24_unb": 0.804,
+      "Arch2b_RTI": 13.1,
+      "Arch3b_Cmax_tot_uM": 1.6828,
+      "Arch3b_Cmax_unb_uM": 0.2104,
+      "Arch3b_AUC24_tot": 21.3787,
+      "Arch3b_AUC24_unb": 2.6723,
+      "Arch3b_RTI": 3.799
+    },
+    {
+      "Scenario": "Stress 6: Expanded Interstitium (f_int 0.35)",
+      "Q_kid_x": 1.0,
+      "fu_x": 1.0,
+      "f_int": 0.35,
+      "CL_x": 1.0,
+      "Arch2b_Cmax_tot_uM": 2.3118,
+      "Arch2b_Cmax_unb_uM": 0.1156,
+      "Arch2b_AUC24_tot": 8.5995,
+      "Arch2b_AUC24_unb": 0.43,
+      "Arch2b_RTI": 10.311,
+      "Arch3b_Cmax_tot_uM": 2.6885,
+      "Arch3b_Cmax_unb_uM": 0.1344,
+      "Arch3b_AUC24_tot": 31.1794,
+      "Arch3b_AUC24_unb": 1.559,
+      "Arch3b_RTI": 3.088
+    },
+    {
+      "Scenario": "Stress 7: Reduced Phase II CL (-40%)",
+      "Q_kid_x": 1.0,
+      "fu_x": 1.0,
+      "f_int": 0.22,
+      "CL_x": 0.6,
+      "Arch2b_Cmax_tot_uM": 1.5838,
+      "Arch2b_Cmax_unb_uM": 0.0792,
+      "Arch2b_AUC24_tot": 6.8026,
+      "Arch2b_AUC24_unb": 0.3401,
+      "Arch2b_RTI": 5.649,
+      "Arch3b_Cmax_tot_uM": 2.0782,
+      "Arch3b_Cmax_unb_uM": 0.1039,
+      "Arch3b_AUC24_tot": 25.391,
+      "Arch3b_AUC24_unb": 1.2695,
+      "Arch3b_RTI": 1.699
+    },
+    {
+      "Scenario": "Composite A: Mild/Hyperfiltration Stress",
+      "Q_kid_x": 1.2,
+      "fu_x": 1.0,
+      "f_int": 0.25,
+      "CL_x": 1.0,
+      "Arch2b_Cmax_tot_uM": 1.8264,
+      "Arch2b_Cmax_unb_uM": 0.0913,
+      "Arch2b_AUC24_tot": 7.589,
+      "Arch2b_AUC24_unb": 0.3795,
+      "Arch2b_RTI": 9.111,
+      "Arch3b_Cmax_tot_uM": 2.4071,
+      "Arch3b_Cmax_unb_uM": 0.1204,
+      "Arch3b_AUC24_tot": 29.6303,
+      "Arch3b_AUC24_unb": 1.4815,
+      "Arch3b_RTI": 2.935
+    },
+    {
+      "Scenario": "Composite B: Moderate Renal Stress",
+      "Q_kid_x": 0.7,
+      "fu_x": 1.5,
+      "f_int": 0.3,
+      "CL_x": 0.8,
+      "Arch2b_Cmax_tot_uM": 1.7451,
+      "Arch2b_Cmax_unb_uM": 0.1309,
+      "Arch2b_AUC24_tot": 6.8545,
+      "Arch2b_AUC24_unb": 0.5141,
+      "Arch2b_RTI": 9.187,
+      "Arch3b_Cmax_tot_uM": 1.7585,
+      "Arch3b_Cmax_unb_uM": 0.1319,
+      "Arch3b_AUC24_tot": 20.7891,
+      "Arch3b_AUC24_unb": 1.5592,
+      "Arch3b_RTI": 2.339
+    },
+    {
+      "Scenario": "Composite C: Severe Hypoalb/Low-Perf Stress",
+      "Q_kid_x": 0.45,
+      "fu_x": 2.5,
+      "f_int": 0.35,
+      "CL_x": 0.6,
+      "Arch2b_Cmax_tot_uM": 1.5717,
+      "Arch2b_Cmax_unb_uM": 0.1965,
+      "Arch2b_AUC24_tot": 5.849,
+      "Arch2b_AUC24_unb": 0.7311,
+      "Arch2b_RTI": 8.805,
+      "Arch3b_Cmax_tot_uM": 1.3552,
+      "Arch3b_Cmax_unb_uM": 0.1694,
+      "Arch3b_AUC24_tot": 15.4441,
+      "Arch3b_AUC24_unb": 1.9305,
+      "Arch3b_RTI": 2.013
+    }
+  ]
+}

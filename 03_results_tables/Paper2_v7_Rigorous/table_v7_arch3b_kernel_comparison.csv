@@ -1,0 +1,28 @@
+Kernel,Delta_t_min,Cmax_uM,AUC24_uM_h,RTI_24h,Gain_vs_IVNP
+"Exponential (v6, Immediate Peak)",-30.0,1.0133,12.9193,1.278,3.74
+"Exponential (v6, Immediate Peak)",-15.0,1.3325,16.8215,1.664,4.87
+"Exponential (v6, Immediate Peak)",-5.0,1.6177,20.2729,2.007,5.87
+"Exponential (v6, Immediate Peak)",0.0,1.8725,23.3249,2.309,6.76
+"Exponential (v6, Immediate Peak)",5.0,1.8423,22.9033,2.267,6.63
+"Exponential (v6, Immediate Peak)",15.0,1.7772,22.0294,2.181,6.38
+"Exponential (v6, Immediate Peak)",30.0,1.6774,20.7349,2.052,6.01
+"Exponential (v6, Immediate Peak)",60.0,1.4906,18.3637,1.817,5.32
+"Exponential (v6, Immediate Peak)",120.0,1.1811,14.5357,1.438,4.21
+Gamma Delayed Peak (t_peak=15 min),-30.0,0.9706,12.4734,1.234,3.61
+Gamma Delayed Peak (t_peak=15 min),-15.0,1.549,19.581,1.938,5.67
+Gamma Delayed Peak (t_peak=15 min),-5.0,1.9221,24.027,2.379,6.96
+Gamma Delayed Peak (t_peak=15 min),0.0,1.9797,24.6414,2.44,7.14
+Gamma Delayed Peak (t_peak=15 min),5.0,1.9488,24.1843,2.395,7.0
+Gamma Delayed Peak (t_peak=15 min),15.0,1.8812,23.245,2.301,6.73
+Gamma Delayed Peak (t_peak=15 min),30.0,1.7769,21.8618,2.164,6.33
+Gamma Delayed Peak (t_peak=15 min),60.0,1.5809,19.3354,1.914,5.6
+Gamma Delayed Peak (t_peak=15 min),120.0,1.2556,15.2593,1.51,4.42
+Gamma Delayed Peak (t_peak=30 min),-30.0,1.4516,18.1743,1.798,5.26
+Gamma Delayed Peak (t_peak=30 min),-15.0,1.7118,21.2408,2.103,6.15
+Gamma Delayed Peak (t_peak=30 min),-5.0,1.8026,22.264,2.204,6.45
+Gamma Delayed Peak (t_peak=30 min),0.0,1.7946,22.1301,2.191,6.41
+Gamma Delayed Peak (t_peak=30 min),5.0,1.7618,21.6982,2.148,6.28
+Gamma Delayed Peak (t_peak=30 min),15.0,1.6957,20.844,2.063,6.04
+Gamma Delayed Peak (t_peak=30 min),30.0,1.5989,19.6136,1.941,5.68
+Gamma Delayed Peak (t_peak=30 min),60.0,1.4204,17.3913,1.721,5.04
+Gamma Delayed Peak (t_peak=30 min),120.0,1.1288,13.8116,1.366,4.0

@@ -1,0 +1,9 @@
+Architecture,Scaling_Regime,Matrix_Solubility_Anchor,Gas_Norm_Capacity_ug_per_uL,Single_1p25um_fg,Acoustic_Threshold_vs_GCH,Physical_Bottleneck
+Arch 1: Lipid Monolayer (10 mol% upper bound),Surface (R²),Bilayer/Monolayer,0.185,1.97,0.12–0.23 MPa (rupture),Albumin-sink vulnerable; below 10 uM whole-kidney threshold
+Arch 2a: Tethered Lipo-MB (1000x100 nm),Surface (R²),Liposomal bilayer,0.563,5.99,0.12–0.23 MPa,3.0x monolayer; albumin-sink vulnerable
+Arch 2b: Tethered PLGA NP-MB (55% RSA / 90.7% HCP),Surface (R²),Solid PLGA (10 wt% = 120 mg/mL),8.12 / 13.38,86.4 / 142.5,0.12–0.23 MPa,Bounded by surface jamming; sustained PLGA release limits Cmax
+Arch 4a: Neat Oil-Shell MB (100 nm MCT / Oleic Oil),Shell Volume (h=100 nm),0.15 mg/mL (Pool 2013; Moghimipour 2022),0.0296,0.319,0.15–0.35 MPa (est.),SOLUBILITY-LIMITED: 6.2x LOWER than 10 mol% monolayer!
+Arch 4b: Surfactant-Blend Oil-Shell MB (100 / 200 nm),Shell Volume,5.0 mg/mL (hypothetical cosolvent blend),0.99 / 2.11,10.6 / 22.9,0.15–0.40 MPa (est.),Still <= 2.3 ug/uL; stability & oil toxicity constrain cosolvent
+Arch 4c: Thick Solid-Dispersion PLGA-Shell MB (100 nm),Polymer Shell Volume,"10 wt% solid PLGA (120 mg/mL, Anwer 2016)",23.67,255.0,High stiff-shell threshold (>0.5–1.5 MPa),"Breaks R² RSA/HCP ceiling geometrically, but stiff shell & slow PLGA release oppose burst"
+Arch 4d: Perfluorocarbon ADV Nanodroplet (C4F10 / C5F12),Liquid PFC Core (R³),~0 mg/mL in fluorous PFC core,Core ~0 (shell-limited),Shell-limited,"0.8–3.5 MPa (C4F10, Sheeran 2013); 3.2–9.4 MPa (C5F12, Williams 2013)",Polar quercetin insoluble in PFC; ADV thresholds exceed Miller GCH (~0.23–0.40 MPa @ 1 MHz) by 3–40x
+Arch 3b: Dose-Decoupled IV Stealth-NP + Blank MB/US,Decoupled (Independent of V_gas),10 mg/kg IV (250 ug/mouse),Decoupled (no gas limit),N/A,0.12–0.23 MPa (blank clinical MB),"Eliminates gas/surface payload bottleneck; governed by E_open, t_open, t_rel, and Delta_t"
