@@ -3,14 +3,15 @@ title: "Multiscale Stoichiometry, Physiologically Based Pharmacokinetic Modeling
 message: "If you use this software, please cite the accompanying manuscript."
 type: software
 authors:
-  - family-names: Li
-    given-names: Xiaoyang
-  - family-names: Wu
-    given-names: Xiaoling
   - family-names: Jiang
     given-names: Peiwu
     orcid: "https://orcid.org/0000-0002-5262-3424"
     email: pwj055@126.com
+  - family-names: Wu
+    given-names: Xiaoling
+  - family-names: Li
+    given-names: Xiaoyang
+    email: lxy0556@126.com
 license: MIT
 version: "1.0.0"
 doi: "10.5281/zenodo.25484478"

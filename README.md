@@ -1,8 +1,8 @@
 # UTMD-PBPK-UQ Open-Source Computational Framework
 
 **Manuscript:** Multiscale Stoichiometry, Physiologically Based Pharmacokinetic Modeling, and Uncertainty Quantification for Ultrasound-Targeted Renal Quercetin Delivery  
-**Authors:** Xiaoyang Li, MD (co-first); Xiaoling Wu, MD (co-first); Peiwu Jiang, MD (corresponding; pwj055@126.com; ORCID: 0000-0002-5262-3424)  
-**Affiliations:** The Quzhou Affiliated Hospital of Wenzhou Medical University, Quzhou People's Hospital, Quzhou, Zhejiang, 324000, China; Department of Nephrology, The 903rd Hospital of the Joint Logistic Support Force, Hangzhou, Zhejiang, China; Central Laboratory, Hangzhou TCM Hospital Affiliated to Zhejiang Chinese Medical University, Hangzhou, Zhejiang, China  
+**Authors:** Peiwu Jiang, MD (co-first; ORCID: 0000-0002-5262-3424); Xiaoling Wu, MD (co-first); Xiaoyang Li, MD (corresponding; lxy0556@126.com)  
+**Affiliations:** Central Laboratory, Hangzhou TCM Hospital Affiliated to Zhejiang Chinese Medical University, Hangzhou, Zhejiang, China; Department of Nephrology, The 903rd Hospital of the Joint Logistic Support Force, Hangzhou, Zhejiang, China; The Quzhou Affiliated Hospital of Wenzhou Medical University, Quzhou People's Hospital, Quzhou, Zhejiang, 324000, China  
 **Funding:** Zhejiang Provincial Administration of Traditional Chinese Medicine [grant number 2027ZL0467]  
 **Target Journal:** *Computer Methods and Programs in Biomedicine* (Elsevier)  
 **Repository:** https://github.com/pwj055/UTMD-PBPK-UQ-Renal-Quercetin (`v1.0.0`)  
